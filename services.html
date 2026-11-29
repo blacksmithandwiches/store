@@ -36,35 +36,105 @@ html, body { overflow-x: clip; }
   gtag('js', new Date());
   gtag('config', 'G-ZPZT7J2M41');
 </script>
+    <script src="bw-i18n.js"></script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
+    <!-- TOP BAR NAVIGATION — shared storefront header (Nov 28, 2026):
+         utility bar (account doors · offers · help · services · wishlist ·
+         language gear) · main row (logo · Shop by category · big search) ·
+         category row. Same system as the front page; the gear and the
+         dictionary live in bw-i18n.js — one engine house-wide. -->
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">b&amp;w</div>
-                <div>
-                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1">Blacksmith &amp; Witches</a>
-                    <span class="text-xs block text-blue-200 uppercase tracking-widest">The Marketplace</span>
+        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
+                    <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
+                </a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="https://t.me/StoreofBnW" target="_blank" rel="noopener" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help &amp; Contact</a>
+                <div class="flex items-center gap-3 ml-auto">
+                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
+                    <button type="button" onclick="bwGoWishlist()" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span><span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
                 </div>
-            </div>
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-sm shadow" aria-expanded="false">Menu</button>
-            <div id="bwTopNav" class="bw-topnav flex items-center space-x-3">
-                <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — News"><i data-lucide="newspaper" class="w-4 h-4 text-brandYellow"></i><span>News</span></a>
-                <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Films"><i data-lucide="clapperboard" class="w-4 h-4 text-brandYellow"></i><span>Films</span></a>
-                <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Music"><i data-lucide="music" class="w-4 h-4 text-brandYellow"></i><span>Music</span></a>
-                <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Watch"><i data-lucide="play" class="w-4 h-4 text-brandYellow"></i><span>Watch</span></a>
-                <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Services"><i data-lucide="hammer" class="w-4 h-4 text-brandYellow"></i><span>Services</span></a>
-                <div class="flex items-center gap-1" role="group" aria-label="Language">
-                    <button type="button" data-lang-btn="en" onclick="setLang('en')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">EN</button>
-                    <button type="button" data-lang-btn="de" onclick="setLang('de')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">DE</button>
-                    <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">FR</button>
-                    <button type="button" data-lang-btn="uk" onclick="setLang('uk')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">UK</button>
-                    <button type="button" data-lang-btn="ru" onclick="setLang('ru')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">RU</button>
-                </div>
-                <a href="account.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5"><i data-lucide="log-in" class="w-4 h-4 text-brandYellow"></i><span>Account page</span></a>
             </div>
         </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="flex items-center space-x-3 flex-none">
+                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
+                <div>
+                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
+                </div>
+            </div>
+            <div id="bwCatDrop" class="relative flex-none">
+                <button type="button" id="bwCatDropBtn" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-100 hover:text-brandYellow transition" aria-haspopup="menu" aria-expanded="false">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i><span data-i18n="shopByCategory">Shop by category</span><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </button>
+                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('all')" data-i18n="catAll">All Releases</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('books')" data-i18n="cat_books">Books &amp; Zines</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('music')" data-i18n="cat_music">Music &amp; Audio</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('games')" data-i18n="cat_games">Games</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('apps')" data-i18n="cat_apps">Apps &amp; Tools</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('video')" data-i18n="cat_video">Video</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('art')" data-i18n="cat_art">Art &amp; Prints</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('services')" data-i18n="cat_services">Services</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
+                </div>
+            </div>
+            <form action="search.html" method="get" class="flex flex-1 min-w-[200px] max-w-2xl bg-white rounded-full overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-brandYellow" role="search">
+                <input type="text" name="q" data-i18n-ph="searchPh" placeholder="Search title, creator..." class="flex-1 min-w-0 px-4 py-2.5 text-sm text-slate-800 placeholder-slate-400 outline-none" aria-label="Search">
+                <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block text-xs font-semibold text-slate-600 bg-slate-50 border-l border-slate-200 px-2 outline-none cursor-pointer max-w-[128px]" aria-label="Category">
+                    <option value="" data-i18n="catAll">All Releases</option>
+                    <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                    <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                    <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                    <option value="games" data-i18n="cat_games">Games</option>
+                    <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                    <option value="video" data-i18n="cat_video">Video</option>
+                    <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                    <option value="services" data-i18n="cat_services">Services</option>
+                    <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                </select>
+                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
+                    <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
+                </button>
+            </form>
+            <a href="search.html" class="hidden lg:inline text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navAdvanced">Advanced</a>
+            <button id="bwMenuBtn" type="button" class="sm:hidden ml-auto text-xs font-bold px-2.5 py-1.5 rounded-md bg-white/10 text-blue-50" aria-expanded="false" aria-controls="bwTopNav" data-i18n="menuBtn">Menu</button>
+        </div>
+        <div class="border-t border-white/10">
+            <nav id="bwTopNav" class="bw-topnav bw-catrow" aria-label="Marketplace departments">
+            <a href="https://news.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i><span data-i18n="navNews">News</span></a>
+            <a href="https://movies.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="clapperboard" class="w-3.5 h-3.5"></i><span data-i18n="navFilms">Films</span></a>
+            <a href="https://music.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="music" class="w-3.5 h-3.5"></i><span data-i18n="navMusic">Music</span></a>
+            <a href="https://watch.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i><span data-i18n="navWatch">Watch</span></a>
+            <a href="https://elchrent.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="key-round" class="w-3.5 h-3.5"></i><span data-i18n="navRent">Rent</span></a>
+            <a href="services.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span data-i18n="navServices">Services</span></a>
+            </nav>
+        </div>
     </header>
+    <!-- DECEMBER OFFER BANNER — temporary, runs to Dec 31, 2026. Dismissible.
+         Removal is part of the January cleanup noted in services-manifest.md. -->
+    <div id="offerBanner" class="bg-brandYellow text-brandDarkBlue border-b border-brandYellowHover">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-center gap-3">
+            <p class="text-xs sm:text-sm font-bold text-center" data-i18n="offerBanner">The Author's Start — December: Author Website + Google Business Profile + Catalogue &amp; Store Audit — $945 until Dec 31, 2026 (regular $1,035).</p>
+            <a href="offers.html" class="shrink-0 bg-brandDarkBlue text-white font-bold px-3 py-1.5 rounded-lg text-xs sm:text-sm transition hover:bg-brandBlue" data-i18n="offerBannerBtn">See the offer →</a>
+            <button type="button" onclick="dismissOfferBanner()" class="shrink-0 font-black text-xl leading-none px-1" aria-label="Dismiss">&times;</button>
+        </div>
+    </div>
+    <script>
+        function dismissOfferBanner() { var b = document.getElementById('offerBanner'); if (b) b.style.display = 'none'; try { sessionStorage.setItem('bw_offer_dec2026_dismissed', '1'); } catch (e) { /* ignore */ } }
+        try { if (sessionStorage.getItem('bw_offer_dec2026_dismissed') === '1') { var ob = document.getElementById('offerBanner'); if (ob) ob.style.display = 'none'; } } catch (e) { /* ignore */ }
+    </script>
     <main class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
         <div class="text-center space-y-2">
             <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue" data-i18n="svcTitle"></h1>
@@ -76,8 +146,8 @@ html, body { overflow-x: clip; }
                     <th class="px-4 py-4 text-left align-top min-w-[190px] text-sm font-black uppercase tracking-wider text-slate-500" data-i18n="tblFeature"></th><th class="px-4 py-4 text-left align-top min-w-[170px]"><a href="#svc1" class="flex items-start gap-2 font-black text-brandDarkBlue hover:underline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><span data-i18n="svc1Name"></span></a></th><th class="px-4 py-4 text-left align-top min-w-[170px]"><a href="#svc2" class="flex items-start gap-2 font-black text-brandDarkBlue hover:underline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="3.5" y="7" width="17" height="14"/><path d="M3.5 7 12 3l8.5 4"/><path d="M3.5 10.5h17"/><path d="M12 3v7.5"/></svg><span data-i18n="svc2Name"></span></a></th><th class="px-4 py-4 text-left align-top min-w-[170px]"><a href="#svc3" class="flex items-start gap-2 font-black text-brandDarkBlue hover:underline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M2.5 10 5 3.5h14L21.5 10"/><path d="M2.5 10q3.17 4 6.33 0 3.17 4 6.34 0 3.17 4 6.33 0"/><rect x="4.5" y="13.5" width="15" height="7.5"/><rect x="10" y="16" width="4" height="5"/></svg><span data-i18n="svc3Name"></span></a></th><th class="px-4 py-4 text-left align-top min-w-[170px]"><a href="#svc4" class="flex items-start gap-2 font-black text-brandDarkBlue hover:underline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="5" y="3" width="14" height="18.5" rx="1.5"/><rect x="9.5" y="1.5" width="5" height="4" rx="1"/><path d="M8.3 14l2.7 2.7 5.3-7"/></svg><span data-i18n="svc4Name"></span></a></th><th class="px-4 py-4 text-left align-top min-w-[170px]"><a href="#svc5" class="flex items-start gap-2 font-black text-brandDarkBlue hover:underline"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M12 21.5S5.5 15.9 5.5 11a6.5 6.5 0 1 1 13 0c0 4.9-6.5 10.5-6.5 10.5z"/><circle cx="12" cy="11" r="2.3"/></svg><span data-i18n="svc5Name"></span></a></th>
                 </tr></thead>
                 <tbody>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-3 text-sm font-black uppercase tracking-wider text-slate-500" data-i18n="tblTotal"></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$595</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$2,195</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$1,495</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$145</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$295</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td></tr>
                     <tr class="border-t border-slate-100 bg-blue-50/50"><td class="px-4 py-3 text-sm font-black uppercase tracking-wider text-slate-500" data-i18n="tblParts"></td><td class="px-4 py-3 text-sm font-bold text-brandDarkBlue" data-i18n="svc1Inst"></td><td class="px-4 py-3 text-sm font-bold text-brandDarkBlue" data-i18n="svc2Inst"></td><td class="px-4 py-3 text-sm font-bold text-brandDarkBlue" data-i18n="svc3Inst"></td><td class="px-4 py-3 text-sm font-bold text-brandDarkBlue" data-i18n="svc4Inst"></td><td class="px-4 py-3 text-sm font-bold text-brandDarkBlue" data-i18n="svc5Inst"></td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-3 text-sm font-black uppercase tracking-wider text-slate-500" data-i18n="tblTotal"></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$595</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$2,195</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$1,495</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$145</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td><td class="px-4 py-3"><span class="text-xl font-black text-brandDarkBlue">$295</span> <span class="text-xs font-bold text-slate-500" data-i18n="svcTotalWord"></span></td></tr>
 <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="r1"></td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td></tr>
 <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="r2"></td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td></tr>
 <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="r3"></td><td class="px-4 py-2.5 text-center text-base font-black text-brandBlue">✓</td><td class="px-4 py-2.5 text-center text-base font-black text-slate-300">—</td><td class="px-4 py-2.5 text-center text-base font-black text-slate-300">—</td><td class="px-4 py-2.5 text-center text-base font-black text-slate-300">—</td><td class="px-4 py-2.5 text-center text-base font-black text-slate-300">—</td></tr>
@@ -97,13 +167,13 @@ html, body { overflow-x: clip; }
             <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><span data-i18n="svc1Name"></span></h3>
             <p class="text-sm text-slate-600" data-i18n="svc1Desc"></p>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span class="text-2xl font-black text-brandDarkBlue">$595 <span class="text-sm" data-i18n="svcTotalWord"></span></span>
-                <span class="text-sm font-bold text-slate-500"><span data-i18n="svcPartsTotal"></span>: $636</span>
+                <span class="text-2xl font-black text-brandDarkBlue" data-i18n="svc1Inst"></span>
+                <span class="text-sm font-bold text-slate-500">$595 <span data-i18n="svcTotalWord"></span> · <span data-i18n="svcPartsTotal"></span>: $636</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://buy.stripe.com/bJe6oHbRl1h31Ee5pD3VC1P" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $595</a>
+                <a href="https://buy.stripe.com/5kQfZh8F9f7T5Uu9FT3VC1U" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $106<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/bJefZhbRl5xj6Yyg4h3VC1T" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $212<span data-i18n="svcPerMo"></span></a>
-                <a href="https://buy.stripe.com/5kQfZh8F9f7T5Uu9FT3VC1U" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $106<span data-i18n="svcPerMo"></span></a>
+                <a href="https://buy.stripe.com/bJe6oHbRl1h31Ee5pD3VC1P" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $595</a>
             </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
             <p class="text-xs font-semibold text-slate-500" data-i18n="svcBundleLine"></p>
@@ -112,13 +182,13 @@ html, body { overflow-x: clip; }
             <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="3.5" y="7" width="17" height="14"/><path d="M3.5 7 12 3l8.5 4"/><path d="M3.5 10.5h17"/><path d="M12 3v7.5"/></svg><span data-i18n="svc2Name"></span></h3>
             <p class="text-sm text-slate-600" data-i18n="svc2Desc"></p>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span class="text-2xl font-black text-brandDarkBlue">$2,195 <span class="text-sm" data-i18n="svcTotalWord"></span></span>
-                <span class="text-sm font-bold text-slate-500"><span data-i18n="svcPartsTotal"></span>: $2,346</span>
+                <span class="text-2xl font-black text-brandDarkBlue" data-i18n="svc2Inst"></span>
+                <span class="text-sm font-bold text-slate-500">$2,346,195 <span data-i18n="svcTotalWord"></span> · <span data-i18n="svcPartsTotal"></span>: $2,346,346</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $2,195</a>
+                <a href="https://buy.stripe.com/00waEXg7Be3Pgz819n3VC1W" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $391<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/eVq4gz2gLbVH96G3hv3VC1V" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $782<span data-i18n="svcPerMo"></span></a>
-                <a href="https://buy.stripe.com/00waEXg7Be3Pgz819n3VC1W" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $391<span data-i18n="svcPerMo"></span></a>
+                <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $2,195</a>
             </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
             <p class="text-xs font-semibold text-slate-500" data-i18n="svcBundleLine"></p>
@@ -127,13 +197,13 @@ html, body { overflow-x: clip; }
             <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M2.5 10 5 3.5h14L21.5 10"/><path d="M2.5 10q3.17 4 6.33 0 3.17 4 6.34 0 3.17 4 6.33 0"/><rect x="4.5" y="13.5" width="15" height="7.5"/><rect x="10" y="16" width="4" height="5"/></svg><span data-i18n="svc3Name"></span></h3>
             <p class="text-sm text-slate-600" data-i18n="svc3Desc"></p>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span class="text-2xl font-black text-brandDarkBlue">$1,495 <span class="text-sm" data-i18n="svcTotalWord"></span></span>
-                <span class="text-sm font-bold text-slate-500"><span data-i18n="svcPartsTotal"></span>: $1,602</span>
+                <span class="text-2xl font-black text-brandDarkBlue" data-i18n="svc3Inst"></span>
+                <span class="text-sm font-bold text-slate-500">$1,495,495 <span data-i18n="svcTotalWord"></span> · <span data-i18n="svcPartsTotal"></span>: $1,495,602</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://buy.stripe.com/6oU7sL08Df7T5Uu4lz3VC1R" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $1,495</a>
+                <a href="https://buy.stripe.com/5kQ14ncVp8JvbeOf0d3VC1Y" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $267<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/bJefZh3kP8Jv1Ee7xL3VC1X" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $534<span data-i18n="svcPerMo"></span></a>
-                <a href="https://buy.stripe.com/5kQ14ncVp8JvbeOf0d3VC1Y" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $267<span data-i18n="svcPerMo"></span></a>
+                <a href="https://buy.stripe.com/6oU7sL08Df7T5Uu4lz3VC1R" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $1,495</a>
             </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
             <p class="text-xs font-semibold text-slate-500" data-i18n="svcBundleLine"></p>
@@ -142,13 +212,13 @@ html, body { overflow-x: clip; }
             <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="5" y="3" width="14" height="18.5" rx="1.5"/><rect x="9.5" y="1.5" width="5" height="4" rx="1"/><path d="M8.3 14l2.7 2.7 5.3-7"/></svg><span data-i18n="svc4Name"></span></h3>
             <p class="text-sm text-slate-600" data-i18n="svc4Desc"></p>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span class="text-2xl font-black text-brandDarkBlue">$145 <span class="text-sm" data-i18n="svcTotalWord"></span></span>
-                <span class="text-sm font-bold text-slate-500"><span data-i18n="svcPartsTotal"></span>: $156</span>
+                <span class="text-2xl font-black text-brandDarkBlue" data-i18n="svc4Inst"></span>
+                <span class="text-sm font-bold text-slate-500">$14545 <span data-i18n="svcTotalWord"></span> · <span data-i18n="svcPartsTotal"></span>: $14556</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://buy.stripe.com/6oUaEX5sX6Bn2Ii05j3VC1v" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $145</a>
+                <a href="https://buy.stripe.com/6oU5kD6x17FrciS3hv3VC1M" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $26<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/3cIcN59Jdf7T2Ii8BP3VC1L" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $52<span data-i18n="svcPerMo"></span></a>
-                <a href="https://buy.stripe.com/6oU5kD6x17FrciS3hv3VC1M" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $26<span data-i18n="svcPerMo"></span></a>
+                <a href="https://buy.stripe.com/6oUaEX5sX6Bn2Ii05j3VC1v" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $145</a>
             </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
         </section>
@@ -156,23 +226,23 @@ html, body { overflow-x: clip; }
             <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M12 21.5S5.5 15.9 5.5 11a6.5 6.5 0 1 1 13 0c0 4.9-6.5 10.5-6.5 10.5z"/><circle cx="12" cy="11" r="2.3"/></svg><span data-i18n="svc5Name"></span></h3>
             <p class="text-sm text-slate-600" data-i18n="svc5Desc"></p>
             <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                <span class="text-2xl font-black text-brandDarkBlue">$295 <span class="text-sm" data-i18n="svcTotalWord"></span></span>
-                <span class="text-sm font-bold text-slate-500"><span data-i18n="svcPartsTotal"></span>: $318</span>
+                <span class="text-2xl font-black text-brandDarkBlue" data-i18n="svc5Inst"></span>
+                <span class="text-sm font-bold text-slate-500">$31895 <span data-i18n="svcTotalWord"></span> · <span data-i18n="svcPartsTotal"></span>: $318</span>
             </div>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://buy.stripe.com/3cI14nf3xbVH3Mmg4h3VC1S" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $295</a>
+                <a href="https://buy.stripe.com/bJeaEXf3x6Bn6Yyf0d3VC20" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $53<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/eVq8wPg7B5xj96G8BP3VC1Z" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $106<span data-i18n="svcPerMo"></span></a>
-                <a href="https://buy.stripe.com/bJeaEXf3x6Bn6Yyf0d3VC20" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $53<span data-i18n="svcPerMo"></span></a>
+                <a href="https://buy.stripe.com/3cI14nf3xbVH3Mmg4h3VC1S" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $295</a>
             </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
         </section>
         <section id="rent" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3 scroll-mt-24">
-            <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span>Rent — ElchRent</span></h3>
-            <p class="text-sm text-slate-600">Our own rental board: apartments and rooms in Wien, Praha, Amsterdam, Berlin, München, Bratislava and Budapest. Posting is free for landlords and partners; every listing is checked by the house before it goes live.</p>
+            <h3 class="text-xl font-black text-brandDarkBlue flex items-center gap-2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
+            <p class="text-sm text-slate-600" data-i18n="rentSvcText">Our own rental board: apartments and rooms in Wien, Praha, Amsterdam, Berlin, München, Bratislava and Budapest. Posting is free for landlords and partners; every listing is checked by the house before it goes live.</p>
             <div class="flex flex-wrap items-center gap-2">
-                <a href="https://elchrent.com" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow">Visit ElchRent · elchrent.com</a>
+                <a href="https://elchrent.com" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="rentSvcBtn">Visit ElchRent · elchrent.com</span></a>
             </div>
-            <p class="text-xs text-slate-500">Looking for a home, or have one to let? Start at ElchRent — the board speaks German, Czech, Dutch, Slovak, Hungarian and English.</p>
+            <p class="text-xs text-slate-500" data-i18n="rentSvcNote">Looking for a home, or have one to let? Start at ElchRent — the board speaks German, Czech, Dutch, Slovak, Hungarian and English.</p>
         </section>
         </div>
         <div class="space-y-4">
@@ -359,652 +429,7 @@ html, body { overflow-x: clip; }
         </div>
     </footer>
     <script>
-        const I18N = {
-        "en": {
-                "svcTitle": "Services — we build it for you",
-                "svcSub": "Fixed prices, no hourly meter. Built by the house behind this store — AI-assisted, disclosed plainly, delivered by email.",
-                "svcTotalWord": "total",
-                "svcNoTax": "No tax added — the total you see is the total you pay.",
-                "svcPayFull": "Pay in full",
-                "svcPayParts": "Pay in parts",
-                "svcPartsTotal": "Pay in parts total",
-                "svcPerMo": "/mo",
-                "svcMech": "Pay in parts runs as a monthly subscription that stops after your last payment — we cancel it the day the final payment lands; nothing continues after.",
-                "svc1Name": "Author Website",
-                "svc1Desc": "A complete author website — home, books, about and contact — built like our own house sites.",
-                "svc1Inst": "6 monthly payments of $106",
-                "svc2Name": "Publish-Ready Package",
-                "svc2Desc": "Cover design, EPUB + print formatting, and publishing setup for one book — ready to upload.",
-                "svc2Inst": "6 monthly payments of $391",
-                "svc3Name": "Storefront Build",
-                "svc3Desc": "Your own online store and catalogue with Stripe checkout — the same machinery as this store.",
-                "svc3Inst": "6 monthly payments of $267",
-                "svc4Name": "Catalogue & Store Audit",
-                "svc4Desc": "A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.",
-                "svc4Inst": "6 monthly payments of $26",
-                "svc5Name": "Google Business Profile Setup",
-                "svc5Desc": "We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.",
-                "svc5Inst": "6 monthly payments of $53",
-                "tblFeature": "What's included",
-                "tblTotal": "Total",
-                "tblParts": "Or in parts",
-                "r1": "Fixed price — no hourly meter",
-                "r2": "Work begins on payment — we contact you at your checkout email",
-                "r3": "Complete author website — home, books, about and contact",
-                "r4": "Cover design for one book",
-                "r5": "EPUB and print formatting for one book",
-                "r6": "Publishing setup for one book — ready to upload",
-                "r7": "Your own online store and catalogue with Stripe checkout",
-                "r8": "Written audit of pricing, metadata and listings, with the top fixes",
-                "r9": "Google listing end to end — categories, services, hours, photos, description and the map pin",
-                "r10": "More than one book, store or location",
-                "r11": "Ongoing monthly management or updates",
-                "exTitle": "Good to know",
-                "exNotTitle": "What is not included",
-                "exN1": "The Author Website covers one website with the four pages above. Extra pages, a shop, and ongoing updates are separate work — ask and we quote them plainly.",
-                "exN2": "The Publish-Ready Package covers one book. Editing the manuscript text itself is not part of it — you bring the finished text; we build the cover, the files and the publishing setup.",
-                "exN3": "The Storefront Build covers one store and its catalogue. The running costs of your own accounts — your domain and Stripe's own per-sale fees — stay yours, as they do on this store.",
-                "exN4": "The Audit is the written report with the top fixes. Making the fixes is separate work — many owners take the list and do it themselves.",
-                "exN5": "The Google Business Profile Setup covers one business at one location. Ongoing management of the listing is not included.",
-                "backStore": "← Back to the store",
-                "captureBtn": "Join the reader list",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Powered by Supabase.",
-                "footerUpload": "Upload your work",
-                "footerHouse": "House Site",
-                "footerTelegram": "Telegram Store",
-                "moreTitle": "More services",
-                "grpA": "Book production",
-                "grpB": "Marketing & web",
-                "pgDetails": "Details",
-                "unitWords": "per 10,000 words",
-                "unitHour": "per hour",
-                "unitMonth": "per month",
-                "xsvc6Name": "Copy Editing",
-                "xsvc7Name": "Substantive Editing",
-                "xsvc7Inst": "6 monthly payments of $80",
-                "xsvc8Name": "Proofreading",
-                "xsvc9Name": "Premium Cover Design",
-                "xsvc9Inst": "6 monthly payments of $62",
-                "xsvc10Name": "Back Cover Copywriting",
-                "xsvc10Inst": "6 monthly payments of $53",
-                "xsvc11Name": "Ebook Distribution Setup",
-                "xsvc11Inst": "6 monthly payments of $70",
-                "xsvc12Name": "KDP Setup",
-                "xsvc12Inst": "6 monthly payments of $70",
-                "xsvc13Name": "Book Promotion Plan",
-                "xsvc13Inst": "6 monthly payments of $88",
-                "xsvc14Name": "Author Marketing Strategy",
-                "xsvc14Inst": "6 monthly payments of $92",
-                "xsvc15Name": "Social Media Starter",
-                "xsvc15Inst": "6 monthly payments of $53",
-                "xsvc16Name": "Social Media Content Package",
-                "xsvc16Inst": "6 monthly payments of $106",
-                "xsvc17Name": "Website Updates — by the Hour",
-                "xsvc18Name": "Digital Catalogue & Menu Build",
-                "xsvc18Inst": "6 monthly payments of $79",
-                "xsvc19Name": "GBP Monthly Management",
-                "grpNames": "Names & registration",
-                "namesSub": "Before the website, the name: we check it against the registers, register the domain in your own account, and prepare business registrations. Preparation and guidance — the filing stays yours.",
-                "xsvc22Name": "Name Check & Shortlist",
-                "xsvc22Inst": "6 monthly payments of $26",
-                "xsvc23Name": "Name & Domain Setup",
-                "xsvc23Inst": "6 monthly payments of $53",
-                "xsvc24Name": "Registration Prep Pack",
-                "xsvc24Inst": "6 monthly payments of $53",
-                "svcBundleLine": "Name & Domain Setup included.",
-                "workTitle": "Our work — live examples",
-                "workSub": "Sites we designed and built ourselves, running today — open them and look around.",
-                "work1Name": "Kepler's Catalogue",
-                "work1Line": "A working online catalogue with more than a hundred books — search, categories and an item page for every title.",
-                "work2Name": "Musicband",
-                "work2Line": "A music platform with artist pages, tracks for sale and checkout — built for our own artists first.",
-                "work3Name": "House News",
-                "work3Line": "A daily news site publishing in five language editions, refreshed around the clock.",
-                "work4Name": "Miete in Wien — Vienna rentals board",
-                "work4Line": "A rentals board we designed and built for Vienna: listings with filters and all-in monthly prices, a partner back office and a landlord sign-in. Live now and open to its first partner listings.",
-                "work5Name": "Pronájem Praha — Prague rentals board",
-                "work5Line": "The Prague sister board, in Czech and English: listings with filters, energy-certificate classes and a partner back office. Live now and open to its first partner listings.",
-                "work6Name": "Huur Amsterdam — Amsterdam rentals board",
-                "work6Line": "The Amsterdam sister board, in Dutch and English: listings with filters, an energy label on every home and a partner back office. Live now and open to its first partner listings.",
-                "work7Name": "Miete Berlin — Berlin rentals board",
-                "work7Line": "The Berlin sister board, in German: listings with filters, an energy-certificate class on every home and a partner back office. Live now and open to its first partner listings.",
-                "work8Name": "Miete München — Munich rentals board",
-                "work8Line": "The Munich sister board, in German: listings with filters, an energy-certificate class on every home and a partner back office. Live now and open to its first partner listings.",
-                "visitBtn": "Visit",
-                "demoTitle": "See how yours could look",
-                "demoSub": "Small demo templates — open one and picture your own name on it.",
-                "demo1Name": "Author site demo",
-                "demo1Line": "The template behind the Author Website — hero, books shelf, about and contact.",
-                "demo2Name": "Shop demo",
-                "demo2Line": "The template behind the Storefront Build — product grid, prices and checkout buttons.",
-                "demo3Name": "Trades site demo",
-                "demo3Line": "The template behind the trades website and Google profile work — services, service area, reviews and a quote form.",
-                "demoOpen": "Open the demo",
-                "grpC": "Rentals & hospitality",
-                "xsvc20Name": "Rental Listing Launch",
-                "xsvc20Inst": "6 monthly payments of $53",
-                "xsvc21Name": "Book Direct Website for Hosts & Rental Managers",
-                "xsvc21Inst": "6 monthly payments of $267"
-        },
-        "de": {
-                "svcTitle": "Dienstleistungen — wir bauen es für Sie",
-                "svcSub": "Festpreise, kein Stundenzähler. Gebaut vom Haus hinter diesem Shop — KI-gestützt, offen deklariert, Lieferung per E-Mail.",
-                "svcTotalWord": "gesamt",
-                "svcNoTax": "Keine Steuer obendrauf — der Betrag, den Sie sehen, ist der Betrag, den Sie zahlen.",
-                "svcPayFull": "Auf einmal zahlen",
-                "svcPayParts": "In Raten zahlen",
-                "svcPartsTotal": "Gesamtbetrag in Raten",
-                "svcPerMo": "/Monat",
-                "svcMech": "Die Ratenzahlung läuft als monatliches Abo, das nach Ihrer letzten Zahlung endet — wir kündigen es am Tag, an dem die letzte Zahlung eingeht; danach läuft nichts weiter.",
-                "svc1Name": "Autoren-Website",
-                "svc1Desc": "Eine komplette Autoren-Website — Start, Bücher, Über mich und Kontakt — gebaut wie unsere eigenen Haus-Seiten.",
-                "svc1Inst": "6 Monatsraten à $106",
-                "svc2Name": "Publish-Ready-Paket",
-                "svc2Desc": "Cover-Design, EPUB- und Druckformatierung sowie Veröffentlichungs-Setup für ein Buch — bereit zum Hochladen.",
-                "svc2Inst": "6 Monatsraten à $391",
-                "svc3Name": "Shop-Aufbau",
-                "svc3Desc": "Ihr eigener Online-Shop mit Katalog und Stripe-Kasse — dieselbe Technik wie dieser Shop.",
-                "svc3Inst": "6 Monatsraten à $267",
-                "svc4Name": "Katalog- & Shop-Audit",
-                "svc4Desc": "Ein schriftliches Audit Ihres Katalogs und Shops: Preise, Metadaten und Einträge, mit den wichtigsten Korrekturen.",
-                "svc4Inst": "6 Monatsraten à $26",
-                "svc5Name": "Google-Unternehmensprofil einrichten",
-                "svc5Desc": "Wir bauen Ihren Google-Eintrag von Grund auf oder neu: Kategorien, Leistungen, Öffnungszeiten, Fotos, Beschreibung und Karten-Pin — damit Kunden Sie zuerst finden.",
-                "svc5Inst": "6 Monatsraten à $53",
-                "tblFeature": "Was enthalten ist",
-                "tblTotal": "Gesamtpreis",
-                "tblParts": "Oder in Raten",
-                "r1": "Festpreis — kein Stundenzähler",
-                "r2": "Arbeitsbeginn nach Zahlung — wir melden uns über Ihre Checkout-E-Mail",
-                "r3": "Komplette Autoren-Website — Start, Bücher, Über mich und Kontakt",
-                "r4": "Covergestaltung für ein Buch",
-                "r5": "EPUB- und Druckformatierung für ein Buch",
-                "r6": "Veröffentlichungs-Setup für ein Buch — bereit zum Hochladen",
-                "r7": "Ihr eigener Online-Shop und Katalog mit Stripe-Kasse",
-                "r8": "Schriftliches Audit von Preisen, Metadaten und Einträgen, mit den wichtigsten Korrekturen",
-                "r9": "Google-Eintrag von A bis Z — Kategorien, Leistungen, Öffnungszeiten, Fotos, Beschreibung und Karten-Pin",
-                "r10": "Mehr als ein Buch, ein Shop oder ein Standort",
-                "r11": "Laufende monatliche Betreuung oder Aktualisierungen",
-                "exTitle": "Gut zu wissen",
-                "exNotTitle": "Was nicht enthalten ist",
-                "exN1": "Die Autoren-Website umfasst eine Website mit den vier oben genannten Seiten. Zusätzliche Seiten, ein Shop und laufende Aktualisierungen sind separate Arbeiten — fragen Sie uns, wir nennen Ihnen den Preis offen.",
-                "exN2": "Das Publish-Ready-Paket umfasst ein Buch. Die Bearbeitung des Manuskripttexts selbst ist nicht Teil davon — Sie bringen den fertigen Text; wir bauen Cover, Dateien und das Veröffentlichungs-Setup.",
-                "exN3": "Der Storefront Build umfasst einen Shop und seinen Katalog. Die laufenden Kosten Ihrer eigenen Konten — Ihre Domain und Stripes eigene Gebühren pro Verkauf — bleiben Ihre, wie auch in diesem Store.",
-                "exN4": "Das Audit ist der schriftliche Bericht mit den wichtigsten Korrekturen. Die Umsetzung der Korrekturen ist separate Arbeit — viele Eigentümer nehmen die Liste und machen es selbst.",
-                "exN5": "Das Google-Unternehmensprofil-Setup umfasst ein Unternehmen an einem Standort. Die laufende Betreuung des Eintrags ist nicht enthalten.",
-                "backStore": "← Zurück zum Store",
-                "captureBtn": "Der Leserliste beitreten",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Betrieben mit Supabase.",
-                "footerUpload": "Ihr Werk hochladen",
-                "footerHouse": "Hausseite",
-                "footerTelegram": "Telegram-Shop",
-                "moreTitle": "Weitere Leistungen",
-                "grpA": "Buchproduktion",
-                "grpB": "Marketing & Web",
-                "pgDetails": "Details",
-                "unitWords": "pro 10.000 Wörter",
-                "unitHour": "pro Stunde",
-                "unitMonth": "pro Monat",
-                "xsvc6Name": "Lektorat (Copy Editing)",
-                "xsvc7Name": "Inhaltliches Lektorat",
-                "xsvc7Inst": "6 Monatsraten à $80",
-                "xsvc8Name": "Korrektorat",
-                "xsvc9Name": "Premium-Covergestaltung",
-                "xsvc9Inst": "6 Monatsraten à $62",
-                "xsvc10Name": "Text für die Buchrückseite",
-                "xsvc10Inst": "6 Monatsraten à $53",
-                "xsvc11Name": "E-Book-Vertriebs-Setup",
-                "xsvc11Inst": "6 Monatsraten à $70",
-                "xsvc12Name": "KDP-Setup",
-                "xsvc12Inst": "6 Monatsraten à $70",
-                "xsvc13Name": "Buch-Promotionsplan",
-                "xsvc13Inst": "6 Monatsraten à $88",
-                "xsvc14Name": "Autoren-Marketingstrategie",
-                "xsvc14Inst": "6 Monatsraten à $92",
-                "xsvc15Name": "Social-Media-Startpaket",
-                "xsvc15Inst": "6 Monatsraten à $53",
-                "xsvc16Name": "Social-Media-Content-Paket",
-                "xsvc16Inst": "6 Monatsraten à $106",
-                "xsvc17Name": "Website-Updates — stundenweise",
-                "xsvc18Name": "Digitaler Katalog- & Menübau",
-                "xsvc18Inst": "6 Monatsraten à $79",
-                "xsvc19Name": "GBP-Monatsbetreuung",
-                "grpNames": "Namen & Registrierung",
-                "namesSub": "Vor der Website kommt der Name: Wir prüfen ihn in den Registern, registrieren die Domain in Ihrem eigenen Konto und bereiten Firmenregistrierungen vor. Vorbereitung und Anleitung — die Einreichung bleibt Ihre.",
-                "xsvc22Name": "Namensprüfung & Auswahl",
-                "xsvc22Inst": "6 Monatsraten à $26",
-                "xsvc23Name": "Namens- & Domain-Setup",
-                "xsvc23Inst": "6 Monatsraten à $53",
-                "xsvc24Name": "Registrierungs-Vorbereitungspaket",
-                "xsvc24Inst": "6 Monatsraten à $53",
-                "svcBundleLine": "Namens- & Domain-Setup enthalten.",
-                "workTitle": "Unsere Arbeit — Live-Beispiele",
-                "workSub": "Seiten, die wir selbst entworfen und gebaut haben und die heute laufen — öffnen Sie sie und schauen Sie sich um.",
-                "work1Name": "Keplers Katalog",
-                "work1Line": "Ein funktionierender Online-Katalog mit über hundert Büchern — Suche, Kategorien und eine Artikelseite für jeden Titel.",
-                "work2Name": "Musicband",
-                "work2Line": "Eine Musikplattform mit Künstlerseiten, Titeln zum Verkauf und Kasse — zuerst für unsere eigenen Künstler gebaut.",
-                "work3Name": "Haus-Nachrichten",
-                "work3Line": "Eine tägliche Nachrichtenseite in fünf Sprachausgaben, rund um die Uhr aktualisiert.",
-                "work4Name": "Miete in Wien — Wohnungsbörse für Wien",
-                "work4Line": "Eine Wohnungsbörse, die wir für Wien entworfen und gebaut haben: Inserate mit Filtern und monatlichen Gesamtpreisen, ein Partner-Backoffice und ein Login für Vermieter. Jetzt live und offen für die ersten Partner-Inserate.",
-                "work5Name": "Pronájem Praha — Wohnungsbörse Prag",
-                "work5Line": "Die Prager Schwesterbörse, auf Tschechisch und Englisch: Inserate mit Filtern, Energieausweis-Klassen und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "work6Name": "Huur Amsterdam — Wohnungsbörse Amsterdam",
-                "work6Line": "Die Amsterdamer Schwesterbörse, auf Niederländisch und Englisch: Inserate mit Filtern, Energielabel bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "work7Name": "Miete Berlin — Wohnungsbörse Berlin",
-                "work7Line": "Die Berliner Schwesterbörse, auf Deutsch: Inserate mit Filtern, Energieausweis-Klasse bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "work8Name": "Miete München — Wohnungsbörse München",
-                "work8Line": "Die Münchner Schwesterbörse, auf Deutsch: Inserate mit Filtern, Energieausweis-Klasse bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "visitBtn": "Ansehen",
-                "demoTitle": "So könnte Ihre Seite aussehen",
-                "demoSub": "Kleine Demo-Vorlagen — öffnen Sie eine und stellen Sie sich Ihren eigenen Namen darauf vor.",
-                "demo1Name": "Demo: Autoren-Seite",
-                "demo1Line": "Die Vorlage hinter der Autoren-Website — Hero, Bücherregal, Über mich und Kontakt.",
-                "demo2Name": "Demo: Shop",
-                "demo2Line": "Die Vorlage hinter dem Shop-Aufbau — Produktgitter, Preise und Kassen-Buttons.",
-                "demo3Name": "Demo: Handwerker-Seite",
-                "demo3Line": "Die Vorlage für Handwerker-Website und Google-Profil — Leistungen, Gebiet, Bewertungen und Anfrageformular.",
-                "demoOpen": "Demo öffnen",
-                "grpC": "Vermietung & Gastgewerbe",
-                "xsvc20Name": "Rental Listing Launch",
-                "xsvc20Inst": "6 Monatsraten à $53",
-                "xsvc21Name": "Direktbuchungs-Website für Gastgeber & Verwalter",
-                "xsvc21Inst": "6 Monatsraten à $267"
-        },
-        "fr": {
-                "svcTitle": "Services — nous le construisons pour vous",
-                "svcSub": "Prix fixes, sans compteur horaire. Construit par la maison derrière cette boutique — assisté par IA, déclaré ouvertement, livré par e-mail.",
-                "svcTotalWord": "au total",
-                "svcNoTax": "Aucune taxe ajoutée — le total que vous voyez est le total que vous payez.",
-                "svcPayFull": "Payer en une fois",
-                "svcPayParts": "Payer en plusieurs fois",
-                "svcPartsTotal": "Total en plusieurs fois",
-                "svcPerMo": "/mois",
-                "svcMech": "Le paiement en plusieurs fois fonctionne comme un abonnement mensuel qui s'arrête après votre dernier paiement — nous l'annulons le jour où le dernier paiement arrive ; rien ne continue ensuite.",
-                "svc1Name": "Site d'auteur",
-                "svc1Desc": "Un site d'auteur complet — accueil, livres, à propos et contact — construit comme nos propres sites.",
-                "svc1Inst": "6 paiements mensuels de $106",
-                "svc2Name": "Pack prêt à publier",
-                "svc2Desc": "Couverture, formatage EPUB et impression, et configuration de publication pour un livre — prêt à téléverser.",
-                "svc2Inst": "6 paiements mensuels de $391",
-                "svc3Name": "Boutique en ligne",
-                "svc3Desc": "Votre propre boutique et catalogue avec paiement Stripe — la même mécanique que cette boutique.",
-                "svc3Inst": "6 paiements mensuels de $267",
-                "svc4Name": "Audit catalogue & boutique",
-                "svc4Desc": "Un audit écrit de votre catalogue et de votre boutique : prix, métadonnées et fiches, avec les corrections prioritaires.",
-                "svc4Inst": "6 paiements mensuels de $26",
-                "svc5Name": "Configuration de la fiche Google",
-                "svc5Desc": "Nous créons ou reconstruisons votre fiche Google de bout en bout : catégories, services, horaires, photos, description et épingle sur la carte — pour que les clients vous trouvent en premier.",
-                "svc5Inst": "6 paiements mensuels de $53",
-                "tblFeature": "Ce qui est inclus",
-                "tblTotal": "Total",
-                "tblParts": "Ou en plusieurs fois",
-                "r1": "Prix fixe — pas de compteur horaire",
-                "r2": "Le travail commence au paiement — nous vous contactons à votre courriel de commande",
-                "r3": "Site d'auteur complet — accueil, livres, à propos et contact",
-                "r4": "Conception de couverture pour un livre",
-                "r5": "Formatage EPUB et impression pour un livre",
-                "r6": "Configuration de publication pour un livre — prêt à téléverser",
-                "r7": "Votre propre boutique en ligne et catalogue avec paiement Stripe",
-                "r8": "Audit écrit des prix, des métadonnées et des fiches, avec les corrections principales",
-                "r9": "Fiche Google de bout en bout — catégories, services, horaires, photos, description et épingle sur la carte",
-                "r10": "Plus d'un livre, d'une boutique ou d'un lieu",
-                "r11": "Gestion mensuelle continue ou mises à jour",
-                "exTitle": "Bon à savoir",
-                "exNotTitle": "Ce qui n'est pas inclus",
-                "exN1": "Le site d'auteur couvre un site avec les quatre pages ci-dessus. Les pages supplémentaires, une boutique et les mises à jour continues sont un travail séparé — demandez, nous vous donnons le prix franchement.",
-                "exN2": "Le forfait Publish-Ready couvre un livre. La révision du texte du manuscrit lui-même n'en fait pas partie — vous apportez le texte final ; nous construisons la couverture, les fichiers et la configuration de publication.",
-                "exN3": "Le Storefront Build couvre une boutique et son catalogue. Les coûts courants de vos propres comptes — votre domaine et les frais par vente de Stripe — restent les vôtres, comme dans cette boutique.",
-                "exN4": "L'audit est le rapport écrit avec les corrections principales. Faire les corrections est un travail séparé — beaucoup de propriétaires prennent la liste et le font eux-mêmes.",
-                "exN5": "La configuration de la fiche Google couvre une entreprise à un seul endroit. La gestion continue de la fiche n'est pas incluse.",
-                "backStore": "← Retour à la boutique",
-                "captureBtn": "Rejoindre la liste des lecteurs",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Propulsé par Supabase.",
-                "footerUpload": "Publiez votre œuvre",
-                "footerHouse": "Site de la maison",
-                "footerTelegram": "Boutique Telegram",
-                "moreTitle": "Plus de services",
-                "grpA": "Production du livre",
-                "grpB": "Marketing et web",
-                "pgDetails": "Détails",
-                "unitWords": "par 10 000 mots",
-                "unitHour": "par heure",
-                "unitMonth": "par mois",
-                "xsvc6Name": "Correction-révision",
-                "xsvc7Name": "Révision de fond",
-                "xsvc7Inst": "6 paiements mensuels de $80",
-                "xsvc8Name": "Relecture finale",
-                "xsvc9Name": "Conception de couverture premium",
-                "xsvc9Inst": "6 paiements mensuels de $62",
-                "xsvc10Name": "Texte de quatrième de couverture",
-                "xsvc10Inst": "6 paiements mensuels de $53",
-                "xsvc11Name": "Configuration de distribution ebook",
-                "xsvc11Inst": "6 paiements mensuels de $70",
-                "xsvc12Name": "Configuration KDP",
-                "xsvc12Inst": "6 paiements mensuels de $70",
-                "xsvc13Name": "Plan de promotion du livre",
-                "xsvc13Inst": "6 paiements mensuels de $88",
-                "xsvc14Name": "Stratégie marketing d'auteur",
-                "xsvc14Inst": "6 paiements mensuels de $92",
-                "xsvc15Name": "Démarrage réseaux sociaux",
-                "xsvc15Inst": "6 paiements mensuels de $53",
-                "xsvc16Name": "Forfait de contenu réseaux sociaux",
-                "xsvc16Inst": "6 paiements mensuels de $106",
-                "xsvc17Name": "Mises à jour de site — à l'heure",
-                "xsvc18Name": "Catalogue et menu numériques",
-                "xsvc18Inst": "6 paiements mensuels de $79",
-                "xsvc19Name": "Gestion mensuelle de la fiche Google",
-                "grpNames": "Noms et enregistrement",
-                "namesSub": "Avant le site, le nom : nous le vérifions dans les registres, enregistrons le domaine dans votre propre compte et préparons les enregistrements d'entreprise. Préparation et accompagnement — le dépôt reste le vôtre.",
-                "xsvc22Name": "Vérification de nom et sélection",
-                "xsvc22Inst": "6 paiements mensuels de $26",
-                "xsvc23Name": "Configuration nom et domaine",
-                "xsvc23Inst": "6 paiements mensuels de $53",
-                "xsvc24Name": "Pack de préparation à l'enregistrement",
-                "xsvc24Inst": "6 paiements mensuels de $53",
-                "svcBundleLine": "Configuration du nom et du domaine incluse.",
-                "workTitle": "Notre travail — exemples en direct",
-                "workSub": "Des sites que nous avons conçus et construits nous-mêmes, en ligne aujourd'hui — ouvrez-les et regardez.",
-                "work1Name": "Catalogue de Kepler",
-                "work1Line": "Un catalogue en ligne fonctionnel avec plus d'une centaine de livres — recherche, catégories et une page pour chaque titre.",
-                "work2Name": "Musicband",
-                "work2Line": "Une plateforme musicale avec pages d'artistes, titres en vente et paiement — construite d'abord pour nos propres artistes.",
-                "work3Name": "Journal de la maison",
-                "work3Line": "Un site d'actualités quotidien en cinq éditions linguistiques, actualisé en continu.",
-                "work4Name": "Miete in Wien — locations à Vienne",
-                "work4Line": "Un portail de location que nous avons conçu et construit pour Vienne : annonces avec filtres et prix mensuels tout compris, un espace partenaire et une connexion pour les bailleurs. En ligne, ouvert à ses premières annonces partenaires.",
-                "work5Name": "Pronájem Praha — locations à Prague",
-                "work5Line": "Le portail sœur de Prague, en tchèque et en anglais : annonces avec filtres, classes de certificat énergétique et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "work6Name": "Huur Amsterdam — locations à Amsterdam",
-                "work6Line": "Le portail sœur d'Amsterdam, en néerlandais et en anglais : annonces avec filtres, étiquette énergie pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "work7Name": "Miete Berlin — locations à Berlin",
-                "work7Line": "Le portail sœur de Berlin, en allemand : annonces avec filtres, classe de certificat énergétique pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "work8Name": "Miete München — locations à Munich",
-                "work8Line": "Le portail sœur de Munich, en allemand : annonces avec filtres, classe de certificat énergétique pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "visitBtn": "Visiter",
-                "demoTitle": "À quoi le vôtre pourrait ressembler",
-                "demoSub": "De petits modèles de démonstration — ouvrez-en un et imaginez votre nom dessus.",
-                "demo1Name": "Démo : site d'auteur",
-                "demo1Line": "Le modèle derrière le site d'auteur — hero, étagère de livres, à propos et contact.",
-                "demo2Name": "Démo : boutique",
-                "demo2Line": "Le modèle derrière la boutique en ligne — grille de produits, prix et boutons de paiement.",
-                "demo3Name": "Démo : site d'artisan",
-                "demo3Line": "Le modèle pour site d'artisan et fiche Google — services, zone, avis et formulaire de devis.",
-                "demoOpen": "Ouvrir la démo",
-                "grpC": "Location et hébergement",
-                "xsvc20Name": "Lancement d'annonces de location",
-                "xsvc20Inst": "6 paiements mensuels de $53",
-                "xsvc21Name": "Site de réservation directe pour hôtes et gestionnaires",
-                "xsvc21Inst": "6 paiements mensuels de $267"
-        },
-        "uk": {
-                "svcTitle": "Послуги — ми будуємо це для вас",
-                "svcSub": "Фіксовані ціни, без погодинного лічильника. Зроблено домом, що стоїть за цим магазином — за участі ШІ, відкрито зазначено, доставка електронною поштою.",
-                "svcTotalWord": "разом",
-                "svcNoTax": "Жодного податку зверху — сума, яку ви бачите, це сума, яку ви платите.",
-                "svcPayFull": "Сплатити повністю",
-                "svcPayParts": "Сплатити частинами",
-                "svcPartsTotal": "Разом частинами",
-                "svcPerMo": "/міс",
-                "svcMech": "Оплата частинами працює як щомісячна підписка, що припиняється після вашого останнього платежу — ми скасовуємо її в день надходження останнього платежу; далі нічого не триває.",
-                "svc1Name": "Сайт автора",
-                "svc1Desc": "Повноцінний сайт автора — головна, книги, про автора і контакти — збудований як наші власні сайти.",
-                "svc1Inst": "6 щомісячних платежів по $106",
-                "svc2Name": "Пакет «Готово до публікації»",
-                "svc2Desc": "Дизайн обкладинки, форматування EPUB і друку та налаштування публікації для однієї книги — готово до завантаження.",
-                "svc2Inst": "6 щомісячних платежів по $391",
-                "svc3Name": "Побудова магазину",
-                "svc3Desc": "Ваш власний онлайн-магазин і каталог з оплатою Stripe — та сама техніка, що й у цьому магазині.",
-                "svc3Inst": "6 щомісячних платежів по $267",
-                "svc4Name": "Аудит каталогу й магазину",
-                "svc4Desc": "Письмовий аудит вашого каталогу й магазину: ціни, метадані та картки, з головними виправленнями.",
-                "svc4Inst": "6 щомісячних платежів по $26",
-                "svc5Name": "Налаштування профілю Google",
-                "svc5Desc": "Ми створюємо або перебудовуємо ваш запис у Google від початку до кінця: категорії, послуги, години, фото, опис і мітку на карті — щоб клієнти знаходили вас першими.",
-                "svc5Inst": "6 щомісячних платежів по $53",
-                "tblFeature": "Що входить",
-                "tblTotal": "Разом",
-                "tblParts": "Або частинами",
-                "r1": "Фіксована ціна — без погодинного лічильника",
-                "r2": "Робота починається після оплати — ми напишемо вам на пошту з оформлення замовлення",
-                "r3": "Повний сайт автора — головна, книги, про автора і контакти",
-                "r4": "Дизайн обкладинки для однієї книги",
-                "r5": "Форматування EPUB і друку для однієї книги",
-                "r6": "Налаштування публікації для однієї книги — готово до завантаження",
-                "r7": "Ваш власний інтернет-магазин і каталог з оплатою Stripe",
-                "r8": "Письмовий аудит цін, метаданих і описів, з головними виправленнями",
-                "r9": "Профіль Google від початку до кінця — категорії, послуги, години, фото, опис і мітка на карті",
-                "r10": "Більше однієї книги, магазину чи локації",
-                "r11": "Постійний щомісячний супровід чи оновлення",
-                "exTitle": "Варто знати",
-                "exNotTitle": "Що не входить",
-                "exN1": "Сайт автора охоплює один сайт із чотирма сторінками вище. Додаткові сторінки, магазин і постійні оновлення — окрема робота; запитайте, і ми чесно назвемо ціну.",
-                "exN2": "Пакет Publish-Ready охоплює одну книгу. Редагування самого тексту рукопису до нього не входить — ви приносите готовий текст; ми робимо обкладинку, файли й налаштування публікації.",
-                "exN3": "Storefront Build охоплює один магазин і його каталог. Поточні витрати ваших власних акаунтів — ваш домен і власні комісії Stripe з продажу — залишаються вашими, як і в цьому магазині.",
-                "exN4": "Аудит — це письмовий звіт із головними виправленнями. Внесення виправлень — окрема робота; багато власників беруть список і роблять самі.",
-                "exN5": "Налаштування профілю Google охоплює один бізнес в одній локації. Постійний супровід профілю не входить.",
-                "backStore": "← Назад до магазину",
-                "captureBtn": "Приєднатися до списку читачів",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Працює на Supabase.",
-                "footerUpload": "Завантажити свою роботу",
-                "footerHouse": "Головний сайт",
-                "footerTelegram": "Магазин у Telegram",
-                "moreTitle": "Ще послуги",
-                "grpA": "Виробництво книги",
-                "grpB": "Маркетинг і веб",
-                "pgDetails": "Деталі",
-                "unitWords": "за 10 000 слів",
-                "unitHour": "за годину",
-                "unitMonth": "на місяць",
-                "xsvc6Name": "Літературне редагування",
-                "xsvc7Name": "Змістове редагування",
-                "xsvc7Inst": "6 щомісячних платежів по $80",
-                "xsvc8Name": "Коректура",
-                "xsvc9Name": "Преміальний дизайн обкладинки",
-                "xsvc9Inst": "6 щомісячних платежів по $62",
-                "xsvc10Name": "Текст для задньої обкладинки",
-                "xsvc10Inst": "6 щомісячних платежів по $53",
-                "xsvc11Name": "Налаштування дистрибуції електронних книг",
-                "xsvc11Inst": "6 щомісячних платежів по $70",
-                "xsvc12Name": "Налаштування KDP",
-                "xsvc12Inst": "6 щомісячних платежів по $70",
-                "xsvc13Name": "План просування книги",
-                "xsvc13Inst": "6 щомісячних платежів по $88",
-                "xsvc14Name": "Маркетингова стратегія автора",
-                "xsvc14Inst": "6 щомісячних платежів по $92",
-                "xsvc15Name": "Стартовий пакет соцмереж",
-                "xsvc15Inst": "6 щомісячних платежів по $53",
-                "xsvc16Name": "Пакет контенту для соцмереж",
-                "xsvc16Inst": "6 щомісячних платежів по $106",
-                "xsvc17Name": "Оновлення сайту — погодинно",
-                "xsvc18Name": "Цифровий каталог і меню",
-                "xsvc18Inst": "6 щомісячних платежів по $79",
-                "xsvc19Name": "Щомісячний супровід профілю Google",
-                "grpNames": "Назви та реєстрація",
-                "namesSub": "Перед сайтом — назва: ми перевіряємо її в реєстрах, реєструємо домен у вашому власному акаунті та готуємо реєстрацію бізнесу. Підготовка та супровід — подання залишається за вами.",
-                "xsvc22Name": "Перевірка назви та список",
-                "xsvc22Inst": "6 щомісячних платежів по $26",
-                "xsvc23Name": "Налаштування назви й домену",
-                "xsvc23Inst": "6 щомісячних платежів по $53",
-                "xsvc24Name": "Пакет підготовки реєстрації",
-                "xsvc24Inst": "6 щомісячних платежів по $53",
-                "svcBundleLine": "Налаштування назви й домену включено.",
-                "workTitle": "Наша робота — живі приклади",
-                "workSub": "Сайти, які ми самі спроєктували й побудували і які працюють сьогодні, — відкрийте й подивіться.",
-                "work1Name": "Каталог Кеплера",
-                "work1Line": "Робочий онлайн-каталог із понад сотнею книг — пошук, категорії та сторінка для кожного видання.",
-                "work2Name": "Musicband",
-                "work2Line": "Музична платформа зі сторінками артистів, треками на продаж і оплатою — спершу побудована для власних артистів.",
-                "work3Name": "Новини дому",
-                "work3Line": "Щоденний новинний сайт у п'яти мовних виданнях, що оновлюється цілодобово.",
-                "work4Name": "Miete in Wien — дошка оренди у Відні",
-                "work4Line": "Дошка оренди, яку ми спроєктували й побудували для Відня: оголошення з фільтрами та щомісячними цінами «все включено», кабінет партнера та вхід для орендодавців. Уже працює й відкрита для перших партнерських оголошень.",
-                "work5Name": "Pronájem Praha — дошка оренди у Празі",
-                "work5Line": "Празька сестринська дошка чеською та англійською: оголошення з фільтрами, класи енергетичних сертифікатів і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "work6Name": "Huur Amsterdam — дошка оренди в Амстердамі",
-                "work6Line": "Амстердамська сестринська дошка нідерландською та англійською: оголошення з фільтрами, енергетична етикетка у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "work7Name": "Miete Berlin — дошка оренди в Берліні",
-                "work7Line": "Берлінська сестринська дошка німецькою: оголошення з фільтрами, клас енергетичного сертифіката у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "work8Name": "Miete München — дошка оренди в Мюнхені",
-                "work8Line": "Мюнхенська сестринська дошка німецькою: оголошення з фільтрами, клас енергетичного сертифіката у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "visitBtn": "Відвідати",
-                "demoTitle": "Як може виглядати ваш сайт",
-                "demoSub": "Невеликі демо-шаблони — відкрийте один і уявіть на ньому своє ім'я.",
-                "demo1Name": "Демо: сайт автора",
-                "demo1Line": "Шаблон послуги «Сайт автора» — головний блок, полиця книг, про автора і контакт.",
-                "demo2Name": "Демо: магазин",
-                "demo2Line": "Шаблон послуги «Побудова магазину» — сітка товарів, ціни та кнопки оплати.",
-                "demo3Name": "Демо: сайт майстрів",
-                "demo3Line": "Шаблон для сайту майстрів і профілю Google — послуги, район, відгуки та форма запиту.",
-                "demoOpen": "Відкрити демо",
-                "grpC": "Оренда й гостинність",
-                "xsvc20Name": "Запуск оголошень оренди",
-                "xsvc20Inst": "6 щомісячних платежів по $53",
-                "xsvc21Name": "Сайт прямого бронювання для господарів і управителів оренди",
-                "xsvc21Inst": "6 щомісячних платежів по $267"
-        },
-        "ru": {
-                "svcTitle": "Услуги — мы строим это для вас",
-                "svcSub": "Фиксированные цены, без почасового счётчика. Сделано домом, стоящим за этим магазином — с участием ИИ, открыто указано, доставка по электронной почте.",
-                "svcTotalWord": "итого",
-                "svcNoTax": "Никакого налога сверху — сумма, которую вы видите, это сумма, которую вы платите.",
-                "svcPayFull": "Оплатить полностью",
-                "svcPayParts": "Оплатить частями",
-                "svcPartsTotal": "Итого частями",
-                "svcPerMo": "/мес",
-                "svcMech": "Оплата частями работает как ежемесячная подписка, которая прекращается после вашего последнего платежа — мы отменяем её в день поступления последнего платежа; дальше ничего не продолжается.",
-                "svc1Name": "Сайт автора",
-                "svc1Desc": "Полноценный сайт автора — главная, книги, об авторе и контакты — построенный как наши собственные сайты.",
-                "svc1Inst": "6 ежемесячных платежей по $106",
-                "svc2Name": "Пакет «Готово к публикации»",
-                "svc2Desc": "Дизайн обложки, форматирование EPUB и печати и настройка публикации для одной книги — готово к загрузке.",
-                "svc2Inst": "6 ежемесячных платежей по $391",
-                "svc3Name": "Построение магазина",
-                "svc3Desc": "Ваш собственный онлайн-магазин и каталог с оплатой Stripe — та же техника, что и у этого магазина.",
-                "svc3Inst": "6 ежемесячных платежей по $267",
-                "svc4Name": "Аудит каталога и магазина",
-                "svc4Desc": "Письменный аудит вашего каталога и магазина: цены, метаданные и карточки, с главными исправлениями.",
-                "svc4Inst": "6 ежемесячных платежей по $26",
-                "svc5Name": "Настройка профиля Google",
-                "svc5Desc": "Мы создаём или перестраиваем ваш профиль в Google от начала до конца: категории, услуги, часы, фото, описание и метку на карте — чтобы клиенты находили вас первыми.",
-                "svc5Inst": "6 ежемесячных платежей по $53",
-                "tblFeature": "Что входит",
-                "tblTotal": "Итого",
-                "tblParts": "Или частями",
-                "r1": "Фиксированная цена — без счётчика часов",
-                "r2": "Работа начинается после оплаты — мы напишем вам на почту из оформления заказа",
-                "r3": "Полный сайт автора — главная, книги, об авторе и контакты",
-                "r4": "Дизайн обложки для одной книги",
-                "r5": "Форматирование EPUB и печати для одной книги",
-                "r6": "Настройка публикации для одной книги — готово к загрузке",
-                "r7": "Ваш собственный интернет-магазин и каталог с оплатой Stripe",
-                "r8": "Письменный аудит цен, метаданных и описаний, с главными исправлениями",
-                "r9": "Профиль Google от начала до конца — категории, услуги, часы, фото, описание и метка на карте",
-                "r10": "Больше одной книги, магазина или локации",
-                "r11": "Постоянное ежемесячное сопровождение или обновления",
-                "exTitle": "Стоит знать",
-                "exNotTitle": "Что не входит",
-                "exN1": "Сайт автора охватывает один сайт с четырьмя страницами выше. Дополнительные страницы, магазин и постоянные обновления — отдельная работа; спросите, и мы честно назовём цену.",
-                "exN2": "Пакет Publish-Ready охватывает одну книгу. Редактирование самого текста рукописи в него не входит — вы приносите готовый текст; мы делаем обложку, файлы и настройку публикации.",
-                "exN3": "Storefront Build охватывает один магазин и его каталог. Текущие расходы ваших собственных аккаунтов — ваш домен и собственные комиссии Stripe с продажи — остаются вашими, как и в этом магазине.",
-                "exN4": "Аудит — это письменный отчёт с главными исправлениями. Внесение исправлений — отдельная работа; многие владельцы берут список и делают сами.",
-                "exN5": "Настройка профиля Google охватывает один бизнес в одной локации. Постоянное сопровождение профиля не входит.",
-                "backStore": "← Назад в магазин",
-                "captureBtn": "Присоединиться к списку читателей",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Работает на Supabase.",
-                "footerUpload": "Загрузить свою работу",
-                "footerHouse": "Главный сайт",
-                "footerTelegram": "Магазин в Telegram",
-                "moreTitle": "Ещё услуги",
-                "grpA": "Производство книги",
-                "grpB": "Маркетинг и веб",
-                "pgDetails": "Подробнее",
-                "unitWords": "за 10 000 слов",
-                "unitHour": "за час",
-                "unitMonth": "в месяц",
-                "xsvc6Name": "Литературная редактура",
-                "xsvc7Name": "Содержательная редактура",
-                "xsvc7Inst": "6 ежемесячных платежей по $80",
-                "xsvc8Name": "Корректура",
-                "xsvc9Name": "Премиальный дизайн обложки",
-                "xsvc9Inst": "6 ежемесячных платежей по $62",
-                "xsvc10Name": "Текст для задней обложки",
-                "xsvc10Inst": "6 ежемесячных платежей по $53",
-                "xsvc11Name": "Настройка дистрибуции электронных книг",
-                "xsvc11Inst": "6 ежемесячных платежей по $70",
-                "xsvc12Name": "Настройка KDP",
-                "xsvc12Inst": "6 ежемесячных платежей по $70",
-                "xsvc13Name": "План продвижения книги",
-                "xsvc13Inst": "6 ежемесячных платежей по $88",
-                "xsvc14Name": "Маркетинговая стратегия автора",
-                "xsvc14Inst": "6 ежемесячных платежей по $92",
-                "xsvc15Name": "Стартовый пакет соцсетей",
-                "xsvc15Inst": "6 ежемесячных платежей по $53",
-                "xsvc16Name": "Пакет контента для соцсетей",
-                "xsvc16Inst": "6 ежемесячных платежей по $106",
-                "xsvc17Name": "Обновления сайта — по часам",
-                "xsvc18Name": "Цифровой каталог и меню",
-                "xsvc18Inst": "6 ежемесячных платежей по $79",
-                "xsvc19Name": "Ежемесячное сопровождение профиля Google",
-                "grpNames": "Названия и регистрация",
-                "namesSub": "Перед сайтом — название: мы проверяем его в реестрах, регистрируем домен в вашем собственном аккаунте и готовим регистрацию бизнеса. Подготовка и сопровождение — подача остаётся за вами.",
-                "xsvc22Name": "Проверка названия и список",
-                "xsvc22Inst": "6 ежемесячных платежей по $26",
-                "xsvc23Name": "Настройка названия и домена",
-                "xsvc23Inst": "6 ежемесячных платежей по $53",
-                "xsvc24Name": "Пакет подготовки регистрации",
-                "xsvc24Inst": "6 ежемесячных платежей по $53",
-                "svcBundleLine": "Настройка названия и домена включена.",
-                "workTitle": "Наша работа — живые примеры",
-                "workSub": "Сайты, которые мы сами спроектировали и построили и которые работают сегодня, — откройте и посмотрите.",
-                "work1Name": "Каталог Кеплера",
-                "work1Line": "Работающий онлайн-каталог из более чем сотни книг — поиск, категории и страница для каждого издания.",
-                "work2Name": "Musicband",
-                "work2Line": "Музыкальная платформа со страницами артистов, треками на продажу и оплатой — сначала построена для собственных артистов.",
-                "work3Name": "Новости дома",
-                "work3Line": "Ежедневный новостной сайт в пяти языковых изданиях, обновляется круглосуточно.",
-                "work4Name": "Miete in Wien — доска аренды в Вене",
-                "work4Line": "Доска аренды, которую мы спроектировали и построили для Вены: объявления с фильтрами и ежемесячными ценами «всё включено», кабинет партнёра и вход для арендодателей. Уже работает и открыта для первых партнёрских объявлений.",
-                "work5Name": "Pronájem Praha — доска аренды в Праге",
-                "work5Line": "Пражская сестринская доска на чешском и английском: объявления с фильтрами, классы энергетических сертификатов и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "work6Name": "Huur Amsterdam — доска аренды в Амстердаме",
-                "work6Line": "Амстердамская сестринская доска на нидерландском и английском: объявления с фильтрами, энергетическая этикетка у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "work7Name": "Miete Berlin — доска аренды в Берлине",
-                "work7Line": "Берлинская сестринская доска на немецком: объявления с фильтрами, класс энергетического сертификата у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "work8Name": "Miete München — доска аренды в Мюнхене",
-                "work8Line": "Мюнхенская сестринская доска на немецком: объявления с фильтрами, класс энергетического сертификата у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "visitBtn": "Открыть",
-                "demoTitle": "Как может выглядеть ваш сайт",
-                "demoSub": "Небольшие демо-шаблоны — откройте один и представьте на нём своё имя.",
-                "demo1Name": "Демо: сайт автора",
-                "demo1Line": "Шаблон услуги «Сайт автора» — главный блок, полка книг, об авторе и контакт.",
-                "demo2Name": "Демо: магазин",
-                "demo2Line": "Шаблон услуги «Построение магазина» — сетка товаров, цены и кнопки оплаты.",
-                "demo3Name": "Демо: сайт мастеров",
-                "demo3Line": "Шаблон для сайта мастеров и профиля Google — услуги, район, отзывы и форма запроса.",
-                "demoOpen": "Открыть демо",
-                "grpC": "Аренда и гостеприимство",
-                "xsvc20Name": "Запуск объявлений аренды",
-                "xsvc20Inst": "6 ежемесячных платежей по $53",
-                "xsvc21Name": "Сайт прямого бронирования для хозяев и управляющих арендой",
-                "xsvc21Inst": "6 ежемесячных платежей по $267"
-        }
-};
-        let curLang = 'en';
-        try { const s = localStorage.getItem('bw_lang'); if (s && I18N[s]) curLang = s; } catch (e) { /* ignore */ }
-        function t(k) { return (I18N[curLang] && I18N[curLang][k]) || I18N.en[k] || k; }
-        function applyLang(lang) {
-            curLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (v) el.innerHTML = v; });
-            document.querySelectorAll('[data-lang-btn]').forEach(b => {
-                const on = b.getAttribute('data-lang-btn') === lang;
-                b.classList.toggle('bg-brandYellow', on);
-                b.classList.toggle('text-brandDarkBlue', on);
-            });
-        }
-        function setLang(lang) { try { localStorage.setItem('bw_lang', lang); } catch (e) { /* ignore */ } applyLang(lang); }
-        document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
+                                                document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
         (function () {
             var b = document.getElementById('bwMenuBtn'), n = document.getElementById('bwTopNav');
             if (!b || !n) return;

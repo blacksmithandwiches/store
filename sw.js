@@ -1,6 +1,10 @@
 /* Blacksmith & Witches PWA service worker — shell cache only.
    Cross-origin requests (Supabase, CDNs) are never intercepted. */
-const CACHE = 'bw-shell-v1';
+/* v2 (Nov 28, 2026): bumped when bw-i18n.js (the shared dictionary)
+   entered the shell — subresources are cache-first below, so any future
+   dictionary update must bump this version again or returning visitors
+   keep the old dictionary while pages stay fresh. */
+const CACHE = 'bw-shell-v2';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())

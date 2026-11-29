@@ -36,47 +36,104 @@ html, body { overflow-x: clip; }
   gtag('js', new Date());
   gtag('config', 'G-ZPZT7J2M41');
 </script>
+    <script src="bw-i18n.js"></script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
+    <!-- TOP BAR NAVIGATION — shared storefront header (Nov 28, 2026):
+         utility bar (account doors · offers · help · services · wishlist ·
+         language gear) · main row (logo · Shop by category · big search) ·
+         category row. Same system as the front page; the gear and the
+         dictionary live in bw-i18n.js — one engine house-wide. -->
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">b&amp;w</div>
+        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
+                    <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
+                </a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="https://t.me/StoreofBnW" target="_blank" rel="noopener" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help &amp; Contact</a>
+                <div class="flex items-center gap-3 ml-auto">
+                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
+                    <button type="button" onclick="bwGoWishlist()" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span><span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="flex items-center space-x-3 flex-none">
+                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
                 <div>
-                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1">Blacksmith &amp; Witches</a>
-                    <span class="text-xs block text-blue-200 uppercase tracking-widest">The Marketplace</span>
+                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-sm shadow" aria-expanded="false">Menu</button>
-            <div id="bwTopNav" class="bw-topnav flex items-center space-x-3">
-                <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — News"><i data-lucide="newspaper" class="w-4 h-4 text-brandYellow"></i><span>News</span></a>
-                <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Films"><i data-lucide="clapperboard" class="w-4 h-4 text-brandYellow"></i><span>Films</span></a>
-                <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Music"><i data-lucide="music" class="w-4 h-4 text-brandYellow"></i><span>Music</span></a>
-                <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Watch"><i data-lucide="play" class="w-4 h-4 text-brandYellow"></i><span>Watch</span></a>
-                <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Services"><i data-lucide="hammer" class="w-4 h-4 text-brandYellow"></i><span>Services</span></a>
-                <div class="flex items-center gap-1" role="group" aria-label="Language">
-                    <button type="button" data-lang-btn="en" onclick="setLang('en')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">EN</button>
-                    <button type="button" data-lang-btn="de" onclick="setLang('de')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">DE</button>
-                    <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">FR</button>
-                    <button type="button" data-lang-btn="uk" onclick="setLang('uk')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">UK</button>
-                    <button type="button" data-lang-btn="ru" onclick="setLang('ru')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">RU</button>
+            <div id="bwCatDrop" class="relative flex-none">
+                <button type="button" id="bwCatDropBtn" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-100 hover:text-brandYellow transition" aria-haspopup="menu" aria-expanded="false">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i><span data-i18n="shopByCategory">Shop by category</span><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </button>
+                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('all')" data-i18n="catAll">All Releases</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('books')" data-i18n="cat_books">Books &amp; Zines</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('music')" data-i18n="cat_music">Music &amp; Audio</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('games')" data-i18n="cat_games">Games</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('apps')" data-i18n="cat_apps">Apps &amp; Tools</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('video')" data-i18n="cat_video">Video</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('art')" data-i18n="cat_art">Art &amp; Prints</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('services')" data-i18n="cat_services">Services</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
                 </div>
-                <a href="account.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5"><i data-lucide="log-in" class="w-4 h-4 text-brandYellow"></i><span>Account page</span></a>
             </div>
+            <form action="search.html" method="get" class="flex flex-1 min-w-[200px] max-w-2xl bg-white rounded-full overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-brandYellow" role="search">
+                <input type="text" name="q" data-i18n-ph="searchPh" placeholder="Search title, creator..." class="flex-1 min-w-0 px-4 py-2.5 text-sm text-slate-800 placeholder-slate-400 outline-none" aria-label="Search">
+                <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block text-xs font-semibold text-slate-600 bg-slate-50 border-l border-slate-200 px-2 outline-none cursor-pointer max-w-[128px]" aria-label="Category">
+                    <option value="" data-i18n="catAll">All Releases</option>
+                    <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                    <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                    <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                    <option value="games" data-i18n="cat_games">Games</option>
+                    <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                    <option value="video" data-i18n="cat_video">Video</option>
+                    <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                    <option value="services" data-i18n="cat_services">Services</option>
+                    <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                </select>
+                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
+                    <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
+                </button>
+            </form>
+            <a href="search.html" class="hidden lg:inline text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navAdvanced">Advanced</a>
+            <button id="bwMenuBtn" type="button" class="sm:hidden ml-auto text-xs font-bold px-2.5 py-1.5 rounded-md bg-white/10 text-blue-50" aria-expanded="false" aria-controls="bwTopNav" data-i18n="menuBtn">Menu</button>
+        </div>
+        <div class="border-t border-white/10">
+            <nav id="bwTopNav" class="bw-topnav bw-catrow" aria-label="Marketplace departments">
+            <a href="https://news.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i><span data-i18n="navNews">News</span></a>
+            <a href="https://movies.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="clapperboard" class="w-3.5 h-3.5"></i><span data-i18n="navFilms">Films</span></a>
+            <a href="https://music.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="music" class="w-3.5 h-3.5"></i><span data-i18n="navMusic">Music</span></a>
+            <a href="https://watch.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i><span data-i18n="navWatch">Watch</span></a>
+            <a href="https://elchrent.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="key-round" class="w-3.5 h-3.5"></i><span data-i18n="navRent">Rent</span></a>
+            <a href="services.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span data-i18n="navServices">Services</span></a>
+            </nav>
         </div>
     </header>
     <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         <div class="space-y-2">
-            <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue flex items-center gap-3"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span data-i18n="nm"></span></h1>
-            <p class="text-sm sm:text-base text-slate-500" data-i18n="ds"></p>
+            <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue flex items-center gap-3"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg><span data-i18n="nm__svcmarketingstrategy"></span></h1>
+            <p class="text-sm sm:text-base text-slate-500" data-i18n="ds__svcmarketingstrategy"></p>
         </div>
         <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3">
             <h2 class="text-base font-black uppercase tracking-wider text-slate-500" data-i18n="pgBd"></h2>
             <table class="w-full border-collapse">
                 <tbody>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd1"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$145</td></tr>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd2"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$185</td></tr>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd3"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$185</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd1__svcmarketingstrategy"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$145</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd2__svcmarketingstrategy"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$185</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd3__svcmarketingstrategy"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$185</td></tr>
                     <tr class="border-t-2 border-slate-200"><td class="px-4 py-2.5 text-sm font-black text-brandDarkBlue" data-i18n="bd4"></td><td class="px-4 py-2.5 text-right text-sm font-black text-brandDarkBlue">$515</td></tr>
                 </tbody>
             </table>
@@ -85,16 +142,16 @@ html, body { overflow-x: clip; }
             <div>
                 <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2" data-i18n="pgInc"></h2>
                 <ul class="space-y-1.5">
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc1"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc2"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc3"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc1__svcmarketingstrategy"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc2__svcmarketingstrategy"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc3__svcmarketingstrategy"></span></li>
                 </ul>
             </div>
             <div>
                 <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2" data-i18n="pgNot"></h2>
                 <ul class="space-y-1.5">
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not1"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not2"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not1__svcmarketingstrategy"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not2__svcmarketingstrategy"></span></li>
                 </ul>
             </div>
         </section>
@@ -134,202 +191,7 @@ html, body { overflow-x: clip; }
         </div>
     </footer>
     <script>
-        const I18N = {
-        "en": {
-                "pgBd": "The price, broken down",
-                "pgInc": "What's included",
-                "pgNot": "What is not included",
-                "pgPay": "Ways to pay",
-                "pgAll": "All services",
-                "unitWords": "per 10,000 words",
-                "unitHour": "per hour",
-                "unitMonth": "per month",
-                "pgSvcTitle": "Services — we build it for you",
-                "svcNoTax": "No tax added — the total you see is the total you pay.",
-                "svcPayFull": "Pay in full",
-                "svcPayParts": "Pay in parts",
-                "svcPartsTotal": "Pay in parts total",
-                "svcPerMo": "/mo",
-                "svcMech": "Pay in parts runs as a monthly subscription that stops after your last payment — we cancel it the day the final payment lands; nothing continues after.",
-                "backStore": "← Back to the store",
-                "pgSubscribe": "Start monthly management",
-                "captureBtn": "Join the reader list",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Powered by Supabase.",
-                "footerUpload": "Upload your work",
-                "footerHouse": "House Site",
-                "footerTelegram": "Telegram Store",
-                "nm": "Author Marketing Strategy",
-                "ds": "A 90-day marketing strategy for you as an author — where your readers are, which channels in which order, and a calendar to run.",
-                "bd1": "Market & competitor read for your genre",
-                "bd2": "Channel plan — where to promote, in what order",
-                "bd3": "90-day content calendar",
-                "bd4": "Total",
-                "inc1": "One strategy document, written for your books",
-                "inc2": "A 90-day calendar you can follow week by week",
-                "inc3": "One follow-up round by email to adjust it",
-                "not1": "Running the campaigns for you — that is the Promotion Plan and the content packages",
-                "not2": "Paid ads management",
-                "svcTotalWord": "total"
-        },
-        "de": {
-                "pgBd": "Der Preis, aufgeschlüsselt",
-                "pgInc": "Was enthalten ist",
-                "pgNot": "Was nicht enthalten ist",
-                "pgPay": "So können Sie zahlen",
-                "pgAll": "Alle Leistungen",
-                "unitWords": "pro 10.000 Wörter",
-                "unitHour": "pro Stunde",
-                "unitMonth": "pro Monat",
-                "pgSvcTitle": "Leistungen — wir bauen es für Sie",
-                "svcNoTax": "Keine Steuer obendrauf — der Betrag, den Sie sehen, ist der Betrag, den Sie zahlen.",
-                "svcPayFull": "Auf einmal zahlen",
-                "svcPayParts": "In Raten zahlen",
-                "svcPartsTotal": "Gesamtbetrag in Raten",
-                "svcPerMo": "/Monat",
-                "svcMech": "Die Ratenzahlung läuft als monatliches Abo, das nach Ihrer letzten Zahlung endet — wir kündigen es am Tag, an dem die letzte Zahlung eingeht; danach läuft nichts weiter.",
-                "backStore": "← Zurück zum Store",
-                "pgSubscribe": "Monatsbetreuung starten",
-                "captureBtn": "Der Leserliste beitreten",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Betrieben mit Supabase.",
-                "footerUpload": "Ihr Werk hochladen",
-                "footerHouse": "Hausseite",
-                "footerTelegram": "Telegram-Shop",
-                "nm": "Autoren-Marketingstrategie",
-                "ds": "Eine 90-Tage-Marketingstrategie für Sie als Autor — wo Ihre Leser sind, welche Kanäle in welcher Reihenfolge, und ein Kalender zum Abarbeiten.",
-                "bd1": "Markt- & Konkurrenzanalyse für Ihr Genre",
-                "bd2": "Kanalplan — wo werben, in welcher Reihenfolge",
-                "bd3": "90-Tage-Content-Kalender",
-                "bd4": "Gesamt",
-                "inc1": "Ein Strategiedokument, geschrieben für Ihre Bücher",
-                "inc2": "Ein 90-Tage-Kalender, dem Sie Woche für Woche folgen können",
-                "inc3": "Eine Nachbesserungsrunde per E-Mail",
-                "not1": "Die Kampagnen für Sie führen — das ist der Promotionsplan und die Content-Pakete",
-                "not2": "Verwaltung bezahlter Werbung",
-                "svcTotalWord": "gesamt"
-        },
-        "fr": {
-                "pgBd": "Le prix, en détail",
-                "pgInc": "Ce qui est inclus",
-                "pgNot": "Ce qui n'est pas inclus",
-                "pgPay": "Les façons de payer",
-                "pgAll": "Tous les services",
-                "unitWords": "par 10 000 mots",
-                "unitHour": "par heure",
-                "unitMonth": "par mois",
-                "pgSvcTitle": "Services — nous le construisons pour vous",
-                "svcNoTax": "Aucune taxe ajoutée — le total que vous voyez est le total que vous payez.",
-                "svcPayFull": "Payer en une fois",
-                "svcPayParts": "Payer en plusieurs fois",
-                "svcPartsTotal": "Total en plusieurs fois",
-                "svcPerMo": "/mois",
-                "svcMech": "Le paiement en plusieurs fois fonctionne comme un abonnement mensuel qui s'arrête après votre dernier paiement — nous l'annulons le jour où le dernier paiement arrive ; rien ne continue ensuite.",
-                "backStore": "← Retour à la boutique",
-                "pgSubscribe": "Démarrer la gestion mensuelle",
-                "captureBtn": "Rejoindre la liste des lecteurs",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Propulsé par Supabase.",
-                "footerUpload": "Publiez votre œuvre",
-                "footerHouse": "Site de la maison",
-                "footerTelegram": "Boutique Telegram",
-                "nm": "Stratégie marketing d'auteur",
-                "ds": "Une stratégie marketing de 90 jours pour vous comme auteur — où sont vos lecteurs, quels canaux dans quel ordre, et un calendrier à suivre.",
-                "bd1": "Lecture du marché et des concurrents de votre genre",
-                "bd2": "Plan de canaux — où promouvoir, dans quel ordre",
-                "bd3": "Calendrier de contenu de 90 jours",
-                "bd4": "Total",
-                "inc1": "Un document de stratégie, écrit pour vos livres",
-                "inc2": "Un calendrier de 90 jours à suivre semaine par semaine",
-                "inc3": "Une ronde d'ajustement par courriel",
-                "not1": "Mener les campagnes pour vous — c'est le Plan de promotion et les forfaits de contenu",
-                "not2": "La gestion de publicités payantes",
-                "svcTotalWord": "au total"
-        },
-        "uk": {
-                "pgBd": "Ціна за складовими",
-                "pgInc": "Що входить",
-                "pgNot": "Що не входить",
-                "pgPay": "Способи оплати",
-                "pgAll": "Усі послуги",
-                "unitWords": "за 10 000 слів",
-                "unitHour": "за годину",
-                "unitMonth": "на місяць",
-                "pgSvcTitle": "Послуги — ми робимо це для вас",
-                "svcNoTax": "Жодного податку зверху — сума, яку ви бачите, це сума, яку ви платите.",
-                "svcPayFull": "Сплатити повністю",
-                "svcPayParts": "Сплатити частинами",
-                "svcPartsTotal": "Разом частинами",
-                "svcPerMo": "/міс",
-                "svcMech": "Оплата частинами працює як щомісячна підписка, що припиняється після вашого останнього платежу — ми скасовуємо її в день надходження останнього платежу; далі нічого не триває.",
-                "backStore": "← Назад до магазину",
-                "pgSubscribe": "Почати щомісячний супровід",
-                "captureBtn": "Приєднатися до списку читачів",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Працює на Supabase.",
-                "footerUpload": "Завантажити свою роботу",
-                "footerHouse": "Головний сайт",
-                "footerTelegram": "Магазин у Telegram",
-                "nm": "Маркетингова стратегія автора",
-                "ds": "Маркетингова стратегія на 90 днів для вас як автора — де ваші читачі, які канали в якому порядку, і календар для роботи.",
-                "bd1": "Аналіз ринку й конкурентів вашого жанру",
-                "bd2": "План каналів — де просувати, в якому порядку",
-                "bd3": "Календар контенту на 90 днів",
-                "bd4": "Разом",
-                "inc1": "Один стратегічний документ, написаний для ваших книг",
-                "inc2": "Календар на 90 днів, за яким можна йти тиждень за тижнем",
-                "inc3": "Один раунд коригування електронною поштою",
-                "not1": "Ведення кампаній за вас — це План просування й пакети контенту",
-                "not2": "Керування платною рекламою",
-                "svcTotalWord": "разом"
-        },
-        "ru": {
-                "pgBd": "Цена по составляющим",
-                "pgInc": "Что входит",
-                "pgNot": "Что не входит",
-                "pgPay": "Способы оплаты",
-                "pgAll": "Все услуги",
-                "unitWords": "за 10 000 слов",
-                "unitHour": "за час",
-                "unitMonth": "в месяц",
-                "pgSvcTitle": "Услуги — мы делаем это для вас",
-                "svcNoTax": "Никакого налога сверху — сумма, которую вы видите, это сумма, которую вы платите.",
-                "svcPayFull": "Оплатить полностью",
-                "svcPayParts": "Оплатить частями",
-                "svcPartsTotal": "Итого частями",
-                "svcPerMo": "/мес",
-                "svcMech": "Оплата частями работает как ежемесячная подписка, которая прекращается после вашего последнего платежа — мы отменяем её в день поступления последнего платежа; дальше ничего не продолжается.",
-                "backStore": "← Назад в магазин",
-                "pgSubscribe": "Начать ежемесячное сопровождение",
-                "captureBtn": "Присоединиться к списку читателей",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Работает на Supabase.",
-                "footerUpload": "Загрузить свою работу",
-                "footerHouse": "Главный сайт",
-                "footerTelegram": "Магазин в Telegram",
-                "nm": "Маркетинговая стратегия автора",
-                "ds": "Маркетинговая стратегия на 90 дней для вас как автора — где ваши читатели, какие каналы в каком порядке, и календарь для работы.",
-                "bd1": "Анализ рынка и конкурентов вашего жанра",
-                "bd2": "План каналов — где продвигать, в каком порядке",
-                "bd3": "Календарь контента на 90 дней",
-                "bd4": "Итого",
-                "inc1": "Один стратегический документ, написанный для ваших книг",
-                "inc2": "Календарь на 90 дней, по которому можно идти неделя за неделей",
-                "inc3": "Один раунд корректировки по электронной почте",
-                "not1": "Ведение кампаний за вас — это План продвижения и пакеты контента",
-                "not2": "Управление платной рекламой",
-                "svcTotalWord": "итого"
-        }
-};
-        let curLang = 'en';
-        try { const s = localStorage.getItem('bw_lang'); if (s && I18N[s]) curLang = s; } catch (e) { /* ignore */ }
-        function t(k) { return (I18N[curLang] && I18N[curLang][k]) || I18N.en[k] || k; }
-        function applyLang(lang) {
-            curLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (v) el.innerHTML = v; });
-            document.querySelectorAll('[data-lang-btn]').forEach(b => {
-                const on = b.getAttribute('data-lang-btn') === lang;
-                b.classList.toggle('bg-brandYellow', on);
-                b.classList.toggle('text-brandDarkBlue', on);
-            });
-        }
-        function setLang(lang) { try { localStorage.setItem('bw_lang', lang); } catch (e) { /* ignore */ } applyLang(lang); }
-        document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
+                                                document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
         (function () {
             var b = document.getElementById('bwMenuBtn'), n = document.getElementById('bwTopNav');
             if (!b || !n) return;

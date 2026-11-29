@@ -86,79 +86,83 @@
   footer .mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase}
   @media (max-width:380px){ .book img{width:74px;height:112px} }
 </style>
+    <script>window.BW_DOC_TITLE_KEY = 'bkDocTitle';</script>
+    <script src="bw-i18n.js"></script>
+    <style>.masthead{position:relative}.bw-lang-panel{text-align:left}</style>
 </head>
 <body>
 
 <header class="masthead">
+  <div id="bwLangMount" class="bw-lang-mount" style="position:absolute;top:12px;right:14px;"></div>
   <span class="badge">Blacksmith &amp; Witches</span>
-  <h1>The Bookstore</h1>
-  <p class="sub">Publishing House · Catalogue · Shop</p>
-  <p class="intro">One door to the whole house. <strong>The Teraura saga</strong>, a hedgehog for the kids, <strong>78 annotated Classics</strong> — and a reading room that costs nothing. Everything below is ours, made by one author and his house.</p>
+  <h1 data-i18n="bkTitle">The Bookstore</h1>
+  <p class="sub" data-i18n="bkSub">Publishing House · Catalogue · Shop</p>
+  <p class="intro" data-i18n-html="bkIntro">One door to the whole house. <strong>The Teraura saga</strong>, a hedgehog for the kids, <strong>78 annotated Classics</strong> — and a reading room that costs nothing. Everything below is ours, made by one author and his house.</p>
 </header>
 
 <div class="wrap">
 
   <!-- THE SAGA -->
   <section id="saga">
-    <p class="eyebrow">Start here · The saga</p>
+    <p class="eyebrow" data-i18n="bkEyebrowSaga">Start here · The saga</p>
     <h2>Paul of Teraura</h2>
-    <p class="sec-note">Grim science fiction by Dima Grossman. An invasion that takes minds — and the one mind it cannot take.</p>
+    <p class="sec-note" data-i18n="bkNoteSaga">Grim science fiction by Dima Grossman. An invasion that takes minds — and the one mind it cannot take.</p>
 
     <a class="book" href="https://www.kobo.com/ca/en/ebook/paul-of-teraura">
       <img src="https://keplers-catalogue.vercel.app/covers/paul-en.jpg" alt="Paul of Teraura — Book One cover" loading="lazy">
       <span class="body">
-        <span class="tag">The Teraura Saga · Book One</span>
+        <span class="tag" data-i18n="bkTagSaga1">The Teraura Saga · Book One</span>
         <h3>Paul of Teraura</h3>
         <span class="hook">An invasion, a resistance, and a young man whose mind the invaders cannot take.</span>
-        <span class="row"><span class="price">$3.45</span><span class="btn">Get the book</span></span>
+        <span class="row"><span class="price">$3.45</span><span class="btn" data-i18n="bkGetBook">Get the book</span></span>
       </span>
     </a>
 
     <a class="book" href="https://catalogue.blacksmithandwitches.com/item/paul-of-teraura-book-two-en">
       <img src="https://keplers-catalogue.vercel.app/covers/book2-art-dragons-over-zenmly.jpg" alt="Dragons over Zenmly — art from Paul of Teraura, Book Two" loading="lazy">
       <span class="body">
-        <span class="tag">The Teraura Saga · Book Two</span>
+        <span class="tag" data-i18n="bkTagSaga2">The Teraura Saga · Book Two</span>
         <h3>Paul of Teraura: Titans and Dragons</h3>
         <span class="hook">The invaders still cannot take Paul's mind — so they hunt him across a world at war, from Teraura to its moon Zenmly.</span>
-        <span class="row"><span class="status">In preparation · Ebook $3.45</span></span>
+        <span class="row"><span class="status" data-i18n="bkStatusBook2">In preparation · Ebook $3.45</span></span>
       </span>
     </a>
 
-    <p class="more-note">Book One also reads in German, French, Ukrainian and Russian — all five editions live in the <a href="https://blacksmithandwitches.com/">full store</a>. The Book Two film is in production now — see Watch, below.</p>
+    <p class="more-note" data-i18n-html="bkMoreSaga">Book One also reads in German, French, Ukrainian and Russian — all five editions live in the <a href="https://blacksmithandwitches.com/">full store</a>. The Book Two film is in production now — see Watch, below.</p>
   </section>
 
   <!-- HUGO -->
   <section id="hugo">
-    <p class="eyebrow">For the kids</p>
+    <p class="eyebrow" data-i18n="bkEyebrowKids">For the kids</p>
     <h2>Hugo the Hedgehog</h2>
-    <p class="sec-note">Gentle picture books about courage and kindness — nine editions, five languages.</p>
+    <p class="sec-note" data-i18n="bkNoteKids">Gentle picture books about courage and kindness — nine editions, five languages.</p>
 
     <a class="book" href="https://www.kobo.com/ca/en/ebook/hugo-the-hedgehog-and-the-forest-path">
       <img src="https://keplers-catalogue.vercel.app/covers/hugo1-en.jpg" alt="Hugo the Hedgehog and the Forest Path cover" loading="lazy">
       <span class="body">
-        <span class="tag">Hugo the Hedgehog · Book One</span>
+        <span class="tag" data-i18n="bkTagHugo1">Hugo the Hedgehog · Book One</span>
         <h3>Hugo the Hedgehog and the Forest Path</h3>
         <span class="hook">Hugo sets out along the forest path to visit Auntie Hazel — a small hedgehog, a long path, and a brave heart.</span>
-        <span class="row"><span class="price">$3.45</span><span class="btn">Get the book</span></span>
+        <span class="row"><span class="price">$3.45</span><span class="btn" data-i18n="bkGetBook">Get the book</span></span>
       </span>
     </a>
 
     <a class="book" href="https://www.kobo.com/ca/en/ebook/hugo-the-hedgehog-and-the-race-to-the-animal-hospital">
       <img src="https://keplers-catalogue.vercel.app/covers/hugo2-en.jpg" alt="Hugo the Hedgehog and the Race to the Animal Hospital cover" loading="lazy">
       <span class="body">
-        <span class="tag">Hugo the Hedgehog · Book Two</span>
+        <span class="tag" data-i18n="bkTagHugo2">Hugo the Hedgehog · Book Two</span>
         <h3>Hugo the Hedgehog and the Race to the Animal Hospital</h3>
         <span class="hook">Auntie Hazel has hurt her ankle and cannot walk — so little Hugo races all the way to the Animal Hospital to fetch help.</span>
-        <span class="row"><span class="price">$3.45</span><span class="btn">Get the book</span></span>
+        <span class="row"><span class="price">$3.45</span><span class="btn" data-i18n="bkGetBook">Get the book</span></span>
       </span>
     </a>
   </section>
 
   <!-- CLASSICS -->
   <section id="classics">
-    <p class="eyebrow">The shelf</p>
+    <p class="eyebrow" data-i18n="bkEyebrowClassics">The shelf</p>
     <h2>Blacksmith &amp; Witches Classics</h2>
-    <p class="sec-note">Annotated editions with our own introductions, notes and reading guides. Six of the seventy-eight:</p>
+    <p class="sec-note" data-i18n="bkNoteClassics">Annotated editions with our own introductions, notes and reading guides. Six of the seventy-eight:</p>
 
     <div class="grid">
       <a class="tile" href="https://buy.stripe.com/7sYdR9bRl0cZ6Yy9FT3VC2D">
@@ -166,7 +170,7 @@
         <span class="t-body">
           <h3>Hamlet (Annotated)</h3>
           <span class="hook">The prince, the ghost, and the most quoted play in English. Classics Vol. 78.</span>
-          <span class="row"><span class="price">$5.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
 
@@ -175,7 +179,7 @@
         <span class="t-body">
           <h3>Jane Eyre (Annotated)</h3>
           <span class="hook">Charlotte Brontë's orphan governess and the house that keeps a secret. Vol. 73.</span>
-          <span class="row"><span class="price">$5.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
 
@@ -184,7 +188,7 @@
         <span class="t-body">
           <h3>The Picture of Dorian Gray (Annotated)</h3>
           <span class="hook">Wilde's beautiful monster — the portrait ages so the man doesn't have to. Vol. 72.</span>
-          <span class="row"><span class="price">$5.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
 
@@ -193,7 +197,7 @@
         <span class="t-body">
           <h3>The Count of Monte Cristo (Annotated)</h3>
           <span class="hook">Betrayal, escape, and the most patient revenge ever written — the whole 1,462 pages. Vol. 77.</span>
-          <span class="row"><span class="price">$5.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
 
@@ -202,7 +206,7 @@
         <span class="t-body">
           <h3>Frankenstein (Annotated)</h3>
           <span class="hook">Mary Shelley's original — the maker, the creature, and who the monster really is. Vol. 38.</span>
-          <span class="row"><span class="price">$5.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
 
@@ -211,65 +215,65 @@
         <span class="t-body">
           <h3>Selected Stories (Annotated)</h3>
           <span class="hook">Ten essential Chekhov stories in Constance Garnett translations, with our notes and reading guide.</span>
-          <span class="row"><span class="price">$3.45</span><span class="go">Get it →</span></span>
+          <span class="row"><span class="price">$3.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
     </div>
 
-    <p class="more-note">All 78 volumes — Shakespeare to She, Verne to Dostoevsky — live in the <a href="https://blacksmithandwitches.com/">full store</a> and <a href="https://catalogue.blacksmithandwitches.com/">Kepler's Catalogue</a>.</p>
+    <p class="more-note" data-i18n-html="bkMoreClassics">All 78 volumes — Shakespeare to She, Verne to Dostoevsky — live in the <a href="https://blacksmithandwitches.com/">full store</a> and <a href="https://catalogue.blacksmithandwitches.com/">Kepler's Catalogue</a>.</p>
   </section>
 
   <!-- DOORS -->
   <section id="doors">
-    <p class="eyebrow">The whole house</p>
-    <h2>Every door, one page</h2>
-    <p class="sec-note">The store is only one room. The rest of the house:</p>
+    <p class="eyebrow" data-i18n="bkEyebrowDoors">The whole house</p>
+    <h2 data-i18n="bkH2Doors">Every door, one page</h2>
+    <p class="sec-note" data-i18n="bkNoteDoors">The store is only one room. The rest of the house:</p>
 
     <a class="door free-door" href="https://bw-reading.pages.dev/">
       <span class="d-body">
-        <h3>The Reading Room — read free</h3>
-        <p>15 books · 451 chapters of philosophy and classics, free to read, no account. Start anywhere.</p>
+        <h3 data-i18n="bkDoor1T">The Reading Room — read free</h3>
+        <p data-i18n="bkDoor1X">15 books · 451 chapters of philosophy and classics, free to read, no account. Start anywhere.</p>
       </span>
-      <span class="price free">FREE</span>
+      <span class="price free" data-i18n="bkFree">FREE</span>
       <span class="arrow">→</span>
     </a>
 
     <a class="door" href="https://blacksmithandwitches.com/">
       <span class="d-body">
-        <h3>The Full Store</h3>
-        <p>All 149 products — books, Book Two art prints, gifts and services, in one shop.</p>
+        <h3 data-i18n="bkDoor2T">The Full Store</h3>
+        <p data-i18n="bkDoor2X">All 149 products — books, Book Two art prints, gifts and services, in one shop.</p>
       </span>
       <span class="arrow">→</span>
     </a>
 
     <a class="door" href="https://catalogue.blacksmithandwitches.com/">
       <span class="d-body">
-        <h3>Kepler's Catalogue</h3>
-        <p>Every title and every edition, browsable — the house's full catalogue with samples.</p>
+        <h3 data-i18n="bkDoor3T">Kepler's Catalogue</h3>
+        <p data-i18n="bkDoor3X">Every title and every edition, browsable — the house's full catalogue with samples.</p>
       </span>
       <span class="arrow">→</span>
     </a>
 
     <a class="door" href="https://watch.blacksmithandwitches.com/">
       <span class="d-body">
-        <h3>Watch — the films</h3>
-        <p>The Paul of Teraura animated series and the Book Two film as it lands — plus a video marketplace where creators keep 70%.</p>
+        <h3 data-i18n="bkDoor4T">Watch — the films</h3>
+        <p data-i18n="bkDoor4X">The Paul of Teraura animated series and the Book Two film as it lands — plus a video marketplace where creators keep 70%.</p>
       </span>
       <span class="arrow">→</span>
     </a>
 
     <a class="door" href="https://www.patreon.com/c/BlacksmithAndWitches">
       <span class="d-body">
-        <h3>Patreon — stand with the house</h3>
-        <p>Support the work directly. Tiers from $3.45 — every patron keeps the shelves filling.</p>
+        <h3 data-i18n="bkDoor5T">Patreon — stand with the house</h3>
+        <p data-i18n="bkDoor5X">Support the work directly. Tiers from $3.45 — every patron keeps the shelves filling.</p>
       </span>
       <span class="arrow">→</span>
     </a>
 
     <a class="door" href="https://blacksmithandwitches.com/services.html">
       <span class="d-body">
-        <h3>Services for Authors</h3>
-        <p>Websites, editing, covers, publishing setup — the house's workshop, open to other authors and small businesses.</p>
+        <h3 data-i18n="bkDoor6T">Services for Authors</h3>
+        <p data-i18n="bkDoor6X">Websites, editing, covers, publishing setup — the house's workshop, open to other authors and small businesses.</p>
       </span>
       <span class="arrow">→</span>
     </a>
@@ -277,12 +281,13 @@
   </section>
 
   <footer>
-    <p class="mono">Blacksmith &amp; Witches · Books by Dima Grossman</p>
-    <p>An independent publishing house — an online catalogue and shop.<br>
+    <p class="mono" data-i18n="bkFootMono">Blacksmith &amp; Witches · Books by Dima Grossman</p>
+    <p data-i18n-html="bkFootText">An independent publishing house — an online catalogue and shop.<br>
     Cover art across the house is AI-generated and human-directed, and is disclosed as such on every product.<br>
     Prices in CAD, as shown in the store.</p>
   </footer>
 
 </div>
+<script>document.addEventListener('DOMContentLoaded', function () { applyLang(curLang); });</script>
 </body>
 </html>

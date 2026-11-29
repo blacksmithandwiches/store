@@ -36,33 +36,90 @@ html, body { overflow-x: clip; }
   gtag('js', new Date());
   gtag('config', 'G-ZPZT7J2M41');
 </script>
+    <script src="bw-i18n.js"></script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
+    <!-- TOP BAR NAVIGATION — shared storefront header (Nov 28, 2026):
+         utility bar (account doors · offers · help · services · wishlist ·
+         language gear) · main row (logo · Shop by category · big search) ·
+         category row. Same system as the front page; the gear and the
+         dictionary live in bw-i18n.js — one engine house-wide. -->
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">b&amp;w</div>
+        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
+                    <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
+                </a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="https://t.me/StoreofBnW" target="_blank" rel="noopener" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help &amp; Contact</a>
+                <div class="flex items-center gap-3 ml-auto">
+                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
+                    <button type="button" onclick="bwGoWishlist()" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span><span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="flex items-center space-x-3 flex-none">
+                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
                 <div>
-                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1">Blacksmith &amp; Witches</a>
-                    <span class="text-xs block text-blue-200 uppercase tracking-widest">The Marketplace</span>
+                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-sm shadow" aria-expanded="false">Menu</button>
-            <div id="bwTopNav" class="bw-topnav flex items-center space-x-3">
-                <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — News"><i data-lucide="newspaper" class="w-4 h-4 text-brandYellow"></i><span>News</span></a>
-                <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Films"><i data-lucide="clapperboard" class="w-4 h-4 text-brandYellow"></i><span>Films</span></a>
-                <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Music"><i data-lucide="music" class="w-4 h-4 text-brandYellow"></i><span>Music</span></a>
-                <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Watch"><i data-lucide="play" class="w-4 h-4 text-brandYellow"></i><span>Watch</span></a>
-                <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Services"><i data-lucide="hammer" class="w-4 h-4 text-brandYellow"></i><span>Services</span></a>
-                <div class="flex items-center gap-1" role="group" aria-label="Language">
-                    <button type="button" data-lang-btn="en" onclick="setLang('en')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">EN</button>
-                    <button type="button" data-lang-btn="de" onclick="setLang('de')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">DE</button>
-                    <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">FR</button>
-                    <button type="button" data-lang-btn="uk" onclick="setLang('uk')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">UK</button>
-                    <button type="button" data-lang-btn="ru" onclick="setLang('ru')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">RU</button>
+            <div id="bwCatDrop" class="relative flex-none">
+                <button type="button" id="bwCatDropBtn" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-100 hover:text-brandYellow transition" aria-haspopup="menu" aria-expanded="false">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i><span data-i18n="shopByCategory">Shop by category</span><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </button>
+                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('all')" data-i18n="catAll">All Releases</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('books')" data-i18n="cat_books">Books &amp; Zines</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('music')" data-i18n="cat_music">Music &amp; Audio</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('games')" data-i18n="cat_games">Games</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('apps')" data-i18n="cat_apps">Apps &amp; Tools</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('video')" data-i18n="cat_video">Video</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('art')" data-i18n="cat_art">Art &amp; Prints</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('services')" data-i18n="cat_services">Services</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
                 </div>
-                <a href="account.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5"><i data-lucide="log-in" class="w-4 h-4 text-brandYellow"></i><span>Account page</span></a>
             </div>
+            <form action="search.html" method="get" class="flex flex-1 min-w-[200px] max-w-2xl bg-white rounded-full overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-brandYellow" role="search">
+                <input type="text" name="q" data-i18n-ph="searchPh" placeholder="Search title, creator..." class="flex-1 min-w-0 px-4 py-2.5 text-sm text-slate-800 placeholder-slate-400 outline-none" aria-label="Search">
+                <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block text-xs font-semibold text-slate-600 bg-slate-50 border-l border-slate-200 px-2 outline-none cursor-pointer max-w-[128px]" aria-label="Category">
+                    <option value="" data-i18n="catAll">All Releases</option>
+                    <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                    <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                    <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                    <option value="games" data-i18n="cat_games">Games</option>
+                    <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                    <option value="video" data-i18n="cat_video">Video</option>
+                    <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                    <option value="services" data-i18n="cat_services">Services</option>
+                    <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                </select>
+                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
+                    <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
+                </button>
+            </form>
+            <a href="search.html" class="hidden lg:inline text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navAdvanced">Advanced</a>
+            <button id="bwMenuBtn" type="button" class="sm:hidden ml-auto text-xs font-bold px-2.5 py-1.5 rounded-md bg-white/10 text-blue-50" aria-expanded="false" aria-controls="bwTopNav" data-i18n="menuBtn">Menu</button>
+        </div>
+        <div class="border-t border-white/10">
+            <nav id="bwTopNav" class="bw-topnav bw-catrow" aria-label="Marketplace departments">
+            <a href="https://news.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i><span data-i18n="navNews">News</span></a>
+            <a href="https://movies.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="clapperboard" class="w-3.5 h-3.5"></i><span data-i18n="navFilms">Films</span></a>
+            <a href="https://music.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="music" class="w-3.5 h-3.5"></i><span data-i18n="navMusic">Music</span></a>
+            <a href="https://watch.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i><span data-i18n="navWatch">Watch</span></a>
+            <a href="https://elchrent.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="key-round" class="w-3.5 h-3.5"></i><span data-i18n="navRent">Rent</span></a>
+            <a href="services.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span data-i18n="navServices">Services</span></a>
+            </nav>
         </div>
     </header>
     <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
@@ -131,157 +188,7 @@ html, body { overflow-x: clip; }
         </div>
     </footer>
     <script>
-        const I18N = {
-        "en": {
-                "svc1Name": "Author Website",
-                "svc1Desc": "A complete author website — home, books, about and contact — built like our own house sites.",
-                "svc4Name": "Catalogue & Store Audit",
-                "svc4Desc": "A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.",
-                "svc5Name": "Google Business Profile Setup",
-                "svc5Desc": "We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.",
-                "svcNoTax": "No tax added — the total you see is the total you pay.",
-                "svcTitle": "Services — we build it for you",
-                "offTitle": "The Author's Start — December",
-                "offSub": "Three house services in one bundle — one price until December 31, 2026.",
-                "offIncludes": "The bundle includes",
-                "offRegular": "Regular total",
-                "offPriceWord": "Offer price",
-                "offSave": "You save $90",
-                "offDeadline": "This price runs until December 31, 2026. After that date the bundle is gone and the three services sell at their regular prices.",
-                "offBuy": "Buy the bundle — $945",
-                "offFullOnly": "The bundle is one payment of $945 — Pay in parts is not offered on the bundle.",
-                "offHow": "How it works: pay once, and we contact you at your checkout email — the work on all three services begins on payment.",
-                "offDetails": "Details",
-                "backStore": "← Back to the store",
-                "captureBtn": "Join the reader list",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Powered by Supabase.",
-                "footerUpload": "Upload your work",
-                "footerHouse": "House Site",
-                "footerTelegram": "Telegram Store"
-        },
-        "de": {
-                "svc1Name": "Autoren-Website",
-                "svc1Desc": "Eine komplette Autoren-Website — Start, Bücher, Über mich und Kontakt — gebaut wie unsere eigenen Haus-Seiten.",
-                "svc4Name": "Katalog- & Shop-Audit",
-                "svc4Desc": "Ein schriftliches Audit Ihres Katalogs und Shops: Preise, Metadaten und Einträge, mit den wichtigsten Korrekturen.",
-                "svc5Name": "Google-Unternehmensprofil einrichten",
-                "svc5Desc": "Wir bauen Ihren Google-Eintrag von Grund auf oder neu: Kategorien, Leistungen, Öffnungszeiten, Fotos, Beschreibung und Karten-Pin — damit Kunden Sie zuerst finden.",
-                "svcNoTax": "Keine Steuer obendrauf — der Betrag, den Sie sehen, ist der Betrag, den Sie zahlen.",
-                "svcTitle": "Dienstleistungen — wir bauen es für Sie",
-                "offTitle": "Der Autoren-Start — Dezember",
-                "offSub": "Drei Leistungen des Hauses in einem Paket — ein Preis bis 31. Dezember 2026.",
-                "offIncludes": "Das Paket enthält",
-                "offRegular": "Regulärer Gesamtpreis",
-                "offPriceWord": "Angebotspreis",
-                "offSave": "Sie sparen $90",
-                "offDeadline": "Dieser Preis gilt bis 31. Dezember 2026. Danach ist das Paket weg und die drei Leistungen verkaufen sich zu ihren regulären Preisen.",
-                "offBuy": "Paket kaufen — $945",
-                "offFullOnly": "Das Paket ist eine einmalige Zahlung von $945 — Ratenzahlung wird für das Paket nicht angeboten.",
-                "offHow": "So läuft es: Sie zahlen einmal, und wir melden uns über Ihre Checkout-E-Mail — die Arbeit an allen drei Leistungen beginnt nach der Zahlung.",
-                "offDetails": "Details",
-                "backStore": "← Zurück zum Store",
-                "captureBtn": "Der Leserliste beitreten",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Betrieben mit Supabase.",
-                "footerUpload": "Ihr Werk hochladen",
-                "footerHouse": "Hausseite",
-                "footerTelegram": "Telegram-Shop"
-        },
-        "fr": {
-                "svc1Name": "Site d'auteur",
-                "svc1Desc": "Un site d'auteur complet — accueil, livres, à propos et contact — construit comme nos propres sites.",
-                "svc4Name": "Audit catalogue & boutique",
-                "svc4Desc": "Un audit écrit de votre catalogue et de votre boutique : prix, métadonnées et fiches, avec les corrections prioritaires.",
-                "svc5Name": "Configuration de la fiche Google",
-                "svc5Desc": "Nous créons ou reconstruisons votre fiche Google de bout en bout : catégories, services, horaires, photos, description et épingle sur la carte — pour que les clients vous trouvent en premier.",
-                "svcNoTax": "Aucune taxe ajoutée — le total que vous voyez est le total que vous payez.",
-                "svcTitle": "Services — nous le construisons pour vous",
-                "offTitle": "Le départ de l'auteur — décembre",
-                "offSub": "Trois services de la maison en un seul forfait — un seul prix jusqu'au 31 décembre 2026.",
-                "offIncludes": "Le forfait comprend",
-                "offRegular": "Total régulier",
-                "offPriceWord": "Prix de l'offre",
-                "offSave": "Vous économisez $90",
-                "offDeadline": "Ce prix court jusqu'au 31 décembre 2026. Après cette date, le forfait disparaît et les trois services se vendent à leurs prix réguliers.",
-                "offBuy": "Acheter le forfait — $945",
-                "offFullOnly": "Le forfait est un seul paiement de $945 — le paiement en plusieurs fois n'est pas offert sur le forfait.",
-                "offHow": "Comment ça marche : vous payez une fois, et nous vous contactons à votre courriel de commande — le travail sur les trois services commence au paiement.",
-                "offDetails": "Détails",
-                "backStore": "← Retour à la boutique",
-                "captureBtn": "Rejoindre la liste des lecteurs",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Propulsé par Supabase.",
-                "footerUpload": "Publiez votre œuvre",
-                "footerHouse": "Site de la maison",
-                "footerTelegram": "Boutique Telegram"
-        },
-        "uk": {
-                "svc1Name": "Сайт автора",
-                "svc1Desc": "Повноцінний сайт автора — головна, книги, про автора і контакти — збудований як наші власні сайти.",
-                "svc4Name": "Аудит каталогу й магазину",
-                "svc4Desc": "Письмовий аудит вашого каталогу й магазину: ціни, метадані та картки, з головними виправленнями.",
-                "svc5Name": "Налаштування профілю Google",
-                "svc5Desc": "Ми створюємо або перебудовуємо ваш запис у Google від початку до кінця: категорії, послуги, години, фото, опис і мітку на карті — щоб клієнти знаходили вас першими.",
-                "svcNoTax": "Жодного податку зверху — сума, яку ви бачите, це сума, яку ви платите.",
-                "svcTitle": "Послуги — ми будуємо це для вас",
-                "offTitle": "Авторський старт — грудень",
-                "offSub": "Три послуги дому в одному пакеті — одна ціна до 31 грудня 2026 року.",
-                "offIncludes": "До пакета входить",
-                "offRegular": "Звичайна сума",
-                "offPriceWord": "Ціна пропозиції",
-                "offSave": "Ви економите $90",
-                "offDeadline": "Ця ціна діє до 31 грудня 2026 року. Після цієї дати пакета не буде, а три послуги продаватимуться за звичайними цінами.",
-                "offBuy": "Купити пакет — $945",
-                "offFullOnly": "Пакет — це один платіж $945; оплата частинами для пакета не пропонується.",
-                "offHow": "Як це працює: ви платите один раз, і ми напишемо вам на пошту з оформлення замовлення — робота над усіма трьома послугами починається після оплати.",
-                "offDetails": "Деталі",
-                "backStore": "← Назад до магазину",
-                "captureBtn": "Приєднатися до списку читачів",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Працює на Supabase.",
-                "footerUpload": "Завантажити свою роботу",
-                "footerHouse": "Головний сайт",
-                "footerTelegram": "Магазин у Telegram"
-        },
-        "ru": {
-                "svc1Name": "Сайт автора",
-                "svc1Desc": "Полноценный сайт автора — главная, книги, об авторе и контакты — построенный как наши собственные сайты.",
-                "svc4Name": "Аудит каталога и магазина",
-                "svc4Desc": "Письменный аудит вашего каталога и магазина: цены, метаданные и карточки, с главными исправлениями.",
-                "svc5Name": "Настройка профиля Google",
-                "svc5Desc": "Мы создаём или перестраиваем ваш профиль в Google от начала до конца: категории, услуги, часы, фото, описание и метку на карте — чтобы клиенты находили вас первыми.",
-                "svcNoTax": "Никакого налога сверху — сумма, которую вы видите, это сумма, которую вы платите.",
-                "svcTitle": "Услуги — мы строим это для вас",
-                "offTitle": "Авторский старт — декабрь",
-                "offSub": "Три услуги дома в одном пакете — одна цена до 31 декабря 2026 года.",
-                "offIncludes": "В пакет входит",
-                "offRegular": "Обычная сумма",
-                "offPriceWord": "Цена предложения",
-                "offSave": "Вы экономите $90",
-                "offDeadline": "Эта цена действует до 31 декабря 2026 года. После этой даты пакета не будет, а три услуги будут продаваться по обычным ценам.",
-                "offBuy": "Купить пакет — $945",
-                "offFullOnly": "Пакет — это один платёж $945; оплата частями для пакета не предлагается.",
-                "offHow": "Как это работает: вы платите один раз, и мы напишем вам на почту из оформления заказа — работа над всеми тремя услугами начинается после оплаты.",
-                "offDetails": "Подробнее",
-                "backStore": "← Назад в магазин",
-                "captureBtn": "Присоединиться к списку читателей",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Работает на Supabase.",
-                "footerUpload": "Загрузить свою работу",
-                "footerHouse": "Главный сайт",
-                "footerTelegram": "Магазин в Telegram"
-        }
-};
-        let curLang = 'en';
-        try { const s = localStorage.getItem('bw_lang'); if (s && I18N[s]) curLang = s; } catch (e) { /* ignore */ }
-        function t(k) { return (I18N[curLang] && I18N[curLang][k]) || I18N.en[k] || k; }
-        function applyLang(lang) {
-            curLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (v) el.innerHTML = v; });
-            document.querySelectorAll('[data-lang-btn]').forEach(b => {
-                const on = b.getAttribute('data-lang-btn') === lang;
-                b.classList.toggle('bg-brandYellow', on);
-                b.classList.toggle('text-brandDarkBlue', on);
-            });
-        }
-        function setLang(lang) { try { localStorage.setItem('bw_lang', lang); } catch (e) { /* ignore */ } applyLang(lang); }
-        document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
+                                                document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
         (function () {
             var b = document.getElementById('bwMenuBtn'), n = document.getElementById('bwTopNav');
             if (!b || !n) return;

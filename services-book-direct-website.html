@@ -36,48 +36,105 @@ html, body { overflow-x: clip; }
   gtag('js', new Date());
   gtag('config', 'G-ZPZT7J2M41');
 </script>
+    <script src="bw-i18n.js"></script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
+    <!-- TOP BAR NAVIGATION — shared storefront header (Nov 28, 2026):
+         utility bar (account doors · offers · help · services · wishlist ·
+         language gear) · main row (logo · Shop by category · big search) ·
+         category row. Same system as the front page; the gear and the
+         dictionary live in bw-i18n.js — one engine house-wide. -->
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
-                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">b&amp;w</div>
+        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
+                <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
+                    <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
+                </a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
+                <span class="text-blue-300/50" aria-hidden="true">|</span>
+                <a href="https://t.me/StoreofBnW" target="_blank" rel="noopener" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help &amp; Contact</a>
+                <div class="flex items-center gap-3 ml-auto">
+                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
+                    <button type="button" onclick="bwGoWishlist()" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span><span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div class="flex items-center space-x-3 flex-none">
+                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
                 <div>
-                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1">Blacksmith &amp; Witches</a>
-                    <span class="text-xs block text-blue-200 uppercase tracking-widest">The Marketplace</span>
+                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-sm shadow" aria-expanded="false">Menu</button>
-            <div id="bwTopNav" class="bw-topnav flex items-center space-x-3">
-                <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — News"><i data-lucide="newspaper" class="w-4 h-4 text-brandYellow"></i><span>News</span></a>
-                <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Films"><i data-lucide="clapperboard" class="w-4 h-4 text-brandYellow"></i><span>Films</span></a>
-                <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Music"><i data-lucide="music" class="w-4 h-4 text-brandYellow"></i><span>Music</span></a>
-                <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Watch"><i data-lucide="play" class="w-4 h-4 text-brandYellow"></i><span>Watch</span></a>
-                <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith &amp; Witches — Services"><i data-lucide="hammer" class="w-4 h-4 text-brandYellow"></i><span>Services</span></a>
-                <div class="flex items-center gap-1" role="group" aria-label="Language">
-                    <button type="button" data-lang-btn="en" onclick="setLang('en')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">EN</button>
-                    <button type="button" data-lang-btn="de" onclick="setLang('de')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">DE</button>
-                    <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">FR</button>
-                    <button type="button" data-lang-btn="uk" onclick="setLang('uk')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">UK</button>
-                    <button type="button" data-lang-btn="ru" onclick="setLang('ru')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">RU</button>
+            <div id="bwCatDrop" class="relative flex-none">
+                <button type="button" id="bwCatDropBtn" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-100 hover:text-brandYellow transition" aria-haspopup="menu" aria-expanded="false">
+                    <i data-lucide="layout-grid" class="w-4 h-4"></i><span data-i18n="shopByCategory">Shop by category</span><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
+                </button>
+                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('all')" data-i18n="catAll">All Releases</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('books')" data-i18n="cat_books">Books &amp; Zines</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('music')" data-i18n="cat_music">Music &amp; Audio</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('games')" data-i18n="cat_games">Games</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('apps')" data-i18n="cat_apps">Apps &amp; Tools</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('video')" data-i18n="cat_video">Video</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('art')" data-i18n="cat_art">Art &amp; Prints</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('services')" data-i18n="cat_services">Services</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
                 </div>
-                <a href="account.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5"><i data-lucide="log-in" class="w-4 h-4 text-brandYellow"></i><span>Account page</span></a>
             </div>
+            <form action="search.html" method="get" class="flex flex-1 min-w-[200px] max-w-2xl bg-white rounded-full overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-brandYellow" role="search">
+                <input type="text" name="q" data-i18n-ph="searchPh" placeholder="Search title, creator..." class="flex-1 min-w-0 px-4 py-2.5 text-sm text-slate-800 placeholder-slate-400 outline-none" aria-label="Search">
+                <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block text-xs font-semibold text-slate-600 bg-slate-50 border-l border-slate-200 px-2 outline-none cursor-pointer max-w-[128px]" aria-label="Category">
+                    <option value="" data-i18n="catAll">All Releases</option>
+                    <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                    <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                    <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                    <option value="games" data-i18n="cat_games">Games</option>
+                    <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                    <option value="video" data-i18n="cat_video">Video</option>
+                    <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                    <option value="services" data-i18n="cat_services">Services</option>
+                    <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                </select>
+                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
+                    <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
+                </button>
+            </form>
+            <a href="search.html" class="hidden lg:inline text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navAdvanced">Advanced</a>
+            <button id="bwMenuBtn" type="button" class="sm:hidden ml-auto text-xs font-bold px-2.5 py-1.5 rounded-md bg-white/10 text-blue-50" aria-expanded="false" aria-controls="bwTopNav" data-i18n="menuBtn">Menu</button>
+        </div>
+        <div class="border-t border-white/10">
+            <nav id="bwTopNav" class="bw-topnav bw-catrow" aria-label="Marketplace departments">
+            <a href="https://news.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i><span data-i18n="navNews">News</span></a>
+            <a href="https://movies.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="clapperboard" class="w-3.5 h-3.5"></i><span data-i18n="navFilms">Films</span></a>
+            <a href="https://music.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="music" class="w-3.5 h-3.5"></i><span data-i18n="navMusic">Music</span></a>
+            <a href="https://watch.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i><span data-i18n="navWatch">Watch</span></a>
+            <a href="https://elchrent.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="key-round" class="w-3.5 h-3.5"></i><span data-i18n="navRent">Rent</span></a>
+            <a href="services.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span data-i18n="navServices">Services</span></a>
+            </nav>
         </div>
     </header>
     <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         <div class="space-y-2">
-            <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue flex items-center gap-3"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg><span data-i18n="nm"></span></h1>
-            <p class="text-sm sm:text-base text-slate-500" data-i18n="ds"></p>
+            <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue flex items-center gap-3"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg><span data-i18n="nm__svcbookdirectwebsite"></span></h1>
+            <p class="text-sm sm:text-base text-slate-500" data-i18n="ds__svcbookdirectwebsite"></p>
         </div>
         <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3">
             <h2 class="text-base font-black uppercase tracking-wider text-slate-500" data-i18n="pgBd"></h2>
             <table class="w-full border-collapse">
                 <tbody>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd1"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$795</td></tr>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd2"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$395</td></tr>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd3"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$155</td></tr>
-                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd4"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$85</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd1__svcbookdirectwebsite"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$795</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd2__svcbookdirectwebsite"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$395</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd3__svcbookdirectwebsite"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$155</td></tr>
+                    <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd4__svcbookdirectwebsite"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$85</td></tr>
                     <tr class="border-t border-slate-100"><td class="px-4 py-2.5 text-sm text-slate-600" data-i18n="bd5"></td><td class="px-4 py-2.5 text-right text-sm font-bold text-slate-600">$65</td></tr>
                     <tr class="border-t-2 border-slate-200"><td class="px-4 py-2.5 text-sm font-black text-brandDarkBlue" data-i18n="bd6"></td><td class="px-4 py-2.5 text-right text-sm font-black text-brandDarkBlue">$1,495</td></tr>
                 </tbody>
@@ -87,17 +144,17 @@ html, body { overflow-x: clip; }
             <div>
                 <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2" data-i18n="pgInc"></h2>
                 <ul class="space-y-1.5">
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc1"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc2"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc3"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc1__svcbookdirectwebsite"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc2__svcbookdirectwebsite"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc3__svcbookdirectwebsite"></span></li>
                 <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span data-i18n="inc4"></span></li>
                 </ul>
             </div>
             <div>
                 <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2" data-i18n="pgNot"></h2>
                 <ul class="space-y-1.5">
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not1"></span></li>
-                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not2"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not1__svcbookdirectwebsite"></span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not2__svcbookdirectwebsite"></span></li>
                 <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span data-i18n="not3"></span></li>
                 </ul>
             </div>
@@ -183,282 +240,7 @@ html, body { overflow-x: clip; }
         </div>
     </footer>
     <script>
-        const I18N = {
-        "en": {
-                "pgBd": "The price, broken down",
-                "pgInc": "What's included",
-                "pgNot": "What is not included",
-                "pgPay": "Ways to pay",
-                "pgAll": "All services",
-                "unitWords": "per 10,000 words",
-                "unitHour": "per hour",
-                "unitMonth": "per month",
-                "pgSvcTitle": "Services — we build it for you",
-                "svcNoTax": "No tax added — the total you see is the total you pay.",
-                "svcPayFull": "Pay in full",
-                "svcPayParts": "Pay in parts",
-                "svcPartsTotal": "Pay in parts total",
-                "svcPerMo": "/mo",
-                "svcMech": "Pay in parts runs as a monthly subscription that stops after your last payment — we cancel it the day the final payment lands; nothing continues after.",
-                "backStore": "← Back to the store",
-                "pgSubscribe": "Start monthly management",
-                "captureBtn": "Join the reader list",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Powered by Supabase.",
-                "footerUpload": "Upload your work",
-                "footerHouse": "House Site",
-                "footerTelegram": "Telegram Store",
-                "nm": "Book Direct Website for Hosts & Rental Managers",
-                "ds": "Your own direct-booking website - your domain, your brand, your checkout - connected to the channel manager you already use, so repeat guests book with you instead of paying Airbnb another 15.5%. For hosts and rental managers.",
-                "bd1": "Website design + build - home + up to 10 property pages, photo-led",
-                "bd2": "Booking engine connected to your channel manager / PMS",
-                "bd3": "Second language version - English + one more language",
-                "bd4": "'Book direct & save' kit - in-apartment card copy, past-guest email, repeat-guest page",
-                "bd5": "Launch test - a real test booking, a refund, and a calendar check across your channels",
-                "bd6": "Total",
-                "inc1": "Your own domain and brand - guests pay through your checkout; we never touch guest money",
-                "inc2": "Live availability and rates from the PMS you already use (Lodgify, Smoobu, Hostaway, Guesty and peers)",
-                "inc3": "Google Vacation Rentals readiness check through your PMS connection",
-                "inc4": "AI-assisted and human-directed - launch verified with a real test booking before handover",
-                "not1": "Rental management itself - cleaning, check-ins and guest messages stay with you or your manager",
-                "not2": "A Google Business Profile for individual rental units - Google does not allow them; operators with a staffed office can add GBP Setup ($295)",
-                "not3": "The PMS subscription itself - you keep your own channel-manager account",
-                "svcTotalWord": "total",
-                "exT": "Our work — live examples",
-                "exWN": "Miete in Wien — Vienna rentals board",
-                "exWL": "A rentals board we designed and built for Vienna: listings with filters and all-in monthly prices, a partner back office and a landlord sign-in. Live now and open to its first partner listings.",
-                "exPN": "Pronájem Praha — Prague rentals board",
-                "exPL": "The Prague sister board, in Czech and English: listings with filters, energy-certificate classes and a partner back office. Live now and open to its first partner listings.",
-                "exAN": "Huur Amsterdam — Amsterdam rentals board",
-                "exAL": "The Amsterdam sister board, in Dutch and English: listings with filters, an energy label on every home and a partner back office. Live now and open to its first partner listings.",
-                "exBN": "Miete Berlin — Berlin rentals board",
-                "exBL": "The Berlin sister board, in German: listings with filters, an energy-certificate class on every home and a partner back office. Live now and open to its first partner listings.",
-                "exCN": "Miete München — Munich rentals board",
-                "exCL": "The Munich sister board, in German: listings with filters, an energy-certificate class on every home and a partner back office. Live now and open to its first partner listings.",
-                "exV": "Visit"
-        },
-        "de": {
-                "pgBd": "Der Preis, aufgeschlüsselt",
-                "pgInc": "Was enthalten ist",
-                "pgNot": "Was nicht enthalten ist",
-                "pgPay": "So können Sie zahlen",
-                "pgAll": "Alle Leistungen",
-                "unitWords": "pro 10.000 Wörter",
-                "unitHour": "pro Stunde",
-                "unitMonth": "pro Monat",
-                "pgSvcTitle": "Leistungen — wir bauen es für Sie",
-                "svcNoTax": "Keine Steuer obendrauf — der Betrag, den Sie sehen, ist der Betrag, den Sie zahlen.",
-                "svcPayFull": "Auf einmal zahlen",
-                "svcPayParts": "In Raten zahlen",
-                "svcPartsTotal": "Gesamtbetrag in Raten",
-                "svcPerMo": "/Monat",
-                "svcMech": "Die Ratenzahlung läuft als monatliches Abo, das nach Ihrer letzten Zahlung endet — wir kündigen es am Tag, an dem die letzte Zahlung eingeht; danach läuft nichts weiter.",
-                "backStore": "← Zurück zum Store",
-                "pgSubscribe": "Monatsbetreuung starten",
-                "captureBtn": "Der Leserliste beitreten",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Betrieben mit Supabase.",
-                "footerUpload": "Ihr Werk hochladen",
-                "footerHouse": "Hausseite",
-                "footerTelegram": "Telegram-Shop",
-                "nm": "Direktbuchungs-Website für Gastgeber & Verwalter",
-                "ds": "Ihre eigene Direktbuchungs-Website - Ihre Domain, Ihre Marke, Ihre Kasse - verbunden mit dem Channel-Manager, den Sie schon nutzen, damit Stammgäste bei Ihnen buchen, statt Airbnb weitere 15,5 % zu zahlen. Für Gastgeber und Verwalter.",
-                "bd1": "Website-Gestaltung + Bau - Startseite + bis zu 10 Objektseiten, fotogeführt",
-                "bd2": "Buchungsmaschine an Ihren Channel-Manager / Ihr PMS angebunden",
-                "bd3": "Zweite Sprachversion - Englisch + eine weitere Sprache",
-                "bd4": "'Direkt buchen & sparen'-Kit - Kartentext für die Wohnung, E-Mail an frühere Gäste, Seite für Stammgäste",
-                "bd5": "Starttest - eine echte Testbuchung, eine Rückerstattung und ein Kalender-Check über Ihre Kanäle",
-                "bd6": "Gesamt",
-                "inc1": "Ihre eigene Domain und Marke - Gäste zahlen über Ihre Kasse; wir berühren niemals Gästegeld",
-                "inc2": "Live-Verfügbarkeit und Preise aus dem PMS, das Sie schon nutzen (Lodgify, Smoobu, Hostaway, Guesty und andere)",
-                "inc3": "Bereitschafts-Check für Google Vacation Rentals über Ihre PMS-Anbindung",
-                "inc4": "KI-gestützt und menschlich geführt - der Start wird vor der Übergabe mit einer echten Testbuchung verifiziert",
-                "not1": "Die Vermietungsverwaltung selbst - Reinigung, Check-ins und Gästenachrichten bleiben bei Ihnen oder Ihrem Verwalter",
-                "not2": "Ein Google-Unternehmensprofil für einzelne Mieteinheiten - Google erlaubt sie nicht; Betreiber mit besetztem Büro können das GBP-Setup ($295) dazubuchen",
-                "not3": "Das PMS-Abo selbst - Sie behalten Ihr eigenes Channel-Manager-Konto",
-                "svcTotalWord": "gesamt",
-                "exT": "Unsere Arbeit — Live-Beispiele",
-                "exWN": "Miete in Wien — Wohnungsbörse für Wien",
-                "exWL": "Eine Wohnungsbörse, die wir für Wien entworfen und gebaut haben: Inserate mit Filtern und monatlichen Gesamtpreisen, ein Partner-Backoffice und ein Login für Vermieter. Jetzt live und offen für die ersten Partner-Inserate.",
-                "exPN": "Pronájem Praha — Wohnungsbörse Prag",
-                "exPL": "Die Prager Schwesterbörse, auf Tschechisch und Englisch: Inserate mit Filtern, Energieausweis-Klassen und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "exAN": "Huur Amsterdam — Wohnungsbörse Amsterdam",
-                "exAL": "Die Amsterdamer Schwesterbörse, auf Niederländisch und Englisch: Inserate mit Filtern, Energielabel bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "exBN": "Miete Berlin — Wohnungsbörse Berlin",
-                "exBL": "Die Berliner Schwesterbörse, auf Deutsch: Inserate mit Filtern, Energieausweis-Klasse bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "exCN": "Miete München — Wohnungsbörse München",
-                "exCL": "Die Münchner Schwesterbörse, auf Deutsch: Inserate mit Filtern, Energieausweis-Klasse bei jeder Wohnung und ein Partner-Backoffice. Jetzt live und offen für die ersten Partner-Inserate.",
-                "exV": "Ansehen"
-        },
-        "fr": {
-                "pgBd": "Le prix, en détail",
-                "pgInc": "Ce qui est inclus",
-                "pgNot": "Ce qui n'est pas inclus",
-                "pgPay": "Les façons de payer",
-                "pgAll": "Tous les services",
-                "unitWords": "par 10 000 mots",
-                "unitHour": "par heure",
-                "unitMonth": "par mois",
-                "pgSvcTitle": "Services — nous le construisons pour vous",
-                "svcNoTax": "Aucune taxe ajoutée — le total que vous voyez est le total que vous payez.",
-                "svcPayFull": "Payer en une fois",
-                "svcPayParts": "Payer en plusieurs fois",
-                "svcPartsTotal": "Total en plusieurs fois",
-                "svcPerMo": "/mois",
-                "svcMech": "Le paiement en plusieurs fois fonctionne comme un abonnement mensuel qui s'arrête après votre dernier paiement — nous l'annulons le jour où le dernier paiement arrive ; rien ne continue ensuite.",
-                "backStore": "← Retour à la boutique",
-                "pgSubscribe": "Démarrer la gestion mensuelle",
-                "captureBtn": "Rejoindre la liste des lecteurs",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Propulsé par Supabase.",
-                "footerUpload": "Publiez votre œuvre",
-                "footerHouse": "Site de la maison",
-                "footerTelegram": "Boutique Telegram",
-                "nm": "Site de réservation directe pour hôtes et gestionnaires",
-                "ds": "Votre propre site de réservation directe - votre domaine, votre marque, votre caisse - connecté au gestionnaire de canaux que vous utilisez déjà, pour que les clients fidèles réservent chez vous au lieu de payer encore 15,5 % à Airbnb. Pour hôtes et gestionnaires.",
-                "bd1": "Conception + construction du site - accueil + jusqu'à 10 pages de biens, menées par les photos",
-                "bd2": "Moteur de réservation connecté à votre gestionnaire de canaux / PMS",
-                "bd3": "Deuxième version linguistique - anglais + une autre langue",
-                "bd4": "Kit « Réservez en direct et économisez » - texte de carte dans le logement, courriel aux anciens clients, page clients fidèles",
-                "bd5": "Test de lancement - une vraie réservation test, un remboursement et une vérification du calendrier sur vos canaux",
-                "bd6": "Total",
-                "inc1": "Votre propre domaine et votre marque - les clients paient par votre caisse ; nous ne touchons jamais l'argent des clients",
-                "inc2": "Disponibilités et tarifs en direct depuis le PMS que vous utilisez déjà (Lodgify, Smoobu, Hostaway, Guesty et pairs)",
-                "inc3": "Vérification de préparation à Google Vacation Rentals via votre connexion PMS",
-                "inc4": "Assisté par IA et dirigé par des humains - le lancement est vérifié par une vraie réservation test avant la remise",
-                "not1": "La gestion locative elle-même - ménage, arrivées et messages aux clients restent chez vous ou votre gestionnaire",
-                "not2": "Une fiche Google pour des logements individuels - Google ne les autorise pas ; les opérateurs avec un bureau doté de personnel peuvent ajouter la Configuration de la fiche Google (295 $)",
-                "not3": "L'abonnement PMS lui-même - vous gardez votre propre compte de gestionnaire de canaux",
-                "svcTotalWord": "au total",
-                "exT": "Notre travail — exemples en direct",
-                "exWN": "Miete in Wien — locations à Vienne",
-                "exWL": "Un portail de location que nous avons conçu et construit pour Vienne : annonces avec filtres et prix mensuels tout compris, un espace partenaire et une connexion pour les bailleurs. En ligne, ouvert à ses premières annonces partenaires.",
-                "exPN": "Pronájem Praha — locations à Prague",
-                "exPL": "Le portail sœur de Prague, en tchèque et en anglais : annonces avec filtres, classes de certificat énergétique et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "exAN": "Huur Amsterdam — locations à Amsterdam",
-                "exAL": "Le portail sœur d'Amsterdam, en néerlandais et en anglais : annonces avec filtres, étiquette énergie pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "exBN": "Miete Berlin — locations à Berlin",
-                "exBL": "Le portail sœur de Berlin, en allemand : annonces avec filtres, classe de certificat énergétique pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "exCN": "Miete München — locations à Munich",
-                "exCL": "Le portail sœur de Munich, en allemand : annonces avec filtres, classe de certificat énergétique pour chaque logement et un espace partenaire. En ligne, ouvert à ses premières annonces partenaires.",
-                "exV": "Visiter"
-        },
-        "uk": {
-                "pgBd": "Ціна за складовими",
-                "pgInc": "Що входить",
-                "pgNot": "Що не входить",
-                "pgPay": "Способи оплати",
-                "pgAll": "Усі послуги",
-                "unitWords": "за 10 000 слів",
-                "unitHour": "за годину",
-                "unitMonth": "на місяць",
-                "pgSvcTitle": "Послуги — ми робимо це для вас",
-                "svcNoTax": "Жодного податку зверху — сума, яку ви бачите, це сума, яку ви платите.",
-                "svcPayFull": "Сплатити повністю",
-                "svcPayParts": "Сплатити частинами",
-                "svcPartsTotal": "Разом частинами",
-                "svcPerMo": "/міс",
-                "svcMech": "Оплата частинами працює як щомісячна підписка, що припиняється після вашого останнього платежу — ми скасовуємо її в день надходження останнього платежу; далі нічого не триває.",
-                "backStore": "← Назад до магазину",
-                "pgSubscribe": "Почати щомісячний супровід",
-                "captureBtn": "Приєднатися до списку читачів",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Працює на Supabase.",
-                "footerUpload": "Завантажити свою роботу",
-                "footerHouse": "Головний сайт",
-                "footerTelegram": "Магазин у Telegram",
-                "nm": "Сайт прямого бронювання для господарів і управителів оренди",
-                "ds": "Ваш власний сайт прямого бронювання — ваш домен, ваш бренд, ваша каса — підключений до менеджера каналів, яким ви вже користуєтеся, щоб постійні гості бронювали у вас, а не платили Airbnb ще 15,5%. Для господарів і управителів оренди.",
-                "bd1": "Дизайн + створення сайту — головна + до 10 сторінок об'єктів, із провідною роллю фото",
-                "bd2": "Рушій бронювання, підключений до вашого менеджера каналів / PMS",
-                "bd3": "Друга версія другою мовою — англійська + ще одна мова",
-                "bd4": "Набір «Бронюйте напряму й заощаджуйте» — текст картки у помешканні, лист колишнім гостям, сторінка постійних гостей",
-                "bd5": "Стартовий тест — справжнє тестове бронювання, повернення коштів і перевірка календаря на ваших каналах",
-                "bd6": "Разом",
-                "inc1": "Ваш власний домен і бренд — гості платять через вашу касу; ми ніколи не торкаємося грошей гостей",
-                "inc2": "Жива доступність і ціни з PMS, яким ви вже користуєтеся (Lodgify, Smoobu, Hostaway, Guesty та подібні)",
-                "inc3": "Перевірка готовності до Google Vacation Rentals через ваше підключення PMS",
-                "inc4": "За допомогою ШІ та під керівництвом людини — старт перевірено справжнім тестовим бронюванням перед передачею",
-                "not1": "Саме керування орендою — прибирання, заселення й повідомлення гостям залишаються за вами чи вашим управителем",
-                "not2": "Профіль Google для окремих об'єктів оренди — Google їх не дозволяє; оператори зі штатним офісом можуть додати Налаштування профілю Google ($295)",
-                "not3": "Сама підписка PMS — ви зберігаєте власний акаунт менеджера каналів",
-                "svcTotalWord": "разом",
-                "exT": "Наша робота — живі приклади",
-                "exWN": "Miete in Wien — дошка оренди у Відні",
-                "exWL": "Дошка оренди, яку ми спроєктували й побудували для Відня: оголошення з фільтрами та щомісячними цінами «все включено», кабінет партнера та вхід для орендодавців. Уже працює й відкрита для перших партнерських оголошень.",
-                "exPN": "Pronájem Praha — дошка оренди у Празі",
-                "exPL": "Празька сестринська дошка чеською та англійською: оголошення з фільтрами, класи енергетичних сертифікатів і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "exAN": "Huur Amsterdam — дошка оренди в Амстердамі",
-                "exAL": "Амстердамська сестринська дошка нідерландською та англійською: оголошення з фільтрами, енергетична етикетка у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "exBN": "Miete Berlin — дошка оренди в Берліні",
-                "exBL": "Берлінська сестринська дошка німецькою: оголошення з фільтрами, клас енергетичного сертифіката у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "exCN": "Miete München — дошка оренди в Мюнхені",
-                "exCL": "Мюнхенська сестринська дошка німецькою: оголошення з фільтрами, клас енергетичного сертифіката у кожного житла і кабінет партнера. Уже працює й відкрита для перших партнерських оголошень.",
-                "exV": "Відвідати"
-        },
-        "ru": {
-                "pgBd": "Цена по составляющим",
-                "pgInc": "Что входит",
-                "pgNot": "Что не входит",
-                "pgPay": "Способы оплаты",
-                "pgAll": "Все услуги",
-                "unitWords": "за 10 000 слов",
-                "unitHour": "за час",
-                "unitMonth": "в месяц",
-                "pgSvcTitle": "Услуги — мы делаем это для вас",
-                "svcNoTax": "Никакого налога сверху — сумма, которую вы видите, это сумма, которую вы платите.",
-                "svcPayFull": "Оплатить полностью",
-                "svcPayParts": "Оплатить частями",
-                "svcPartsTotal": "Итого частями",
-                "svcPerMo": "/мес",
-                "svcMech": "Оплата частями работает как ежемесячная подписка, которая прекращается после вашего последнего платежа — мы отменяем её в день поступления последнего платежа; дальше ничего не продолжается.",
-                "backStore": "← Назад в магазин",
-                "pgSubscribe": "Начать ежемесячное сопровождение",
-                "captureBtn": "Присоединиться к списку читателей",
-                "footerRights": "© 2026 Blacksmith & Witches House Platform. Работает на Supabase.",
-                "footerUpload": "Загрузить свою работу",
-                "footerHouse": "Главный сайт",
-                "footerTelegram": "Магазин в Telegram",
-                "nm": "Сайт прямого бронирования для хозяев и управляющих арендой",
-                "ds": "Ваш собственный сайт прямого бронирования — ваш домен, ваш бренд, ваша касса — подключённый к менеджеру каналов, которым вы уже пользуетесь, чтобы постоянные гости бронировали у вас, а не платили Airbnb ещё 15,5%. Для хозяев и управляющих арендой.",
-                "bd1": "Дизайн + создание сайта — главная + до 10 страниц объектов, с ведущей ролью фото",
-                "bd2": "Движок бронирования, подключённый к вашему менеджеру каналов / PMS",
-                "bd3": "Вторая языковая версия — английский + ещё один язык",
-                "bd4": "Набор «Бронируйте напрямую и экономьте» — текст карточки в апартаментах, письмо бывшим гостям, страница постоянных гостей",
-                "bd5": "Стартовый тест — настоящее тестовое бронирование, возврат средств и проверка календаря на ваших каналах",
-                "bd6": "Итого",
-                "inc1": "Ваш собственный домен и бренд — гости платят через вашу кассу; мы никогда не касаемся денег гостей",
-                "inc2": "Живая доступность и цены из PMS, которым вы уже пользуетесь (Lodgify, Smoobu, Hostaway, Guesty и подобные)",
-                "inc3": "Проверка готовности к Google Vacation Rentals через ваше подключение PMS",
-                "inc4": "С помощью ИИ и под руководством человека — старт проверен настоящим тестовым бронированием перед передачей",
-                "not1": "Само управление арендой — уборка, заселения и сообщения гостям остаются за вами или вашим управляющим",
-                "not2": "Профиль Google для отдельных объектов аренды — Google их не разрешает; операторы со штатным офисом могут добавить Настройку профиля Google ($295)",
-                "not3": "Сама подписка PMS — вы сохраняете собственный аккаунт менеджера каналов",
-                "svcTotalWord": "итого",
-                "exT": "Наша работа — живые примеры",
-                "exWN": "Miete in Wien — доска аренды в Вене",
-                "exWL": "Доска аренды, которую мы спроектировали и построили для Вены: объявления с фильтрами и ежемесячными ценами «всё включено», кабинет партнёра и вход для арендодателей. Уже работает и открыта для первых партнёрских объявлений.",
-                "exPN": "Pronájem Praha — доска аренды в Праге",
-                "exPL": "Пражская сестринская доска на чешском и английском: объявления с фильтрами, классы энергетических сертификатов и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "exAN": "Huur Amsterdam — доска аренды в Амстердаме",
-                "exAL": "Амстердамская сестринская доска на нидерландском и английском: объявления с фильтрами, энергетическая этикетка у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "exBN": "Miete Berlin — доска аренды в Берлине",
-                "exBL": "Берлинская сестринская доска на немецком: объявления с фильтрами, класс энергетического сертификата у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "exCN": "Miete München — доска аренды в Мюнхене",
-                "exCL": "Мюнхенская сестринская доска на немецком: объявления с фильтрами, класс энергетического сертификата у каждого жилья и кабинет партнёра. Уже работает и открыта для первых партнёрских объявлений.",
-                "exV": "Открыть"
-        }
-};
-        let curLang = 'en';
-        try { const s = localStorage.getItem('bw_lang'); if (s && I18N[s]) curLang = s; } catch (e) { /* ignore */ }
-        function t(k) { return (I18N[curLang] && I18N[curLang][k]) || I18N.en[k] || k; }
-        function applyLang(lang) {
-            curLang = lang;
-            document.querySelectorAll('[data-i18n]').forEach(el => { const v = t(el.getAttribute('data-i18n')); if (v) el.innerHTML = v; });
-            document.querySelectorAll('[data-lang-btn]').forEach(b => {
-                const on = b.getAttribute('data-lang-btn') === lang;
-                b.classList.toggle('bg-brandYellow', on);
-                b.classList.toggle('text-brandDarkBlue', on);
-            });
-        }
-        function setLang(lang) { try { localStorage.setItem('bw_lang', lang); } catch (e) { /* ignore */ } applyLang(lang); }
-        document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
+                                                document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
         (function () {
             var b = document.getElementById('bwMenuBtn'), n = document.getElementById('bwTopNav');
             if (!b || !n) return;
