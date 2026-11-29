@@ -31,14 +31,14 @@
             theme: {
                 extend: {
                     colors: {
-                        brandBlue: '#0F3D91',
-                        brandDarkBlue: '#0A2458',
-                        brandYellow: '#FFD000',
-                        brandYellowHover: '#E5BA00',
-                        brandBg: '#F4F8FF',
+                        brandBlue: '#004794',
+                        brandDarkBlue: '#005BBB',
+                        brandYellow: '#FFD500',
+                        brandYellowHover: '#E6BF00',
+                        brandBg: '#FFFFFF',
                         brandCard: '#FFFFFF',
-                        brandText: '#1E293B',
-                        brandMuted: '#64748B'
+                        brandText: '#111827',
+                        brandMuted: '#4B5563'
                     }
                 }
             }
@@ -48,7 +48,7 @@
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
         .custom-scrollbar::-webkit-scrollbar { width: 6px; }
-        .custom-scrollbar::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 3px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #E5E7EB; border-radius: 3px; }
     </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#005BBB">
@@ -57,7 +57,7 @@
 html, body { overflow-x: clip; }
 @media (max-width: 767px) {
   header .max-w-7xl { flex-wrap: wrap; height: auto; min-height: 4rem; padding-top: 8px; padding-bottom: 8px; }
-  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #0A2458; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
+  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #005BBB; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
   .bw-topnav * { max-width: 100%; box-sizing: border-box; }
   .bw-topnav img, .bw-topnav svg { flex: none; }
   .bw-topnav > a { width: 100%; }
@@ -68,7 +68,7 @@ html, body { overflow-x: clip; }
   .bw-topnav.bw-open { transform: translateX(0); }
   .bw-topnav > * { margin-left: 0 !important; }
   .bw-topnav > div { flex-wrap: wrap; }
-  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(2,10,40,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
   #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
 }
 </style>
@@ -76,20 +76,20 @@ html, body { overflow-x: clip; }
 /* Language gear + Shop-by-category dropdown + category row (Nov 28, 2026).
    Header chrome only; colours are the house palette. No flags, ever. */
 .bw-lang-mount { position: relative; display: inline-flex; flex: none; }
-.bw-lang-gear-btn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; color: #BFDBFE; background: transparent; border: none; cursor: pointer; transition: color .15s, background .15s; }
-.bw-lang-gear-btn:hover { color: #FFD000; background: rgba(255,255,255,.08); }
+.bw-lang-gear-btn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; color: #FFFFFF; background: transparent; border: none; cursor: pointer; transition: color .15s, background .15s; }
+.bw-lang-gear-btn:hover { color: #FFD500; background: rgba(255,255,255,.08); }
 .bw-lang-gear-btn svg { width: 19px; height: 19px; }
-.bw-lang-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 176px; background: #0A2458; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(2,10,40,.45); padding: 5px; z-index: 90; display: none; }
+.bw-lang-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 176px; background: #005BBB; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(0,0,0,.45); padding: 5px; z-index: 90; display: none; }
 .bw-lang-panel.bw-open { display: block; }
-.bw-lang-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #DBEAFE; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
-.bw-lang-option:hover { background: rgba(255,255,255,.09); color: #FFD000; }
-.bw-lang-option .bw-lang-check { color: #FFD000; font-weight: 900; visibility: hidden; }
-.bw-lang-option.bw-active { color: #FFD000; }
+.bw-lang-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #FFFFFF; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
+.bw-lang-option:hover { background: rgba(255,255,255,.09); color: #FFD500; }
+.bw-lang-option .bw-lang-check { color: #FFD500; font-weight: 900; visibility: hidden; }
+.bw-lang-option.bw-active { color: #FFD500; }
 .bw-lang-option.bw-active .bw-lang-check { visibility: visible; }
-.bw-catdrop-panel { position: absolute; left: 0; top: calc(100% + 6px); min-width: 212px; background: #0A2458; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(2,10,40,.45); padding: 5px; z-index: 90; display: none; }
+.bw-catdrop-panel { position: absolute; left: 0; top: calc(100% + 6px); min-width: 212px; background: #005BBB; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(0,0,0,.45); padding: 5px; z-index: 90; display: none; }
 .bw-catdrop-panel.bw-open { display: block; }
-.bw-catdrop-item { display: block; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #DBEAFE; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
-.bw-catdrop-item:hover { background: rgba(255,255,255,.09); color: #FFD000; }
+.bw-catdrop-item { display: block; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #FFFFFF; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
+.bw-catdrop-item:hover { background: rgba(255,255,255,.09); color: #FFD500; }
 .bw-catrow { max-width: 80rem; margin-left: auto; margin-right: auto; padding: .5rem 1rem; display: flex; align-items: center; gap: .375rem; overflow-x: auto; scrollbar-width: none; }
 .bw-catrow::-webkit-scrollbar { display: none; }
 @media (min-width: 640px) { .bw-catrow { padding-left: 1.5rem; padding-right: 1.5rem; } }
@@ -135,22 +135,22 @@ html, body { overflow-x: clip; }
     <div class="bw-xmas-tree">
         <svg viewBox="0 0 100 118" xmlns="http://www.w3.org/2000/svg" role="presentation">
             <polygon points="50,3 52.6,9.4 59.4,9.7 54.2,14.1 55.7,20.8 50,17.2 44.3,20.8 45.8,14.1 40.6,9.7 47.4,9.4" fill="#ffffff" stroke="rgba(0,0,0,.12)" stroke-width=".6"/>
-            <path d="M50 12 L66 40 L34 40 Z" fill="#0e8a3c"/>
-            <path d="M50 30 L74 62 L26 62 Z" fill="#0b7a34"/>
-            <path d="M50 52 L84 92 L16 92 Z" fill="#09652c"/>
-            <circle cx="53" cy="46" r="2.7" fill="#d92323"/>
-            <circle cx="43" cy="68" r="2.9" fill="#d92323"/>
-            <circle cx="58" cy="74" r="2.7" fill="#d92323"/>
-            <circle cx="47" cy="87" r="2.9" fill="#d92323"/>
+            <path d="M50 12 L66 40 L34 40 Z" fill="#005BBB"/>
+            <path d="M50 30 L74 62 L26 62 Z" fill="#004794"/>
+            <path d="M50 52 L84 92 L16 92 Z" fill="#111827"/>
+            <circle cx="53" cy="46" r="2.7" fill="#FFD500"/>
+            <circle cx="43" cy="68" r="2.9" fill="#FFD500"/>
+            <circle cx="58" cy="74" r="2.7" fill="#FFD500"/>
+            <circle cx="47" cy="87" r="2.9" fill="#FFD500"/>
             <circle cx="44" cy="34" r="1.8" fill="#ffffff" opacity=".9"/>
             <circle cx="57" cy="36" r="1.5" fill="#ffffff" opacity=".9"/>
             <circle cx="40" cy="55" r="2" fill="#ffffff" opacity=".9"/>
             <circle cx="61" cy="58" r="1.7" fill="#ffffff" opacity=".9"/>
             <circle cx="66" cy="84" r="1.6" fill="#ffffff" opacity=".9"/>
             <circle cx="35" cy="84" r="1.5" fill="#ffffff" opacity=".9"/>
-            <rect x="46" y="92" width="8" height="8" fill="#14532d"/>
-            <path d="M38 100 L62 100 L58 114 L42 114 Z" fill="#d92323"/>
-            <rect x="36" y="98" width="28" height="4" rx="2" fill="#b91c1c"/>
+            <rect x="46" y="92" width="8" height="8" fill="#4B5563"/>
+            <path d="M38 100 L62 100 L58 114 L42 114 Z" fill="#FFD500"/>
+            <rect x="36" y="98" width="28" height="4" rx="2" fill="#E6BF00"/>
         </svg>
     </div>
 </div>
@@ -170,14 +170,14 @@ html, body { overflow-x: clip; }
         if (W < 320) W = 320;
         svg.setAttribute('viewBox', '0 0 ' + W + ' 68');
         var colors = [
-            { fill: '#d92323', glow: '#ff7a6b' },
-            { fill: '#0e9f4e', glow: '#57e389' },
-            { fill: '#fff8ea', glow: '#ffffff' }
+            { fill: '#FFD500', glow: '#E6BF00' },
+            { fill: '#005BBB', glow: '#FFFFFF' },
+            { fill: '#FFFFFF', glow: '#ffffff' }
         ];
         var swagW = 240, sag = 30, topY = 2, idx = 0;
         for (var x0 = 0; x0 < W; x0 += swagW) {
             var x1 = Math.min(x0 + swagW, W);
-            var path = el('path', { d: 'M ' + x0 + ' ' + topY + ' Q ' + ((x0 + x1) / 2) + ' ' + (topY + sag * 2) + ' ' + x1 + ' ' + topY, fill: 'none', stroke: '#14532d', 'stroke-width': 2.5 });
+            var path = el('path', { d: 'M ' + x0 + ' ' + topY + ' Q ' + ((x0 + x1) / 2) + ' ' + (topY + sag * 2) + ' ' + x1 + ' ' + topY, fill: 'none', stroke: '#4B5563', 'stroke-width': 2.5 });
             svg.appendChild(path);
             var len = path.getTotalLength();
             var n = Math.max(3, Math.floor(len / 40));
@@ -185,14 +185,14 @@ html, body { overflow-x: clip; }
                 var pt = path.getPointAtLength(len * (i + 0.5) / n);
                 var c = colors[idx % 3]; idx++;
                 var delay = ((idx * 0.17) % 1.5).toFixed(2) + 's';
-                svg.appendChild(el('line', { x1: pt.x, y1: pt.y, x2: pt.x, y2: pt.y + 5, stroke: '#14532d', 'stroke-width': 1.6 }));
+                svg.appendChild(el('line', { x1: pt.x, y1: pt.y, x2: pt.x, y2: pt.y + 5, stroke: '#4B5563', 'stroke-width': 1.6 }));
                 svg.appendChild(el('circle', { cx: pt.x, cy: pt.y + 11, r: 9.5, fill: c.glow, opacity: .55, 'class': 'bw-xmas-glow', style: 'animation-delay:' + delay }));
                 svg.appendChild(el('circle', { cx: pt.x, cy: pt.y + 11, r: 5, fill: c.fill, stroke: 'rgba(0,0,0,.18)', 'stroke-width': .6, 'class': 'bw-xmas-bulbc', style: 'animation-delay:' + delay }));
             }
             var mid = path.getPointAtLength(len / 2);
-            var bc = (idx % 2 === 0) ? '#d92323' : '#0e9f4e';
+            var bc = (idx % 2 === 0) ? '#FFD500' : '#005BBB';
             var bg = el('g', { 'class': 'bw-xmas-bauble', style: 'transform-origin:' + mid.x + 'px ' + mid.y + 'px; animation-delay:' + ((idx * 0.23) % 1.2).toFixed(2) + 's' });
-            bg.appendChild(el('line', { x1: mid.x, y1: mid.y, x2: mid.x, y2: mid.y + 13, stroke: '#14532d', 'stroke-width': 1.2 }));
+            bg.appendChild(el('line', { x1: mid.x, y1: mid.y, x2: mid.x, y2: mid.y + 13, stroke: '#4B5563', 'stroke-width': 1.2 }));
             bg.appendChild(el('rect', { x: mid.x - 3, y: mid.y + 12, width: 6, height: 4.5, rx: 1, fill: '#ffffff', stroke: 'rgba(0,0,0,.15)', 'stroke-width': .5 }));
             bg.appendChild(el('circle', { cx: mid.x, cy: mid.y + 25, r: 8.5, fill: bc, stroke: 'rgba(0,0,0,.15)', 'stroke-width': .6 }));
             bg.appendChild(el('circle', { cx: mid.x - 2.8, cy: mid.y + 21.8, r: 2.4, fill: '#ffffff', opacity: .75 }));
@@ -206,7 +206,7 @@ html, body { overflow-x: clip; }
          slim utility bar · main row (logo · Shop by category · big search) · category row.
          House palette, fonts and doors kept; NO flags — the language door is the gear.
          All ids/handlers of moved pieces (auth, wishlist, search) are unchanged. -->
-    <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
+    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
         <!-- UTILITY BAR -->
         <div class="border-b border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
@@ -254,7 +254,7 @@ html, body { overflow-x: clip; }
                     b&w
                 </div>
                 <div>
-                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1">Blacksmith & Witches</a>
+                    <a href="/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & Witches</a>
                     <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
@@ -303,27 +303,27 @@ html, body { overflow-x: clip; }
         </div>
         <!-- CATEGORY ROW — the house departments (on mobile this row is the drawer) -->
         <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
-            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — News">
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — News">
                 <i data-lucide="newspaper" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navNews">News</span>
             </a>
-            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Films">
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Films">
                 <i data-lucide="clapperboard" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navFilms">Films</span>
             </a>
-            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Music">
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Music">
                 <i data-lucide="music" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navMusic">Music</span>
             </a>
-            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Watch">
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Watch">
                 <i data-lucide="play" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navWatch">Watch</span>
             </a>
-            <a href="https://elchrent.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Rent (ElchRent)">
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Rent (ElchRent)">
                 <i data-lucide="building-2" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navRent">Rent</span>
             </a>
-            <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Services">
+            <a href="services.html" class="hover:text-brandYellow text-white border border-white/25 bg-[#004794]/80 hover:bg-[#004794] font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Services">
                 <i data-lucide="hammer" class="w-3.5 h-3.5 text-brandYellow"></i>
                 <span data-i18n="navServices">Services</span>
             </a>
@@ -800,7 +800,7 @@ html, body { overflow-x: clip; }
 
 
     <!-- FOOTER -->
-    <footer class="bg-brandDarkBlue text-blue-200 border-t border-blue-900 py-10 mt-16">
+    <footer class="bg-brandDarkBlue text-blue-200 border-t border-[#004794] py-10 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <div class="flex items-center space-x-3">
                 <img src="https://home.blacksmithandwitches.com/images/bw-monogram.png" alt="Blacksmith & Witches monogram" class="w-8 h-8 rounded">

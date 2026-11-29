@@ -12,7 +12,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
-        tailwind.config = { theme: { extend: { colors: { brandBlue: '#0F3D91', brandDarkBlue: '#0A2458', brandYellow: '#FFD000', brandYellowHover: '#E5BA00', brandBg: '#F4F8FF', brandCard: '#FFFFFF', brandText: '#1E293B', brandMuted: '#64748B' } } } }
+        tailwind.config = { theme: { extend: { colors: { brandBlue: '#004794', brandDarkBlue: '#005BBB', brandYellow: '#FFD500', brandYellowHover: '#E6BF00', brandBg: '#FFFFFF', brandCard: '#FFFFFF', brandText: '#111827', brandMuted: '#4B5563' } } } }
     </script>
     <script src="https://unpkg.com/lucide@latest"></script>
 <link rel="manifest" href="/manifest.webmanifest">
@@ -21,11 +21,11 @@
 html, body { overflow-x: clip; }
 @media (max-width: 767px) {
   header .max-w-7xl { flex-wrap: wrap; height: auto; min-height: 4rem; padding-top: 8px; padding-bottom: 8px; }
-  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #0A2458; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
+  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #005BBB; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
   .bw-topnav * { max-width: 100%; box-sizing: border-box; }
   .bw-topnav > a { width: 100%; }
   .bw-topnav.bw-open { transform: translateX(0); }
-  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(2,10,40,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
   #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
 }
 </style>
@@ -44,8 +44,8 @@ html, body { overflow-x: clip; }
          language gear) · main row (logo · Shop by category · big search) ·
          category row. Same system as the front page; the gear and the
          dictionary live in bw-i18n.js — one engine house-wide. -->
-    <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
+    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+        <div class="bg-[#004794] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
                 <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
                     <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
@@ -69,7 +69,7 @@ html, body { overflow-x: clip; }
             <div class="flex items-center space-x-3 flex-none">
                 <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
                 <div>
-                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith &amp; Witches</a>
                     <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
@@ -104,7 +104,7 @@ html, body { overflow-x: clip; }
                     <option value="services" data-i18n="cat_services">Services</option>
                     <option value="gifts" data-i18n="cat_gifts">Gifts</option>
                 </select>
-                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
+                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-brandYellowHover transition inline-flex items-center gap-1.5">
                     <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
                 </button>
             </form>
@@ -413,7 +413,7 @@ html, body { overflow-x: clip; }
             <a href="https://aeb48fe4.sibforms.com/v2/serve/MUIFABkDntGzlxokSiaxJsoQ5hZ8ONHWnp8-Lk_FDeNZEp0yHtkPLsJbqTpo9rOYBDgppWRiuW_m_lVzisIW0zutO-Tth857KPh_GTtr8A1qsb0gluDa1H2zeBRcUa8BWoMUDWUPnnFeKo97CitVzXmZ50R0_GgxLgc9S7yGzp3ncYUKChhKuNqaKN0w117ujzCasy2CiN6ntI-mLQ==" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-6 py-3 rounded-xl text-sm shadow transition inline-block" data-i18n="captureBtn">Join the reader list</a>
         </div>
     </section>
-    <footer class="mt-auto bg-brandDarkBlue text-blue-200 border-t border-blue-900 py-10">
+    <footer class="mt-auto bg-brandDarkBlue text-blue-200 border-t border-[#004794] py-10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <div class="flex items-center space-x-3">
                 <img src="https://home.blacksmithandwitches.com/images/bw-monogram.png" alt="Blacksmith &amp; Witches monogram" class="w-8 h-8 rounded">
