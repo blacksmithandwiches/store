@@ -72,6 +72,30 @@ html, body { overflow-x: clip; }
   #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
 }
 </style>
+<style id="bw-lang-gear">
+/* Language gear + Shop-by-category dropdown + category row (Nov 28, 2026).
+   Header chrome only; colours are the house palette. No flags, ever. */
+.bw-lang-mount { position: relative; display: inline-flex; flex: none; }
+.bw-lang-gear-btn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; color: #BFDBFE; background: transparent; border: none; cursor: pointer; transition: color .15s, background .15s; }
+.bw-lang-gear-btn:hover { color: #FFD000; background: rgba(255,255,255,.08); }
+.bw-lang-gear-btn svg { width: 19px; height: 19px; }
+.bw-lang-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 176px; background: #0A2458; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(2,10,40,.45); padding: 5px; z-index: 90; display: none; }
+.bw-lang-panel.bw-open { display: block; }
+.bw-lang-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #DBEAFE; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
+.bw-lang-option:hover { background: rgba(255,255,255,.09); color: #FFD000; }
+.bw-lang-option .bw-lang-check { color: #FFD000; font-weight: 900; visibility: hidden; }
+.bw-lang-option.bw-active { color: #FFD000; }
+.bw-lang-option.bw-active .bw-lang-check { visibility: visible; }
+.bw-catdrop-panel { position: absolute; left: 0; top: calc(100% + 6px); min-width: 212px; background: #0A2458; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(2,10,40,.45); padding: 5px; z-index: 90; display: none; }
+.bw-catdrop-panel.bw-open { display: block; }
+.bw-catdrop-item { display: block; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #DBEAFE; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
+.bw-catdrop-item:hover { background: rgba(255,255,255,.09); color: #FFD000; }
+.bw-catrow { max-width: 80rem; margin-left: auto; margin-right: auto; padding: .5rem 1rem; display: flex; align-items: center; gap: .375rem; overflow-x: auto; scrollbar-width: none; }
+.bw-catrow::-webkit-scrollbar { display: none; }
+@media (min-width: 640px) { .bw-catrow { padding-left: 1.5rem; padding-right: 1.5rem; } }
+@media (min-width: 1024px) { .bw-catrow { padding-left: 2rem; padding-right: 2rem; } }
+#productGrid { scroll-margin-top: 168px; }
+</style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPZT7J2M41"></script>
 <script>
@@ -177,10 +201,54 @@ html, body { overflow-x: clip; }
 </script>
 <!-- /CHRISTMAS DECORATION -->
 
-    <!-- TOP BAR NAVIGATION -->
+    <!-- TOP BAR NAVIGATION — eBay-pattern layout (Dmitri's order, Nov 28, 2026):
+         slim utility bar · main row (logo · Shop by category · big search) · category row.
+         House palette, fonts and doors kept; NO flags — the language door is the gear.
+         All ids/handlers of moved pieces (auth, wishlist, search) are unchanged. -->
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-            <div class="flex items-center space-x-3">
+        <!-- UTILITY BAR -->
+        <div class="border-b border-white/10">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs">
+                <div class="flex items-center gap-x-4 gap-y-1 flex-wrap">
+                    <div id="authLoggedOut" class="flex items-center gap-3">
+                        <button onclick="openAuthModal()" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</button>
+                        <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                    </div>
+                    <div id="authLoggedIn" class="hidden flex items-center gap-3">
+                        <span id="headerUserEmail" class="hidden lg:block text-blue-200 max-w-[190px] truncate"></span>
+                        <a href="account.html" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                            <i data-lucide="user" class="w-3.5 h-3.5 text-brandYellow"></i>
+                            <span data-i18n="myAccount">My account</span>
+                        </a>
+                        <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                            <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-brandYellow"></i>
+                            <span data-i18n="myWorks">My Works</span>
+                        </button>
+                        <button onclick="openSubmitModal()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2.5 py-1 rounded-md transition inline-flex items-center gap-1">
+                            <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
+                            <span data-i18n="publishWork">Publish Work</span>
+                        </button>
+                        <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-blue-200 hover:text-white transition inline-flex items-center">
+                            <i data-lucide="log-out" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                    <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
+                    <a href="https://t.me/StoreofBnW" target="_blank" rel="noopener" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help &amp; Contact</a>
+                </div>
+                <div class="flex items-center gap-4 ml-auto">
+                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
+                    <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1" aria-pressed="false">
+                        <span id="wishlistBtnHeart" class="text-base leading-none text-blue-200">&#9825;</span>
+                        <span data-i18n="wishlist">Wishlist</span>
+                        <span id="wishlistCount" class="text-[11px] font-black text-brandYellow"></span>
+                    </button>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                </div>
+            </div>
+        </div>
+        <!-- MAIN ROW -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+            <div class="flex items-center space-x-3 shrink-0">
                 <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">
                     b&w
                 </div>
@@ -189,71 +257,76 @@ html, body { overflow-x: clip; }
                     <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
-
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-sm shadow" aria-expanded="false">Menu</button>
-            <div id="bwTopNav" class="bw-topnav flex items-center space-x-3">
-                <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — News">
-                    <i data-lucide="newspaper" class="w-4 h-4 text-brandYellow"></i>
-                    <span>News</span>
-                </a>
-                <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — Films">
-                    <i data-lucide="clapperboard" class="w-4 h-4 text-brandYellow"></i>
-                    <span>Films</span>
-                </a>
-                <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — Music">
-                    <i data-lucide="music" class="w-4 h-4 text-brandYellow"></i>
-                    <span>Music</span>
-                </a>
-                <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — Watch">
-                    <i data-lucide="play" class="w-4 h-4 text-brandYellow"></i>
-                    <span>Watch</span>
-                </a>
-                <a href="https://elchrent.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — Rent (ElchRent)">
-                    <i data-lucide="building-2" class="w-4 h-4 text-brandYellow"></i>
-                    <span>Rent</span>
-                </a>
-                <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5" title="Blacksmith & Witches — Services">
-                    <i data-lucide="hammer" class="w-4 h-4 text-brandYellow"></i>
-                    <span>Services</span>
-                </a>
-                <div class="flex items-center gap-1" role="group" aria-label="Language">
-                    <button type="button" data-lang-btn="en" onclick="setLang('en')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">EN</button>
-                    <button type="button" data-lang-btn="de" onclick="setLang('de')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">DE</button>
-                    <button type="button" data-lang-btn="fr" onclick="setLang('fr')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">FR</button>
-                    <button type="button" data-lang-btn="uk" onclick="setLang('uk')" class="text-[11px] sm:text-xs font-bold px-1.5 sm:px-2 py-1 rounded-md transition">UK</button>
-                </div>
-                <!-- Auth Controls -->
-                <div id="authLoggedOut" class="flex items-center space-x-2">
-                    <a href="account.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-3 py-2 rounded-lg text-sm transition flex items-center space-x-1.5">
-                        <i data-lucide="log-in" class="w-4 h-4 text-brandYellow"></i>
-                        <span data-i18n="loginBtn">Account page</span>
-                    </a>
-                    <button onclick="openAuthModal()" class="bg-blue-900/80 hover:bg-blue-800 text-white border border-blue-700 font-semibold px-3.5 py-2 rounded-lg text-sm transition flex items-center space-x-1.5">
-                        <i data-lucide="key-round" class="w-4 h-4 text-brandYellow"></i>
-                        <span data-i18n="signInBtn">Creator Sign In</span>
-                    </button>
-                </div>
-
-                <div id="authLoggedIn" class="hidden flex items-center space-x-2">
-                    <span id="headerUserEmail" class="hidden lg:block text-xs text-blue-200 max-w-[190px] truncate"></span>
-                    <a href="account.html" class="bg-blue-900/80 hover:bg-blue-800 text-blue-100 border border-blue-700 font-semibold px-3 py-2 rounded-lg text-xs transition flex items-center space-x-1.5">
-                        <i data-lucide="user" class="w-3.5 h-3.5 text-brandYellow"></i>
-                        <span data-i18n="myAccount">My account</span>
-                    </a>
-                    <button onclick="toggleMyWorksView()" id="myWorksBtn" class="bg-blue-900/80 hover:bg-blue-800 text-blue-100 border border-blue-700 font-semibold px-3 py-2 rounded-lg text-xs transition flex items-center space-x-1.5">
-                        <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-brandYellow"></i>
-                        <span data-i18n="myWorks">My Works</span>
-                    </button>
-                    <button onclick="openSubmitModal()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-3.5 py-2 rounded-lg text-sm transition shadow flex items-center space-x-1.5">
-                        <i data-lucide="plus-circle" class="w-4 h-4"></i>
-                        <span data-i18n="publishWork">Publish Work</span>
-                    </button>
-                    <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-blue-200 hover:text-white p-2 rounded-lg hover:bg-blue-900/60 transition">
-                        <i data-lucide="log-out" class="w-4 h-4"></i>
-                    </button>
+            <div id="bwCatDrop" class="relative shrink-0">
+                <button type="button" id="bwCatDropBtn" class="flex items-center gap-1.5 text-[13px] font-semibold text-blue-100 hover:text-brandYellow transition py-2" aria-haspopup="menu" aria-expanded="false">
+                    <span data-i18n="shopByCategory">Shop by category</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('all')" data-i18n="catAll">All Releases</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('books')" data-i18n="cat_books">Books & Zines</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('music')" data-i18n="cat_music">Music & Audio</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('games')" data-i18n="cat_games">Games</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('apps')" data-i18n="cat_apps">Apps & Tools</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('video')" data-i18n="cat_video">Video</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('art')" data-i18n="cat_art">Art & Prints</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('services')" data-i18n="cat_services">Services</button>
+                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
                 </div>
             </div>
+            <div class="flex items-center gap-2 flex-1 min-w-[230px]">
+                <label for="searchInput" class="sr-only" data-i18n="searchLabel">Search</label>
+                <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
+                    <div class="relative flex-1">
+                        <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
+                        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search title, creator..." data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2.5 text-sm text-slate-800 focus:outline-none">
+                    </div>
+                    <select id="searchCatSelect" onchange="bwSearchCatPick(this.value)" class="hidden md:block border-l border-slate-200 bg-slate-50 text-slate-600 text-xs font-semibold px-2 focus:outline-none max-w-[132px]" aria-label="Category">
+                        <option value="all" data-i18n="catAll">All Releases</option>
+                        <option value="books" data-i18n="cat_books">Books & Zines</option>
+                        <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                        <option value="music" data-i18n="cat_music">Music & Audio</option>
+                        <option value="games" data-i18n="cat_games">Games</option>
+                        <option value="apps" data-i18n="cat_apps">Apps & Tools</option>
+                        <option value="video" data-i18n="cat_video">Video</option>
+                        <option value="art" data-i18n="cat_art">Art & Prints</option>
+                        <option value="services" data-i18n="cat_services">Services</option>
+                        <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                    </select>
+                </div>
+                <button type="button" onclick="runStoreSearch()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <a href="search.html" class="hidden sm:block text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition shrink-0" data-i18n="navAdvanced">Advanced</a>
+            </div>
+            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
         </div>
+        <!-- CATEGORY ROW — the house departments (on mobile this row is the drawer) -->
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — News">
+                <i data-lucide="newspaper" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navNews">News</span>
+            </a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Films">
+                <i data-lucide="clapperboard" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navFilms">Films</span>
+            </a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Music">
+                <i data-lucide="music" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navMusic">Music</span>
+            </a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Watch">
+                <i data-lucide="play" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navWatch">Watch</span>
+            </a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Rent (ElchRent)">
+                <i data-lucide="building-2" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navRent">Rent</span>
+            </a>
+            <a href="services.html" class="hover:text-brandYellow text-white border border-blue-700 bg-blue-900/80 hover:bg-blue-800 font-semibold px-2.5 py-1.5 rounded-lg text-[13px] transition flex items-center space-x-1.5 shrink-0" title="Blacksmith & Witches — Services">
+                <i data-lucide="hammer" class="w-3.5 h-3.5 text-brandYellow"></i>
+                <span data-i18n="navServices">Services</span>
+            </a>
+        </nav>
     </header>
 
     <!-- DECEMBER OFFER BANNER — temporary, runs to Dec 31, 2026. Dismissible.
@@ -341,9 +414,9 @@ html, body { overflow-x: clip; }
                 <a href="promote.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPromoBtn">Promote your work →</a>
             </div>
             <div class="mt-3 bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center gap-3 hover:border-brandBlue hover:shadow transition">
-                <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span>Rent — ElchRent</span></h3>
-                <p class="text-sm text-slate-600 flex-grow">Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.</p>
-                <a href="https://elchrent.com" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap">Visit ElchRent</a>
+                <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
+                <p class="text-sm text-slate-600 flex-grow" data-i18n="rentStripText">Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.</p>
+                <a href="https://elchrent.com" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap" data-i18n="rentStripBtn">Visit ElchRent</a>
             </div>
         </div>
     </section>
@@ -364,8 +437,8 @@ html, body { overflow-x: clip; }
 
     <!-- SEARCH — high on the page, directly under the blue hero (owner’s order, Nov 20, 2026) -->
     <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
-        <!-- Search & Filter Bar -->
-        <div class="flex flex-col md:flex-row gap-4 items-center justify-between bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
+        <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
+        <div class="flex flex-col md:flex-row gap-4 items-center justify-start bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
             <div class="flex flex-wrap gap-2 w-full md:w-auto" id="categoryFilters">
                 <button onclick="filterCategory('all', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</button>
                 <button onclick="filterCategory('books', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</button>
@@ -378,20 +451,12 @@ html, body { overflow-x: clip; }
                 <button onclick="filterCategory('services', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</button>
                 <button onclick="filterCategory('gifts', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</button>
             </div>
-            <div class="flex items-center gap-3 w-full md:w-auto">
-                <label for="searchInput" class="text-sm font-black uppercase tracking-widest text-brandDarkBlue">Search</label>
-                <div class="relative w-full md:w-72">
-                <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
-                <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search title, creator..." data-i18n-ph="searchPh" class="w-full pl-10 pr-4 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:outline-none focus:ring-2 focus:ring-brandBlue transition">
-                </div>
-                <button type="button" onclick="runStoreSearch()" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-5 py-2 rounded-xl text-sm shadow transition">Go</button>
-            </div>
         </div>
         <div id="searchFeedback" style="display:none" class="mt-3 items-center justify-between gap-3 flex-wrap rounded-xl border border-brandBlue bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 shadow-sm">
             <span id="searchFeedbackText"></span>
             <span class="flex gap-2">
-                <button type="button" onclick="jumpToResults()" class="bg-brandDarkBlue hover:bg-brandBlue text-white rounded-lg px-3 py-1.5 text-xs font-extrabold transition">View Results ↓</button>
-                <button type="button" onclick="clearStoreSearch()" class="bg-brandYellow text-slate-900 rounded-lg px-3 py-1.5 text-xs font-extrabold">Clear</button>
+                <button type="button" onclick="jumpToResults()" class="bg-brandDarkBlue hover:bg-brandBlue text-white rounded-lg px-3 py-1.5 text-xs font-extrabold transition" data-i18n="searchViewResults">View Results ↓</button>
+                <button type="button" onclick="clearStoreSearch()" class="bg-brandYellow text-slate-900 rounded-lg px-3 py-1.5 text-xs font-extrabold" data-i18n="searchClear">Clear</button>
             </span>
         </div>
     </section>
@@ -515,11 +580,6 @@ html, body { overflow-x: clip; }
                     <option value="title" data-i18n="sortTitle">Title A–Z</option>
                 </select>
             </div>
-            <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition inline-flex items-center gap-1.5" aria-pressed="false">
-                <span id="wishlistBtnHeart" class="text-base leading-none text-slate-400">&#9825;</span>
-                <span data-i18n="wishlist">Wishlist</span>
-                <span id="wishlistCount" class="text-xs font-black text-brandBlue"></span>
-            </button>
             <span id="seriesChip" class="hidden items-center gap-2 bg-blue-50 border border-brandBlue text-brandDarkBlue text-xs font-bold px-3 py-2 rounded-xl">
                 <span id="seriesChipName"></span>
                 <button type="button" onclick="clearSeriesFilter()" class="underline underline-offset-2 hover:text-brandBlue" data-i18n="showAll">Show all</button>
@@ -899,6 +959,29 @@ html, body { overflow-x: clip; }
         const I18N = {
             en: {
                 docTitle: "Blacksmith & Witches — Publishing House, Online Catalogue & Shop",
+                navNews: "News",
+                navFilms: "Films",
+                navMusic: "Music",
+                navWatch: "Watch",
+                navRent: "Rent",
+                navServices: "Services",
+                navOffers: "Offers",
+                navHelp: "Help & Contact",
+                shopByCategory: "Shop by category",
+                navAdvanced: "Advanced",
+                menuBtn: "Menu",
+                menuClose: "Close",
+                rentStripTitle: "Rent — ElchRent",
+                rentStripText: "Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.",
+                rentStripBtn: "Visit ElchRent",
+                searchLabel: "Search",
+                searchGo: "Search",
+                searchViewResults: "View Results ↓",
+                searchClear: "Clear",
+                searchNone: "No matching editions found in the catalogue.",
+                searchShowingOne: "Showing {n} matching edition for “{q}”",
+                searchShowingFew: "Showing {n} matching editions for “{q}”",
+                searchShowingMany: "Showing {n} matching editions for “{q}”",
                 marketplace: "The Marketplace",
                 backToStore: "← Back to the store",
                 creatorAccount: "Creator account",
@@ -1206,6 +1289,29 @@ html, body { overflow-x: clip; }
             },
             de: {
                 docTitle: "Blacksmith & Witches — Verlagshaus, Online-Katalog & Shop",
+                navNews: "Nachrichten",
+                navFilms: "Filme",
+                navMusic: "Musik",
+                navWatch: "Ansehen",
+                navRent: "Mieten",
+                navServices: "Leistungen",
+                navOffers: "Angebote",
+                navHelp: "Hilfe & Kontakt",
+                shopByCategory: "Nach Kategorie stöbern",
+                navAdvanced: "Erweitert",
+                menuBtn: "Menü",
+                menuClose: "Schließen",
+                rentStripTitle: "Mieten — ElchRent",
+                rentStripText: "Wohnungen und Zimmer in sieben europäischen Städten — Wien, Prag, Amsterdam, Berlin, München, Bratislava, Budapest. Kostenlos inserieren, direkt von Vermietern und Partnern.",
+                rentStripBtn: "ElchRent besuchen",
+                searchLabel: "Suche",
+                searchGo: "Suchen",
+                searchViewResults: "Ergebnisse ansehen ↓",
+                searchClear: "Zurücksetzen",
+                searchNone: "Keine passenden Ausgaben im Katalog gefunden.",
+                searchShowingOne: "Zeige {n} passende Ausgabe für „{q}“",
+                searchShowingFew: "Zeige {n} passende Ausgaben für „{q}“",
+                searchShowingMany: "Zeige {n} passende Ausgaben für „{q}“",
                 marketplace: "Der Marketplace",
                 backToStore: "← Zurück zum Shop",
                 creatorAccount: "Creator-Konto",
@@ -1513,6 +1619,29 @@ html, body { overflow-x: clip; }
             },
             fr: {
                 docTitle: "Blacksmith & Witches — Maison d'édition, catalogue en ligne & boutique",
+                navNews: "Actualités",
+                navFilms: "Films",
+                navMusic: "Musique",
+                navWatch: "Regarder",
+                navRent: "Location",
+                navServices: "Services",
+                navOffers: "Offres",
+                navHelp: "Aide et contact",
+                shopByCategory: "Acheter par catégorie",
+                navAdvanced: "Avancée",
+                menuBtn: "Menu",
+                menuClose: "Fermer",
+                rentStripTitle: "Location — ElchRent",
+                rentStripText: "Appartements et chambres dans sept villes européennes — Vienne, Prague, Amsterdam, Berlin, Munich, Bratislava, Budapest. Annonces gratuites, directement des propriétaires et partenaires.",
+                rentStripBtn: "Visiter ElchRent",
+                searchLabel: "Recherche",
+                searchGo: "Rechercher",
+                searchViewResults: "Voir les résultats ↓",
+                searchClear: "Effacer",
+                searchNone: "Aucune édition correspondante dans le catalogue.",
+                searchShowingOne: "Affichage de {n} édition correspondante pour « {q} »",
+                searchShowingFew: "Affichage de {n} éditions correspondantes pour « {q} »",
+                searchShowingMany: "Affichage de {n} éditions correspondantes pour « {q} »",
                 marketplace: "La place de marché",
                 backToStore: "← Retour à la boutique",
                 creatorAccount: "Compte créateur",
@@ -1820,6 +1949,29 @@ html, body { overflow-x: clip; }
             },
             uk: {
                 docTitle: "Blacksmith & Witches — Видавництво, онлайн-каталог і магазин",
+                navNews: "Новини",
+                navFilms: "Фільми",
+                navMusic: "Музика",
+                navWatch: "Дивитися",
+                navRent: "Оренда",
+                navServices: "Послуги",
+                navOffers: "Пропозиції",
+                navHelp: "Допомога і контакт",
+                shopByCategory: "Покупки за категоріями",
+                navAdvanced: "Розширений",
+                menuBtn: "Меню",
+                menuClose: "Закрити",
+                rentStripTitle: "Оренда — ElchRent",
+                rentStripText: "Квартири та кімнати у семи європейських містах — Відень, Прага, Амстердам, Берлін, Мюнхен, Братислава, Будапешт. Безкоштовне розміщення, безпосередньо від орендодавців і партнерів.",
+                rentStripBtn: "Перейти до ElchRent",
+                searchLabel: "Пошук",
+                searchGo: "Шукати",
+                searchViewResults: "Дивитися результати ↓",
+                searchClear: "Очистити",
+                searchNone: "У каталозі не знайдено відповідних видань.",
+                searchShowingOne: "Показано {n} відповідне видання за запитом «{q}»",
+                searchShowingFew: "Показано {n} відповідні видання за запитом «{q}»",
+                searchShowingMany: "Показано {n} відповідних видань за запитом «{q}»",
                 marketplace: "Маркетплейс",
                 backToStore: "← Назад до магазину",
                 creatorAccount: "Обліковий запис автора",
@@ -2127,6 +2279,29 @@ html, body { overflow-x: clip; }
             },
             ru: {
                 docTitle: "Blacksmith & Witches — Издательство, онлайн-каталог и магазин",
+                navNews: "Новости",
+                navFilms: "Фильмы",
+                navMusic: "Музыка",
+                navWatch: "Смотреть",
+                navRent: "Аренда",
+                navServices: "Услуги",
+                navOffers: "Предложения",
+                navHelp: "Помощь и контакты",
+                shopByCategory: "Покупки по категориям",
+                navAdvanced: "Расширенный",
+                menuBtn: "Меню",
+                menuClose: "Закрыть",
+                rentStripTitle: "Аренда — ElchRent",
+                rentStripText: "Квартиры и комнаты в семи европейских городах — Вена, Прага, Амстердам, Берлин, Мюнхен, Братислава, Будапешт. Бесплатное размещение, напрямую от арендодателей и партнёров.",
+                rentStripBtn: "Перейти в ElchRent",
+                searchLabel: "Поиск",
+                searchGo: "Искать",
+                searchViewResults: "Смотреть результаты ↓",
+                searchClear: "Сбросить",
+                searchNone: "В каталоге не найдено подходящих изданий.",
+                searchShowingOne: "Показано {n} подходящее издание по запросу «{q}»",
+                searchShowingFew: "Показано {n} подходящих издания по запросу «{q}»",
+                searchShowingMany: "Показано {n} подходящих изданий по запросу «{q}»",
                 marketplace: "Маркетплейс",
                 backToStore: "← Назад в магазин",
                 creatorAccount: "Аккаунт автора",
@@ -2479,10 +2654,7 @@ html, body { overflow-x: clip; }
             document.querySelectorAll('[data-i18n-days]').forEach(el => { el.textContent = dayText(parseInt(el.getAttribute('data-i18n-days'), 10) || 0); });
             document.documentElement.lang = lang;
             document.title = t('docTitle');
-            document.querySelectorAll('[data-lang-btn]').forEach(b => {
-                const active = b.getAttribute('data-lang-btn') === lang;
-                b.className = 'text-[11px] sm:text-xs px-1.5 sm:px-2 py-1 rounded-md transition ' + (active ? 'bg-brandYellow text-brandDarkBlue font-black shadow' : 'text-blue-100 font-bold hover:text-brandYellow');
-            });
+            if (window.BwLangGear && window.BwLangGear.refresh) window.BwLangGear.refresh(lang);
         }
         function setLang(lang) {
             if (!I18N[lang]) lang = 'en';
@@ -5007,11 +5179,11 @@ html, body { overflow-x: clip; }
             const countEl = document.getElementById('wishlistCount');
             if (countEl) countEl.textContent = n ? '(' + n + ')' : '';
             const heart = document.getElementById('wishlistBtnHeart');
-            if (heart) { heart.innerHTML = wishlistOnly || n ? '&#9829;' : '&#9825;'; heart.className = 'text-base leading-none ' + (wishlistOnly || n ? 'text-red-500' : 'text-slate-400'); }
+            if (heart) { heart.innerHTML = wishlistOnly || n ? '&#9829;' : '&#9825;'; heart.className = 'text-base leading-none ' + (wishlistOnly || n ? 'text-red-500' : 'text-blue-200'); }
             const btn = document.getElementById('wishlistBtn');
             if (btn) {
                 btn.setAttribute('aria-pressed', wishlistOnly ? 'true' : 'false');
-                btn.className = 'px-4 py-2 rounded-xl text-sm font-semibold transition inline-flex items-center gap-1.5 ' + (wishlistOnly ? 'bg-brandDarkBlue text-white shadow-sm' : 'bg-slate-100 text-slate-700 hover:bg-slate-200');
+                btn.className = 'font-semibold transition inline-flex items-center gap-1 ' + (wishlistOnly ? 'text-brandYellow' : 'text-blue-100 hover:text-brandYellow');
             }
         }
         function toggleWishlistOnly() {
@@ -5814,8 +5986,8 @@ ${actionBarHtml}
                 else {
                     fb.style.display = 'flex';
                     fbt.textContent = filtered.length === 0
-                        ? 'No matching editions found in the catalogue.'
-                        : 'Showing ' + filtered.length + ' matching edition' + (filtered.length === 1 ? '' : 's') + ' for \u201C' + qNow + '\u201D';
+                        ? t('searchNone')
+                        : t('searchShowing' + pluralForm(filtered.length)).replace('{n}', filtered.length).replace('{q}', qNow);
                 }
             }
             const liveCount = products.filter(p => p.status === 'approved' || !p.status).length;
@@ -5906,6 +6078,8 @@ ${actionBarHtml}
 
         function filterCategory(cat, btnEl) {
             currentCategory = cat;
+            const bwScs = document.getElementById('searchCatSelect');
+            if (bwScs) bwScs.value = cat;
             currentSeries = null;
             currentPage = 1;
             document.querySelectorAll('.cat-btn').forEach(btn => {
@@ -6146,11 +6320,131 @@ if ('serviceWorker' in navigator) {
     n.classList.toggle('bw-open', o);
     shade.classList.toggle('bw-on', o);
     b.setAttribute('aria-expanded', String(o));
-    b.textContent = o ? 'Close' : 'Menu';
+    b.textContent = o ? (window.t ? t('menuClose') : 'Close') : (window.t ? t('menuBtn') : 'Menu');
   }
   b.addEventListener('click', function () { setOpen(!n.classList.contains('bw-open')); });
   shade.addEventListener('click', function () { setOpen(false); });
   n.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('a')) setOpen(false); });
+})();
+</script>
+<script>
+/* Header language gear + Shop-by-category pickers (Nov 28, 2026).
+   Everything lives in this one IIFE; the only globals are the two
+   namespaced doors below. The gear drives the page's existing
+   setLang()/applyLang() and the shared 'bw_lang' localStorage key —
+   no second translation system, and the internal helpers here are
+   never named with short generic globals (the ElchRent lesson). */
+(function () {
+    'use strict';
+    var BW_GEAR_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>';
+    var BW_LANGS = [['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['uk', 'Українська']];
+    var bwOpenPanel = null; // { panel, btn, wrap }
+
+    function bwClosePanels() {
+        if (bwOpenPanel) {
+            bwOpenPanel.panel.classList.remove('bw-open');
+            bwOpenPanel.btn.setAttribute('aria-expanded', 'false');
+            bwOpenPanel = null;
+        }
+    }
+    function bwTogglePanel(panel, btn, wrap) {
+        if (bwOpenPanel && bwOpenPanel.panel === panel) { bwClosePanels(); return; }
+        bwClosePanels();
+        panel.classList.add('bw-open');
+        btn.setAttribute('aria-expanded', 'true');
+        bwOpenPanel = { panel: panel, btn: btn, wrap: wrap };
+    }
+    document.addEventListener('click', function (e) {
+        if (bwOpenPanel && !bwOpenPanel.wrap.contains(e.target)) bwClosePanels();
+    });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') bwClosePanels();
+    });
+
+    /* --- the language gear (ElchRent pattern: one gear, own-name list,
+           active ticked, outside click / Escape closes, no flags) --- */
+    var bwLangCurrent = 'en';
+    try {
+        var bwSaved = localStorage.getItem('bw_lang');
+        if (bwSaved && BW_LANGS.some(function (l) { return l[0] === bwSaved; })) bwLangCurrent = bwSaved;
+    } catch (e) { /* storage unavailable — English */ }
+    var bwGearBtn = null;
+    var bwOptionEls = {};
+    function bwGearRefresh(lang) {
+        if (BW_LANGS.some(function (l) { return l[0] === lang; })) bwLangCurrent = lang;
+        Object.keys(bwOptionEls).forEach(function (code) {
+            var el = bwOptionEls[code];
+            var active = code === bwLangCurrent;
+            el.classList.toggle('bw-active', active);
+            el.setAttribute('aria-checked', active ? 'true' : 'false');
+        });
+        if (bwGearBtn) {
+            var nm = bwLangCurrent;
+            BW_LANGS.forEach(function (l) { if (l[0] === bwLangCurrent) nm = l[1]; });
+            bwGearBtn.setAttribute('aria-label', 'Language — ' + nm);
+        }
+    }
+    var bwMount = document.getElementById('bwLangMount');
+    if (bwMount) {
+        bwGearBtn = document.createElement('button');
+        bwGearBtn.type = 'button';
+        bwGearBtn.className = 'bw-lang-gear-btn';
+        bwGearBtn.setAttribute('aria-haspopup', 'menu');
+        bwGearBtn.setAttribute('aria-expanded', 'false');
+        bwGearBtn.innerHTML = BW_GEAR_SVG;
+        var bwPanel = document.createElement('div');
+        bwPanel.className = 'bw-lang-panel';
+        bwPanel.setAttribute('role', 'menu');
+        bwPanel.setAttribute('aria-label', 'Language');
+        BW_LANGS.forEach(function (pair) {
+            var code = pair[0];
+            var opt = document.createElement('button');
+            opt.type = 'button';
+            opt.className = 'bw-lang-option';
+            opt.setAttribute('role', 'menuitemradio');
+            opt.setAttribute('aria-checked', 'false');
+            var name = document.createElement('span');
+            name.textContent = pair[1];
+            opt.appendChild(name);
+            var check = document.createElement('span');
+            check.className = 'bw-lang-check';
+            check.textContent = '✓';
+            opt.appendChild(check);
+            opt.addEventListener('click', function () {
+                bwClosePanels();
+                if (code !== bwLangCurrent && typeof window.setLang === 'function') window.setLang(code);
+                bwGearRefresh(code);
+            });
+            bwOptionEls[code] = opt;
+            bwPanel.appendChild(opt);
+        });
+        bwGearBtn.addEventListener('click', function () { bwTogglePanel(bwPanel, bwGearBtn, bwMount); });
+        bwMount.appendChild(bwGearBtn);
+        bwMount.appendChild(bwPanel);
+        bwGearRefresh(bwLangCurrent);
+    }
+    window.BwLangGear = { refresh: bwGearRefresh };
+
+    /* --- category pickers: the Shop-by-category dropdown and the
+           in-search select both drive the existing filterCategory()
+           through its own filter button, so all controls stay in sync --- */
+    function bwPickCategory(cat) {
+        var sel = document.getElementById('searchCatSelect');
+        if (sel) sel.value = cat;
+        var btn = document.querySelector('#categoryFilters .cat-btn[onclick*="\'' + cat + '\'"]');
+        if (btn && typeof window.filterCategory === 'function') window.filterCategory(cat, btn);
+        bwClosePanels();
+        var grid = document.getElementById('productGrid');
+        if (grid) grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+    window.bwPickCategory = bwPickCategory;
+    window.bwSearchCatPick = bwPickCategory;
+    var bwDropBtn = document.getElementById('bwCatDropBtn');
+    var bwDropPanel = document.getElementById('bwCatDropPanel');
+    var bwDropWrap = document.getElementById('bwCatDrop');
+    if (bwDropBtn && bwDropPanel && bwDropWrap) {
+        bwDropBtn.addEventListener('click', function () { bwTogglePanel(bwDropPanel, bwDropBtn, bwDropWrap); });
+    }
 })();
 </script>
 </body>
