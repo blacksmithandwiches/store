@@ -79,7 +79,7 @@ html, body { overflow-x: clip; }
 .bw-lang-gear-btn { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; color: #FFFFFF; background: transparent; border: none; cursor: pointer; transition: color .15s, background .15s; }
 .bw-lang-gear-btn:hover { color: #FFD500; background: rgba(255,255,255,.08); }
 .bw-lang-gear-btn svg { width: 19px; height: 19px; }
-.bw-lang-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 176px; background: #005BBB; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(0,0,0,.45); padding: 5px; z-index: 90; display: none; }
+.bw-lang-panel { position: absolute; right: 0; top: calc(100% + 6px); min-width: 176px; max-height: min(70vh, 480px); overflow-y: auto; background: #005BBB; border: 1px solid rgba(255,255,255,.22); border-radius: 12px; box-shadow: 0 14px 30px rgba(0,0,0,.45); padding: 5px; z-index: 90; display: none; }
 .bw-lang-panel.bw-open { display: block; }
 .bw-lang-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 7px 10px; border: none; background: transparent; color: #FFFFFF; font-size: 13px; font-weight: 600; border-radius: 8px; cursor: pointer; text-align: left; }
 .bw-lang-option:hover { background: rgba(255,255,255,.09); color: #FFD500; }

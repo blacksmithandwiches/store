@@ -4,7 +4,8 @@
    entered the shell — subresources are cache-first below, so any future
    dictionary update must bump this version again or returning visitors
    keep the old dictionary while pages stay fresh. */
-const CACHE = 'bw-shell-v3';
+/* v4 (Nov 29, 2026): bw-i18n.js grew from 5 to 30 language tables. */
+const CACHE = 'bw-shell-v4';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
