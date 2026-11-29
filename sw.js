@@ -4,7 +4,7 @@
    entered the shell — subresources are cache-first below, so any future
    dictionary update must bump this version again or returning visitors
    keep the old dictionary while pages stay fresh. */
-const CACHE = 'bw-shell-v2';
+const CACHE = 'bw-shell-v3';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
