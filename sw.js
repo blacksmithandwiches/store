@@ -5,7 +5,9 @@
    dictionary update must bump this version again or returning visitors
    keep the old dictionary while pages stay fresh. */
 /* v4 (Nov 29, 2026): bw-i18n.js grew from 5 to 30 language tables. */
-const CACHE = 'bw-shell-v4';
+/* v5 (Nov 30, 2026): bw-i18n.js gained the Help and Support page keys
+   (__help) and the navHelp/footerTelegram labels became Help and Support. */
+const CACHE = 'bw-shell-v5';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
