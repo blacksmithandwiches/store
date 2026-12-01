@@ -9,7 +9,7 @@
    (__help) and the navHelp/footerTelegram labels became Help and Support. */
 /* v7 (Nov 30, 2026): the Help page's rental-boards text no longer names
    childcare — the boards carry housing, jobs and internships only. */
-const CACHE = 'bw-shell-v7';
+const CACHE = 'bw-shell-v8';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
