@@ -7,7 +7,7 @@
 <meta name="description" content="The Blacksmith & Witches bookstore in one page: the Paul of Teraura saga, Hugo the Hedgehog for kids, the annotated Classics shelf, free reading, films and services for authors. Books by Dima Grossman.">
 <link rel="canonical" href="https://blacksmithandwitches.com/bookstore.html">
 <meta property="og:title" content="The Bookstore — Blacksmith &amp; Witches">
-<meta property="og:description" content="One door to the whole house: the Teraura saga, Hugo the Hedgehog, 80 annotated Classics, free reading and the films.">
+<meta property="og:description" content="One door to the whole house: the Teraura saga, Hugo the Hedgehog, 82 annotated Classics, free reading and the films.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://blacksmithandwitches.com/bookstore.html">
 <meta property="og:image" content="https://keplers-catalogue.vercel.app/covers/paul-en.jpg">
@@ -30,7 +30,7 @@
   a{color:var(--rust)}
   a:hover{color:var(--teal)}
   :focus-visible{outline:2px solid var(--rust);outline-offset:2px}
-  .wrap{max-width:620px;margin:0 auto;padding:0 16px 48px}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px 48px}
 
   /* --- Masthead --- */
   .masthead{background:var(--teal-deep);color:var(--hero-ink);border-bottom:4px solid var(--rust);text-align:center;padding:34px 20px 28px}
@@ -63,6 +63,8 @@
 
   /* --- Classics grid (covers are the flash) --- */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media (min-width:820px){ .grid{grid-template-columns:repeat(3,1fr);gap:14px} }
+  @media (min-width:1120px){ .grid{grid-template-columns:repeat(4,1fr)} }
   .tile{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
   .tile:hover{border-color:var(--rust)}
   .tile img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:var(--rust-soft)}
@@ -71,6 +73,49 @@
   .tile .hook{color:var(--soft);font-size:.84rem;line-height:1.4}
   .tile .row{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between}
   .tile .go{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
+
+  /* --- House header (the main page's header system, Nov 28, 2026) --- */
+  .bw-head{background:#005BBB;color:#FFFFFF;position:sticky;top:0;z-index:60;box-shadow:0 2px 10px rgba(13,46,44,.35)}
+  .bw-head a{color:#FFFFFF;text-decoration:none}
+  .bw-head .container{max-width:1180px;margin:0 auto;padding-left:16px;padding-right:16px}
+  .bw-util{border-bottom:1px solid rgba(242,239,232,.14);background:#004794;font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .bw-util-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding-top:6px;padding-bottom:6px;font-size:12px}
+  .bw-util-left,.bw-util-right{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}
+  .bw-util-right{margin-left:auto}
+  .bw-util a{font-weight:600}
+  .bw-util a:hover{color:#FFD500}
+  .bw-util-signin{color:#FFD500 !important;font-weight:700;text-decoration:underline !important;text-underline-offset:2px}
+  .bw-util-wish{display:inline-flex;align-items:center;gap:4px}
+  .bw-wish-heart{font-size:15px;line-height:1;color:#EEF4FB}
+  .bw-lang-mount{position:relative;display:inline-flex;flex:none}
+  .bw-main-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding-top:12px;padding-bottom:12px}
+  .bw-brand{display:inline-flex;align-items:center;gap:11px;flex:none}
+  .bw-brand-emblem{height:38px;width:auto;display:block}
+  .bw-brand-text{display:flex;flex-direction:column;line-height:1.15}
+  .bw-brand-name{font-family:"Spectral",Georgia,serif;font-weight:700;font-size:21px;letter-spacing:.02em;color:#FFFFFF}
+  .bw-brand:hover .bw-brand-name{color:#FFD500}
+  .bw-brand-tag{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:.18em;color:#EEF4FB}
+  .bw-catdrop{position:relative;flex:none}
+  .bw-catdrop-btn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;cursor:pointer;color:#FFFFFF;font-size:13px;font-weight:600;padding:8px 2px;font-family:inherit}
+  .bw-catdrop-btn:hover{color:#FFD500}
+  .bw-catdrop-panel{position:absolute;top:calc(100% + 6px);left:0;z-index:80;min-width:196px;padding:6px;background:#005BBB;border:1px solid rgba(242,239,232,.2);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none}
+  .bw-catdrop-panel.bw-open{display:block}
+  .bw-catdrop-item{display:block;padding:7px 10px;border-radius:7px;font-size:13.5px;font-weight:600;color:#FFFFFF !important}
+  .bw-catdrop-item:hover{background:rgba(242,239,232,.1);color:#FFD500 !important}
+  .bw-search{display:flex;align-items:center;gap:8px;flex:1 1 260px;min-width:230px}
+  .bw-search-box{flex:1;display:flex;background:#FFFFFF;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+  .bw-search-box input{flex:1;min-width:0;border:none;outline:none;padding:10px 14px;font-size:14px;color:#111827;background:#FFFFFF;font-family:inherit}
+  .bw-search-btn{background:#FFD500;color:#111827;border:none;cursor:pointer;font-weight:800;font-size:13px;padding:10px 18px;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.25);flex:none;font-family:inherit}
+  .bw-search-btn:hover{background:#E6BF00}
+  .bw-search-adv{font-size:11px;font-weight:600;color:#EEF4FB !important;flex:none}
+  .bw-search-adv:hover{color:#FFD500 !important}
+  .bw-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .bw-catrow{border-top:1px solid rgba(242,239,232,.12)}
+  .bw-catrow-inner{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px}
+  .bw-catrow-item{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:13px;font-weight:600;color:#FFFFFF !important;border:1px solid rgba(242,239,232,.28);background:rgba(242,239,232,.06);padding:6px 10px;border-radius:9px;transition:background .15s,color .15s}
+  .bw-catrow-item svg{color:#FFD500;flex:none}
+  .bw-catrow-item:hover{background:rgba(242,239,232,.14);color:#FFD500 !important}
+  @media (max-width:640px){ .bw-brand-name{font-size:18px} .bw-brand-emblem{height:32px} .bw-search{flex-basis:100%;order:3} .bw-search-adv{display:none} }
 
   /* --- Door cards --- */
   .door{display:flex;align-items:center;gap:12px;background:var(--raise);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--ink)}
@@ -92,12 +137,101 @@
 </head>
 <body>
 
+  <!-- HOUSE HEADER — the main page's header system (Nov 28, 2026), added to the
+       bookstore Dec 1, 2026 on Dmitri's order ("header is missing too"):
+       utility bar · main row (emblem · Shop by category · search) · category row.
+       Same labels and hrefs as the hub front page. NO flags — the language
+       door is the gear (bw-i18n.js mounts it into #bwLangMount and wires the
+       category dropdown on subpages). -->
+  <header class="bw-head">
+    <!-- UTILITY BAR -->
+    <div class="bw-util">
+      <div class="container bw-util-inner">
+        <div class="bw-util-left">
+          <a href="https://blacksmithandwitches.com/account.html" class="bw-util-signin" data-i18n="signInBtn">Creator Sign In</a>
+          <a href="https://blacksmithandwitches.com/account.html" data-i18n="loginBtn">Account page</a>
+          <a href="https://blacksmithandwitches.com/offers.html" data-i18n="navOffers">Offers</a>
+          <a href="https://blacksmithandwitches.com/help.html" target="_blank" rel="noopener" data-i18n="navHelp">Help and Support</a>
+        </div>
+        <div class="bw-util-right">
+          <a href="https://blacksmithandwitches.com/services.html" data-i18n="navServices">Services</a>
+          <a href="https://blacksmithandwitches.com/" class="bw-util-wish"><span class="bw-wish-heart" aria-hidden="true">&#9825;</span> <span data-i18n="wishlist">Wishlist</span></a>
+          <div id="bwLangMount" class="bw-lang-mount"></div>
+        </div>
+      </div>
+    </div>
+    <!-- MAIN ROW -->
+    <div class="container bw-main-row">
+      <a href="https://home.blacksmithandwitches.com/" class="bw-brand">
+        <img src="https://home.blacksmithandwitches.com/images/bw-emblem.webp" alt="Blacksmith &amp; Witches emblem" class="bw-brand-emblem" />
+        <svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span class="bw-brand-text">
+          <span class="bw-brand-name">Blacksmith &amp; Witches</span>
+          <span class="bw-brand-tag" data-i18n="marketplace">The Marketplace</span>
+        </span>
+      </a>
+      <div id="bwCatDrop" class="bw-catdrop">
+        <button type="button" id="bwCatDropBtn" class="bw-catdrop-btn" aria-haspopup="menu" aria-expanded="false">
+          <span data-i18n="shopByCategory">Shop by category</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
+          <a class="bw-catdrop-item" role="menuitem" href="https://blacksmithandwitches.com/" data-i18n="doorStore">Store</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://catalogue.blacksmithandwitches.com/" data-i18n="doorCatalogue">Catalogue</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://news.blacksmithandwitches.com/" data-i18n="navNews">News</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://movies.blacksmithandwitches.com/international-movies.html" data-i18n="navFilms">Films</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://musicband.blacksmithandwitches.com/" data-i18n="navMusic">Music</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://watch.blacksmithandwitches.com/" data-i18n="navWatch">Watch</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://elchrent.com/" data-i18n="navRent">Rent</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://blacksmithandwitches.com/services.html" data-i18n="navServices">Services</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://blacksmithandwitches.com/reading-room.html" data-i18n="doorReading">Reading Room</a>
+          <a class="bw-catdrop-item" role="menuitem" href="https://blacksmithandwitches.com/bookstore.html" data-i18n="doorBookstore">Bookstore</a>
+        </div>
+      </div>
+      <form action="https://blacksmithandwitches.com/search.html" method="get" class="bw-search" role="search">
+        <label for="bwSearchInput" class="bw-sr-only" data-i18n="searchGo">Search</label>
+        <div class="bw-search-box">
+          <input type="text" id="bwSearchInput" name="q" placeholder="Search title, creator..." data-i18n-ph="searchPh" />
+        </div>
+        <button type="submit" class="bw-search-btn" data-i18n="searchGo">Search</button>
+        <a href="https://blacksmithandwitches.com/search.html" class="bw-search-adv" data-i18n="navAdvanced">Advanced</a>
+      </form>
+    </div>
+    <!-- CATEGORY ROW — the house departments -->
+    <nav class="bw-catrow" aria-label="Departments">
+      <div class="container bw-catrow-inner">
+        <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="bw-catrow-item" title="Blacksmith &amp; Witches — News">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h7"/></svg>
+          <span data-i18n="navNews">News</span>
+        </a>
+        <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="bw-catrow-item" title="Blacksmith &amp; Witches — Films">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3.5 4.5 20.5 3l.7 5.5L4 10z"/><path d="M8 4.2l1.7 4.3M13.5 3.7l1.7 4.3"/></svg>
+          <span data-i18n="navFilms">Films</span>
+        </a>
+        <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="bw-catrow-item" title="Blacksmith &amp; Witches — Music">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg>
+          <span data-i18n="navMusic">Music</span>
+        </a>
+        <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="bw-catrow-item" title="Blacksmith &amp; Witches — Watch">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg>
+          <span data-i18n="navWatch">Watch</span>
+        </a>
+        <a href="https://elchrent.com" target="_blank" rel="noopener" class="bw-catrow-item" title="Blacksmith &amp; Witches — Rent (ElchRent)">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg>
+          <span data-i18n="navRent">Rent</span>
+        </a>
+        <a href="https://blacksmithandwitches.com/services.html" class="bw-catrow-item" title="Blacksmith &amp; Witches — Services">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4.2 4.2 0 0 0-5.6 5.6L3 18l3 3 6.1-6.1a4.2 4.2 0 0 0 5.6-5.6l-2.8 2.8-2-.7-.7-2z"/></svg>
+          <span data-i18n="navServices">Services</span>
+        </a>
+      </div>
+    </nav>
+  </header>
+
 <header class="masthead">
-  <div id="bwLangMount" class="bw-lang-mount" style="position:absolute;top:12px;right:14px;"></div>
   <span class="badge"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith &amp; Witches</span>
   <h1 data-i18n="bkTitle">The Bookstore</h1>
   <p class="sub" data-i18n="bkSub">Publishing House · Catalogue · Shop</p>
-  <p class="intro" data-i18n-html="bkIntro">One door to the whole house. <strong>80 annotated Classics</strong>, <strong>the Teraura saga</strong>, a hedgehog for the kids — and a reading room that costs nothing. Everything below is ours, made by one author and his house.</p>
+  <p class="intro" data-i18n-html="bkIntro">One door to the whole house. <strong>82 annotated Classics</strong>, <strong>the Teraura saga</strong>, a hedgehog for the kids — and a reading room that costs nothing. Everything below is ours, made by one author and his house.</p>
 </header>
 
 <div class="wrap">
@@ -106,7 +240,7 @@
   <section id="classics">
     <p class="eyebrow" data-i18n="bkEyebrowClassics">Start here · The shelf</p>
     <h2>Blacksmith &amp; Witches Classics</h2>
-    <p class="sec-note" data-i18n="bkNoteClassics">Annotated editions with our own introductions, notes and reading guides — the first four also stand on Amazon. Thirteen of the eighty:</p>
+    <p class="sec-note" data-i18n="bkNoteClassics">Annotated editions with our own introductions, notes and reading guides — the first four also stand on Amazon. Thirteen of the eighty-two:</p>
 
     <div class="grid">
       <a class="tile" href="https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D">
@@ -227,7 +361,7 @@
       </a>
     </div>
 
-    <p class="more-note" data-i18n-html="bkMoreClassics">All 80 volumes — Shakespeare to She, Verne to Dostoevsky — live in the <a href="https://blacksmithandwitches.com/">full store</a> and <a href="https://catalogue.blacksmithandwitches.com/">Kepler's Catalogue</a>.</p>
+    <p class="more-note" data-i18n-html="bkMoreClassics">All 82 volumes — Shakespeare to She, Verne to Dostoevsky — live in the <a href="https://blacksmithandwitches.com/">full store</a> and <a href="https://catalogue.blacksmithandwitches.com/">Kepler's Catalogue</a>.</p>
   </section>
 
   <!-- THE SAGA -->
