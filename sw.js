@@ -7,7 +7,9 @@
 /* v4 (Nov 29, 2026): bw-i18n.js grew from 5 to 30 language tables. */
 /* v6 (Nov 30, 2026): bw-i18n.js gained the Help and Support page keys
    (__help) and the navHelp/footerTelegram labels became Help and Support. */
-const CACHE = 'bw-shell-v6';
+/* v7 (Nov 30, 2026): the Help page's rental-boards text no longer names
+   childcare — the boards carry housing, jobs and internships only. */
+const CACHE = 'bw-shell-v7';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
