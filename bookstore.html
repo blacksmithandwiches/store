@@ -40,6 +40,12 @@
   .masthead .intro{max-width:46ch;margin:14px auto 0;font-size:1.05rem;opacity:.94}
   .masthead .intro strong{color:#fff}
 
+  /* --- Page heading (Dec 2, 2026 — white ground, house type; NOT the old masthead) --- */
+  .page-head{max-width:1180px;margin:0 auto;padding:30px 20px 0;text-align:center}
+  .page-head .ph-brand{display:inline-flex;align-items:center;gap:7px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+  .page-head h1{font-size:clamp(2rem,6vw,2.7rem);font-weight:700;line-height:1.1;margin:8px 0 8px;color:var(--ink)}
+  .page-head .ph-sub{color:var(--soft);font-size:1.02rem;line-height:1.5;max-width:62ch;margin:0 auto}
+
   /* --- Sections --- */
   section{margin-top:36px}
   .eyebrow{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.74rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
@@ -227,9 +233,20 @@
     </nav>
   </header>
 
-  <!-- WHAT THIS PLACE IS — one calm line under the header band (Dmitri, Dec 2, 2026:
-       clears the Store vs Catalogue confusion at the door). -->
-  <p style="text-align:center;color:var(--soft);font-size:.95rem;margin:16px auto 0;padding:0 16px">The shop of Blacksmith &amp; Witches — ebooks, services and art, bought here.</p>
+  <!-- PAGE HEADING — the bookstore's own title block (Dmitri, Dec 2, 2026: "new
+       heading — make"). It stands where the lone door line stood ("WHAT THIS
+       PLACE IS", added the same day to clear the Store vs Catalogue confusion);
+       that line's meaning is folded into the subline below, once — the line
+       itself does not stand twice. Hand-built slot between </header> and
+       .wrap: the product regen never touches bookstore.html (it splices only
+       index.html's fallback + search-catalogue.json), and the header scripts
+       splice inside <header> only — so this block survives regens exactly as
+       the door line did. -->
+  <div class="page-head">
+    <span class="ph-brand"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg>Blacksmith &amp; Witches</span>
+    <h1>The Bookstore</h1>
+    <p class="ph-sub">Every book the house sells — ebooks and paperbacks — bought here, together with the shop&rsquo;s services and art.</p>
+  </div>
 
 <div class="wrap">
 
