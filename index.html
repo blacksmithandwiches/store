@@ -456,13 +456,18 @@ html, body { overflow-x: clip; }
         .bw-xmas-hero-btn { background: #b91c1c; }
         .bw-xmas-hero-btn:hover { background: #991b1b; }
         #bwXmasHero video { display: block; width: 100%; height: auto; }
+        /* Dmitri, Dec 2, 2026: "make a bit smaller those witches icon" — on wide screens
+           the video column is capped at 372px (~63% of its former half-row ~592px)
+           and the text column takes the freed room. Below lg the two columns stay
+           equal and stack as before. */
+        @media (min-width: 1024px) { #bwXmasHero .bw-xmas-grid { grid-template-columns: 1fr 372px; } }
         @media (prefers-reduced-motion: reduce) { #bwXmasHero video { animation: none; } }
     </style>
     <section id="bwXmasHero" class="bg-white border-b border-slate-200">
         <div style="background:#b91c1c" class="text-white text-center">
             <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 text-xs sm:text-sm font-black uppercase tracking-widest">Christmas at the Forge — December at Blacksmith &amp; Witches</p>
         </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div class="bw-xmas-grid max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div class="space-y-4">
                 <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue">The minting witches are on the <span style="color:#b91c1c">Christmas</span> shift</h2>
                 <p class="text-base text-slate-600">Hammers down, coins flying — the forge is making gifts. The December gift picks are books and pictures that fit in an email and land the moment you check out. No wrapping, no waiting, no post.</p>
