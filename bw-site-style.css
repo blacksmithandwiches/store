@@ -7,11 +7,16 @@
    an early bootstrap in <head> before the page paints. */
 
 /* ---------- page grounds ---------- */
-html[data-bws-ground="cream"] body { background-color: #f7f3ea; color: #111827; }
-html[data-bws-ground="beige"] body { background-color: #f5edd9; color: #111827; }
-html[data-bws-ground="green"] body { background-color: #dce7d2; color: #111827; }
-html[data-bws-ground="grey"]  body { background-color: #e8e8e8; color: #111827; }
-html[data-bws-ground="night"] body { background-color: #1d2026; color: #e8e6e1; }
+/* !important on the body ground/ink: these rules exist only when a
+   visitor has picked a ground, and they must beat whatever body
+   background the page's own CSS sets (several house sheets paint the
+   body via var() custom properties). The default view sets no
+   attribute and is untouched. */
+html[data-bws-ground="cream"] body { background-color: #f7f3ea !important; color: #111827 !important; }
+html[data-bws-ground="beige"] body { background-color: #f5edd9 !important; color: #111827 !important; }
+html[data-bws-ground="green"] body { background-color: #dce7d2 !important; color: #111827 !important; }
+html[data-bws-ground="grey"]  body { background-color: #e8e8e8 !important; color: #111827 !important; }
+html[data-bws-ground="night"] body { background-color: #1d2026 !important; color: #e8e6e1 !important; }
 html[data-bws-ground="night"] a { color: #8fc3ff; }
 
 /* Night: keep common light surfaces and form fields readable. */
