@@ -60,6 +60,14 @@
   gtag('config', 'G-ZPZT7J2M41');
 </script>
     <script src="bw-i18n.js"></script>
+<link rel="stylesheet" href="bw-site-style.css">
+<script>/* Site style — early apply; the panel itself is bw-site-style.js */
+window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
+(function(){try{var s=JSON.parse(localStorage.getItem("bw-style-store")||"{}");var d=document.documentElement;
+if(s.ground&&s.ground!=="default")d.setAttribute("data-bws-ground",s.ground);
+if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("zoom"==="rem")d.style.fontSize=s.scale+"%";}
+}catch(e){}})();
+</script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
 
@@ -1007,5 +1015,6 @@ if ('serviceWorker' in navigator) {
             n.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('a')) setOpen(false); });
         })();
 </script>
+<script src="bw-site-style.js" defer></script>
 </body>
 </html>

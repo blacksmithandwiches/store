@@ -1,0 +1,82 @@
+/* Site-wide visitor style switch (Dec 2, 2026).
+   A visitor's own choice of page ground + text size, modelled on the
+   Reading Room reader settings Dmitri approved. DEFAULT = no attribute
+   set = the property's standing design, byte-for-byte. These rules only
+   bite when a visitor has picked a non-default ground or size; the
+   choice is remembered per property in localStorage and re-applied by
+   an early bootstrap in <head> before the page paints. */
+
+/* ---------- page grounds ---------- */
+html[data-bws-ground="cream"] body { background-color: #f7f3ea; color: #111827; }
+html[data-bws-ground="beige"] body { background-color: #f5edd9; color: #111827; }
+html[data-bws-ground="green"] body { background-color: #dce7d2; color: #111827; }
+html[data-bws-ground="grey"]  body { background-color: #e8e8e8; color: #111827; }
+html[data-bws-ground="night"] body { background-color: #1d2026; color: #e8e6e1; }
+html[data-bws-ground="night"] a { color: #8fc3ff; }
+
+/* Night: keep common light surfaces and form fields readable. */
+html[data-bws-ground="night"] .bg-white { background-color: #262a31 !important; color: #e8e6e1; }
+html[data-bws-ground="night"] .bg-gray-50,
+html[data-bws-ground="night"] .bg-slate-50 { background-color: #22262d !important; color: #e8e6e1; }
+html[data-bws-ground="night"] input,
+html[data-bws-ground="night"] select,
+html[data-bws-ground="night"] textarea { background-color: #262a31; color: #e8e6e1; }
+
+/* ---------- text size (zoom mode; rem-mode properties scale the root font instead) ---------- */
+html[data-bws-scale="80"]  body { zoom: 0.8; }
+html[data-bws-scale="90"]  body { zoom: 0.9; }
+html[data-bws-scale="110"] body { zoom: 1.1; }
+html[data-bws-scale="120"] body { zoom: 1.2; }
+html[data-bws-scale="130"] body { zoom: 1.3; }
+
+/* ---------- the control ---------- */
+.bws-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 600 13px/1.2 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid #005BBB; background: #ffffff; color: #005BBB;
+  white-space: nowrap;
+}
+.bws-btn:hover { background: #FFD500; border-color: #E6BF00; color: #111827; }
+.bws-mount { display: inline-flex; align-items: center; margin-left: 10px; }
+
+.bws-panel {
+  position: fixed; top: 64px; right: 12px; z-index: 99999;
+  width: 284px; max-width: calc(100vw - 24px);
+  background: #ffffff; color: #111827;
+  border: 1px solid #E5E7EB; border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(17, 24, 39, 0.22);
+  padding: 14px 16px 16px;
+  font: 14px/1.45 -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+html[data-bws-ground="night"] .bws-panel { background: #262a31; color: #e8e6e1; border-color: #3a3f47; }
+.bws-panel-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.bws-panel-head strong { font-size: 15px; }
+.bws-close {
+  border: 0; background: transparent; color: inherit; cursor: pointer;
+  font-size: 20px; line-height: 1; padding: 2px 6px;
+}
+.bws-group { margin-top: 12px; }
+.bws-group-label { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.75; margin-bottom: 6px; }
+.bws-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+.bws-opt {
+  display: inline-flex; align-items: center; gap: 6px;
+  font: 500 13px/1.2 inherit; padding: 6px 10px; border-radius: 8px; cursor: pointer;
+  border: 1px solid #E5E7EB; background: transparent; color: inherit;
+}
+.bws-opt[aria-pressed="true"] { border-color: #005BBB; background: #005BBB; color: #ffffff; }
+html[data-bws-ground="night"] .bws-opt { border-color: #3a3f47; }
+html[data-bws-ground="night"] .bws-opt[aria-pressed="true"] { border-color: #8fc3ff; background: #005BBB; color: #ffffff; }
+.bws-swatch { width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(17, 24, 39, 0.25); display: inline-block; }
+.bws-stepper { display: flex; align-items: center; gap: 10px; }
+.bws-stepper button {
+  font: 700 14px/1 inherit; padding: 6px 12px; border-radius: 8px; cursor: pointer;
+  border: 1px solid #E5E7EB; background: transparent; color: inherit;
+}
+.bws-stepper button:disabled { opacity: 0.4; cursor: default; }
+.bws-fs-val { font-weight: 600; min-width: 44px; text-align: center; }
+.bws-reset {
+  margin-top: 14px; width: 100%; padding: 8px 10px; border-radius: 8px; cursor: pointer;
+  font: 600 13px/1.2 inherit; border: 1px solid #E5E7EB; background: transparent; color: inherit;
+}
+.bws-reset:hover { border-color: #005BBB; color: #005BBB; }

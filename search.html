@@ -62,6 +62,14 @@ a{color:inherit;text-decoration:none}
 </script>
     <script>window.BW_DOC_TITLE_KEY = 'srchDocTitle';</script>
     <script src="bw-i18n.js"></script>
+<link rel="stylesheet" href="bw-site-style.css">
+<script>/* Site style — early apply; the panel itself is bw-site-style.js */
+window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
+(function(){try{var s=JSON.parse(localStorage.getItem("bw-style-store")||"{}");var d=document.documentElement;
+if(s.ground&&s.ground!=="default")d.setAttribute("data-bws-ground",s.ground);
+if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("zoom"==="rem")d.style.fontSize=s.scale+"%";}
+}catch(e){}})();
+</script>
 </head>
 <body>
 <header class="bw-topbar">
@@ -202,5 +210,6 @@ a{color:inherit;text-decoration:none}
   document.addEventListener('DOMContentLoaded', function () { applyLang(curLang); });
 })();
 </script>
+<script src="bw-site-style.js" defer></script>
 </body>
 </html>
