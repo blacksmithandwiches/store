@@ -77,6 +77,22 @@
     nav a{margin-left:12px}
   }
 </style>
+<link rel="stylesheet" href="demo-reader-settings.css">
+<script>
+/* Reader settings — early apply; the panel itself is demo-reader-settings.js */
+(function(){try{var s=JSON.parse(localStorage.getItem('bw-demo-settings')||'{}');var d=document.documentElement;
+var FONTS={georgia:'Georgia, "Times New Roman", serif',times:'"Times New Roman", Times, serif',sans:'Verdana, Geneva, "Segoe UI", sans-serif',mono:'"Courier New", Courier, monospace'};
+var WIDTHS={'70':'640px','80':'740px','90':'840px','100':'980px'};
+if(s.theme&&s.theme!=='cream')d.setAttribute('data-bw-theme',s.theme);
+if(Object.keys(s).length){d.setAttribute('data-bw-custom','1');var st=d.style;
+var fs=(typeof s.fs==='number'&&isFinite(s.fs))?Math.max(13,Math.min(29,s.fs)):17;
+st.setProperty('--bw-fs',fs+'px');
+st.setProperty('--bw-lh',String(s.lh||1.8));
+st.setProperty('--bw-font',FONTS[s.font]||FONTS.georgia);
+st.setProperty('--bw-width',WIDTHS[s.width]||WIDTHS['90']);
+st.setProperty('--bw-align',(s.align?s.align==='justify':false)?'justify':'left');}
+}catch(e){}})();
+</script>
 </head>
 <body>
 
@@ -2197,5 +2213,6 @@ Wait till free from pain and sorrow he has gained his final rest.</p>
     <p style="margin-top:8px">Reading demo in the house demo style — the complete text, standing here ahead of the edition. Texts from Project Gutenberg.</p>
   </div>
 </footer>
+<script src="demo-reader-settings.js" defer></script>
 </body>
 </html>
