@@ -468,7 +468,9 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
            the video column is capped at 372px (~63% of its former half-row ~592px)
            and the text column takes the freed room. Below lg the two columns stay
            equal and stack as before. */
-        @media (min-width: 1024px) { #bwXmasHero .bw-xmas-grid { grid-template-columns: 1fr 372px; } }
+        /* Dmitri, Dec 2, 2026 (later): "make it smaller a bit" — capped a step further,
+           372px -> 298px (a fifth smaller), same proportions, same frame. */
+        @media (min-width: 1024px) { #bwXmasHero .bw-xmas-grid { grid-template-columns: 1fr 298px; } }
         @media (prefers-reduced-motion: reduce) { #bwXmasHero video { animation: none; } }
     </style>
     <section id="bwXmasHero" class="bg-white border-b border-slate-200">

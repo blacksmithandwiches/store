@@ -148,6 +148,22 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue" data-i18n="svcTitle"></h1>
             <p class="text-sm sm:text-base text-slate-500 max-w-2xl mx-auto" data-i18n="svcSub"></p>
         </div>
+        <!-- MINTING WITCHES LOGO — hand-built (Dmitri's order, Dec 2, 2026:
+             "put it in services and main page and email ads"). The house's
+             animated logo at the same 298px step as the storefront hero.
+             Hand-built slot: storefront regen leaves it standing. -->
+        <section id="bwSvcMinting" class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6">
+            <figure class="m-0 mx-auto" style="max-width:298px">
+                <div class="rounded-2xl overflow-hidden shadow-lg" style="border:4px solid #b91c1c">
+                    <video id="bwSvcMintingVideo" autoplay muted loop playsinline preload="auto" width="640" height="614" style="display:block;width:100%;height:auto" poster="https://watch.blacksmithandwitches.com/media/store/bw-minting-poster.jpg" src="https://watch.blacksmithandwitches.com/media/store/bw-minting-loop.mp4" aria-label="The minting witches of Blacksmith and Witches hammering at the anvil while coins fly"></video>
+                </div>
+                <figcaption class="text-center text-xs text-slate-500 pt-2">The house at work — the minting witches of Blacksmith &amp; Witches.</figcaption>
+            </figure>
+        </section>
+        <script>
+            (function () { try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { var v = document.getElementById('bwSvcMintingVideo'); if (v) { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', ''); } } } catch (e) { /* ignore */ } })();
+        </script>
+        <!-- /MINTING WITCHES LOGO -->
         <div class="overflow-x-auto bg-white rounded-2xl border border-slate-200 shadow-sm">
             <table class="w-full border-collapse">
                 <thead><tr class="bg-slate-50 border-b border-slate-200">
