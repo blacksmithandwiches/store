@@ -497,6 +497,39 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     </script>
     <!-- /CHRISTMAS HERO -->
 
+    <!-- PAPERBACK PRINTING AD — hand-built (Dmitri's order, Dec 2, 2026:
+         "advertise it on our website"). The new service, advertised on the
+         store front: Paperback Printing — Printed in Ontario. Hand-built
+         section; the data regen splices only the products fallback, so this
+         carries through. Fee is quoted per job (Dmitri's ruling) — no number. -->
+    <style>
+        #bwPrintAd .bw-print-covers { display: flex; align-items: flex-end; justify-content: center; gap: 0; }
+        #bwPrintAd .bw-print-covers img { width: 31%; border-radius: 10px; box-shadow: 0 12px 28px rgba(17,24,39,.22); border: 1px solid #E5E7EB; background: #fff; }
+        #bwPrintAd .bw-print-covers img.bw-print-mid { width: 36%; margin: 0 -4%; z-index: 2; }
+    </style>
+    <section id="bwPrintAd" class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+                <p class="text-xs sm:text-sm font-black uppercase tracking-widest text-brandDarkBlue">New service — for authors</p>
+                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue">Bring us the manuscript. Leave with printed books.</h2>
+                <p class="text-base sm:text-lg text-slate-700">Your finished book, printed as real paperbacks here in Ontario. We prepare the files to press standard, one printed proof goes into your hands before the run, and the house coordinates everything from files to delivery — you talk to us, never to a press. The fee is quoted per job, in writing, before anything prints.</p>
+                <div class="pt-1">
+                    <a href="services-paperback-printing.html" class="inline-block bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-5 py-2.5 rounded-xl text-sm sm:text-base transition shadow">See paperback printing →</a>
+                </div>
+                <p class="text-xs text-slate-500">Made for launch stock, event copies and review copies — books you hand to people.</p>
+            </div>
+            <figure class="m-0">
+                <div class="bw-print-covers" aria-hidden="true">
+                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="" loading="lazy">
+                    <img class="bw-print-mid" src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="" loading="lazy">
+                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="" loading="lazy">
+                </div>
+                <figcaption class="text-center text-xs text-slate-500 pt-3">Printed by the house — Jane Eyre, Dorian Gray and Wuthering Heights already live as paperbacks.</figcaption>
+            </figure>
+        </div>
+    </section>
+    <!-- /PAPERBACK PRINTING AD -->
+
     <!-- SEARCH — high on the page, directly under the blue hero (owner’s order, Nov 20, 2026) -->
     <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
