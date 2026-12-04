@@ -69,8 +69,8 @@
 
   /* --- Classics grid (covers are the flash) --- */
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  @media (min-width:820px){ .grid{grid-template-columns:repeat(3,1fr);gap:14px} }
-  @media (min-width:1120px){ .grid{grid-template-columns:repeat(4,1fr)} }
+  @media (min-width:820px){ .grid{grid-template-columns:repeat(4,1fr);gap:14px} }
+  @media (min-width:1000px){ .grid{grid-template-columns:repeat(5,1fr)} }
   .tile{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden;text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
   .tile:hover{border-color:var(--rust)}
   .tile img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:var(--rust-soft)}

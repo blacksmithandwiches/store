@@ -471,6 +471,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         /* Dmitri, Dec 2, 2026 (later): "make it smaller a bit" — capped a step further,
            372px -> 298px (a fifth smaller), same proportions, same frame. */
         @media (min-width: 1024px) { #bwXmasHero .bw-xmas-grid { grid-template-columns: 1fr 298px; } }
+        /* Dec 4, 2026 — house picture-size standard (Dmitri): below lg the hero
+           video used to take the whole column (up to ~736px wide). Cap it at
+           banner scale, centred, like the desktop 298px column writ large. */
+        @media (max-width: 1023px) { #bwXmasHero video { max-width: 400px; margin: 0 auto; } }
         @media (prefers-reduced-motion: reduce) { #bwXmasHero video { animation: none; } }
     </style>
     <section id="bwXmasHero" class="bg-white border-b border-slate-200">
@@ -567,7 +571,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <p class="text-sm text-slate-500" data-i18n="newsSub">The latest uploads.</p>
             <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
         </div>
-        <div id="shelfReviews" class="grid grid-cols-3 md:grid-cols-3 xl:grid-cols-6 gap-2 md:gap-3">
+        <div id="shelfReviews" class="grid grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 md:gap-3">
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
                 <a href="https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D" target="_blank" rel="noopener noreferrer" class="block">
                     <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="Wuthering Heights (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
