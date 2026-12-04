@@ -83,7 +83,7 @@
   /* --- House header (the main page's header system, Nov 28, 2026) --- */
   .bw-head{background:#005BBB;color:#FFFFFF;position:sticky;top:0;z-index:60;box-shadow:0 2px 10px rgba(13,46,44,.35)}
   .bw-head a{color:#FFFFFF;text-decoration:none}
-  .bw-head .container{max-width:1180px;margin:0 auto;padding-left:16px;padding-right:16px}
+  .bw-head .container{max-width:1600px;margin:0 auto;padding-left:16px;padding-right:16px}
   .bw-util{border-bottom:1px solid rgba(242,239,232,.14);background:#004794;font-family:"IBM Plex Mono",ui-monospace,monospace}
   .bw-util-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding-top:6px;padding-bottom:6px;font-size:12px}
   .bw-util-left,.bw-util-right{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}
@@ -108,7 +108,7 @@
   .bw-catdrop-panel.bw-open{display:block}
   .bw-catdrop-item{display:block;padding:7px 10px;border-radius:7px;font-size:13.5px;font-weight:600;color:#FFFFFF !important}
   .bw-catdrop-item:hover{background:rgba(242,239,232,.1);color:#FFD500 !important}
-  .bw-search{display:flex;align-items:center;gap:8px;flex:1 1 260px;min-width:230px}
+  .bw-search{display:flex;align-items:center;gap:8px;flex:1 1 260px;min-width:300px}
   .bw-search-box{flex:1;display:flex;background:#FFFFFF;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.25)}
   .bw-search-box input{flex:1;min-width:0;border:none;outline:none;padding:10px 14px;font-size:14px;color:#111827;background:#FFFFFF;font-family:inherit}
   .bw-search-btn{background:#FFD500;color:#111827;border:none;cursor:pointer;font-weight:800;font-size:13px;padding:10px 18px;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.25);flex:none;font-family:inherit}
@@ -124,6 +124,7 @@
   /* --- Slim header (Dec 4, 2026 — Amazon/B&N pattern): band right cluster,
          written departments row, apps grid --- */
   .bw-band-right{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;margin-left:auto;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px}
+  @media (min-width:1280px){ .bw-band-right{max-width:250px} }
   .bw-band-right a{font-weight:600}
   .bw-band-right a:hover{color:#FFD500}
   .bw-basket-door{display:inline-flex;align-items:center;gap:6px}
@@ -142,7 +143,8 @@
   .bw-apps-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 4px;border-radius:10px;color:#FFFFFF !important;font-size:12px;font-weight:600;text-align:center;text-decoration:none;line-height:1.25}
   .bw-apps-tile:hover{background:rgba(255,255,255,.09);color:#FFD500 !important}
   .bw-apps-tile svg{color:#FFD500;flex:none}
-  @media (max-width:640px){ .bw-brand-name{font-size:18px} .bw-brand-emblem{height:32px} .bw-search{flex-basis:100%;order:3} .bw-search-adv{display:none} }
+  @media (max-width:640px){ .bw-brand-name{font-size:18px} .bw-brand-emblem{height:32px} .bw-search-adv{display:none} }
+  @media (max-width:900px){ .bw-search{flex-basis:100%;order:3} }
 
   /* --- Door cards --- */
   .door{display:flex;align-items:center;gap:12px;background:var(--raise);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;text-decoration:none;color:var(--ink)}
