@@ -71,6 +71,12 @@
     panel.className = 'bws-panel';
     panel.setAttribute('role', 'dialog');
     panel.setAttribute('aria-label', 'Style settings');
+    /* Critical geometry inline (Dec 4, 2026): the panel's placement must
+       hold even if bw-site-style.css fails to load or is served stale —
+       placement used to ride on the stylesheet alone, and a browser whose
+       copy did not apply got the panel unstyled in the page flow at the
+       left edge, unreadable. Inline styles outrank any stylesheet. */
+    panel.style.cssText = 'position:fixed;top:64px;right:12px;left:auto;z-index:99999;width:284px;max-width:calc(100vw - 24px);max-height:calc(100vh - 76px);overflow-y:auto;';
     panel.hidden = true;
 
     var head = document.createElement('div');
