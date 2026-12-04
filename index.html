@@ -589,7 +589,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <p class="text-sm text-slate-500 max-w-2xl mx-auto">December gift picks for the week ahead — Friday, December 4 to Thursday, December 10, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
                 <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
             </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3">
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3 max-w-[1140px] mx-auto">
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
                 <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="block">
                     <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
@@ -4794,10 +4794,10 @@ ${actionBarHtml}
                 const formatsStr = Array.isArray(p.formats) ? p.formats.join(' • ') : (p.formats || t('digitalFmt'));
                 const actionLabel = p.category === 'video' ? t('watchVideo') : (isFree ? t('getRelease') : t('sellerCheckout'));
                 const isOwner = currentUser && p.user_id === currentUser.id;
-                // Cover thumbnail at Google size (128x192, 2:3) — only when the listing actually carries one; no placeholder otherwise.
+                // Cover thumbnail at the B&N grid measure (152x228, 2:3; size alignment Dec 4, 2026) — only when the listing actually carries one; no placeholder otherwise.
                 const coverUrl = (p.cover_url || '').trim();
                 const coverHtml = coverUrl
-                    ? `<img src="${coverUrl.replace(/"/g, '%22')}" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="w-[128px] h-[192px] shrink-0 object-cover rounded-lg border border-slate-200 shadow-sm cursor-pointer">`
+                    ? `<img src="${coverUrl.replace(/"/g, '%22')}" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="w-[152px] h-[228px] shrink-0 object-cover rounded-lg border border-slate-200 shadow-sm cursor-pointer">`
                     : '';
 
                 card.innerHTML = `
