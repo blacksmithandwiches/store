@@ -301,7 +301,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   function catText(cat) { var k = CAT_LABEL_KEYS[cat]; if (!k) return t('srchRelease'); var v = t(k); return v === k ? 'Release' : v; }
 
   var form = document.getElementById('bwSearchForm');
-  var input = document.getElementById('bwSearchInput');
+  var input = document.querySelector('#bwSearchForm input'); /* the hero box — the header kit reuses the bwSearchInput id, so getElementById would bind the wrong field (Dec 4, 2026) */
   var clearBtn = document.getElementById('bwClearBtn');
   var statusText = document.getElementById('bwStatusText');
   var grid = document.getElementById('bwResultsGrid');
