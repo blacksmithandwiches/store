@@ -47,88 +47,150 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 </script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
-    <!-- TOP BAR NAVIGATION — shared storefront header (Nov 28, 2026):
-         utility bar (account doors · offers · help · services · wishlist ·
-         language gear) · main row (logo · Shop by category · big search) ·
-         category row. Same system as the front page; the gear and the
-         dictionary live in bw-i18n.js — one engine house-wide. -->
-    <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
-        <div class="bg-[#071633] text-blue-100 text-[11px] sm:text-xs border-b border-white/10">
-            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1 flex flex-wrap items-center gap-x-3 gap-y-1">
-                <a href="account.html" class="inline-flex items-center gap-1 hover:text-brandYellow transition font-semibold">
-                    <i data-lucide="pen-line" class="w-3.5 h-3.5"></i><span data-i18n="signInBtn">Creator Sign In</span>
-                </a>
-                <span class="text-blue-300/50" aria-hidden="true">|</span>
-                <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
-                <span class="text-blue-300/50" aria-hidden="true">|</span>
-                <a href="offers.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navOffers">Offers</a>
-                <span class="text-blue-300/50" aria-hidden="true">|</span>
-                <a href="help.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navHelp">Help and Support</a>
-                <div class="flex items-center gap-3 ml-auto">
-                    <a href="services.html" class="hover:text-brandYellow transition font-semibold" data-i18n="navServices">Services</a>
-                    <button type="button" onclick="bwGoWishlist()" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
-                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span><span data-i18n="wishlist">Wishlist</span>
-                    </button>
-                    <div id="bwLangMount" class="bw-lang-mount"></div>
+        <!-- TOP BAR NAVIGATION — Amazon / Barnes & Noble pattern (Dmitri's ruling,
+         Dec 4, 2026): ONE slim band — wordmark + sunflower at the left (the
+         wordmark takes the visitor to the main page), the big search in the
+         middle, and at the right the account/wishlist doors written plainly,
+         the apps grid (nine-dot door chooser) and the language + Style gears —
+         over ONE written departments row. The old utility strip, the
+         Shop-by-category dropdown (its categories live on in the search
+         select, same bwPickCategory) and the icon-pill row are gone; every
+         door they carried stands in the band, the departments row or the
+         apps grid. NO flags — the language door is the gear. Sub-page
+         variant (Dec 4, 2026): the search is the GET form to search.html
+         (its category select keeps bwSubPickCategory), the sign-in and
+         account doors are plain links to account.html and Wishlist rides
+         bwGoWishlist() — the same doors the old sub-page header carried. -->
+    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+        <!-- BAND -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+            <div class="flex items-center space-x-3 shrink-0">
+                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">
+                    b&w
                 </div>
-            </div>
-        </div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center gap-x-4 gap-y-2">
-            <div class="flex items-center space-x-3 flex-none">
-                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow flex-none">b&amp;w</a>
                 <div>
-                    <a href="https://store.blacksmithandwitches.com/" class="block font-black tracking-tight hover:text-brandYellow transition leading-none" style="font-family:'Metal Mania',serif;font-size:1.7rem;">Blacksmith &amp; Witches</a>
+                    <a href="https://blacksmithandwitches.com/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:1.7rem;font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & Witches</a>
                     <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
-            <div id="bwCatDrop" class="relative flex-none">
-                <button type="button" id="bwCatDropBtn" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-blue-100 hover:text-brandYellow transition" aria-haspopup="menu" aria-expanded="false">
-                    <i data-lucide="layout-grid" class="w-4 h-4"></i><span data-i18n="shopByCategory">Shop by category</span><i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>
-                </button>
-                <div id="bwCatDropPanel" class="bw-catdrop-panel" role="menu" aria-label="Shop by category">
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('all')" data-i18n="catAll">All Releases</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('books')" data-i18n="cat_books">Books &amp; Zines</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('kids')" data-i18n="cat_kids">Kids' Books</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('music')" data-i18n="cat_music">Music &amp; Audio</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('games')" data-i18n="cat_games">Games</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('apps')" data-i18n="cat_apps">Apps &amp; Tools</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('video')" data-i18n="cat_video">Video</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('art')" data-i18n="cat_art">Art &amp; Prints</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('services')" data-i18n="cat_services">Services</button>
-                    <button type="button" class="bw-catdrop-item" role="menuitem" onclick="bwSubPickCategory('gifts')" data-i18n="cat_gifts">Gifts</button>
+            <form action="search.html" method="get" role="search" class="flex items-center gap-2 flex-1 min-w-[230px] max-[640px]:order-3 max-[640px]:basis-full">
+                <label for="bwSubSearchInput" class="sr-only" data-i18n="searchLabel">Search</label>
+                <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
+                    <div class="relative flex-1">
+                        <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
+                        <input type="text" id="bwSubSearchInput" name="q" placeholder="Search title, creator..." data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2.5 text-sm text-slate-800 focus:outline-none">
+                    </div>
+                    <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block border-l border-slate-200 bg-slate-50 text-slate-600 text-xs font-semibold px-2 focus:outline-none max-w-[132px]" aria-label="Category">
+                        <option value="" data-i18n="catAll">All Releases</option>
+                        <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                        <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                        <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                        <option value="games" data-i18n="cat_games">Games</option>
+                        <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                        <option value="video" data-i18n="cat_video">Video</option>
+                        <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                        <option value="services" data-i18n="cat_services">Services</option>
+                        <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                    </select>
                 </div>
-            </div>
-            <form action="search.html" method="get" class="flex flex-1 min-w-[200px] max-w-2xl bg-white rounded-full overflow-hidden shadow-inner focus-within:ring-2 focus-within:ring-brandYellow" role="search">
-                <input type="text" name="q" data-i18n-ph="searchPh" placeholder="Search title, creator..." class="flex-1 min-w-0 px-4 py-2.5 text-sm text-slate-800 placeholder-slate-400 outline-none" aria-label="Search">
-                <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block text-xs font-semibold text-slate-600 bg-slate-50 border-l border-slate-200 px-2 outline-none cursor-pointer max-w-[128px]" aria-label="Category">
-                    <option value="" data-i18n="catAll">All Releases</option>
-                    <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
-                    <option value="kids" data-i18n="cat_kids">Kids' Books</option>
-                    <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
-                    <option value="games" data-i18n="cat_games">Games</option>
-                    <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
-                    <option value="video" data-i18n="cat_video">Video</option>
-                    <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
-                    <option value="services" data-i18n="cat_services">Services</option>
-                    <option value="gifts" data-i18n="cat_gifts">Gifts</option>
-                </select>
-                <button type="submit" class="bg-brandYellow text-brandDarkBlue px-4 sm:px-5 font-bold text-sm hover:bg-yellow-300 transition inline-flex items-center gap-1.5">
-                    <i data-lucide="search" class="w-4 h-4"></i><span data-i18n="searchGo">Search</span>
-                </button>
+                <button type="submit" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <a href="search.html" class="hidden sm:block text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition shrink-0" data-i18n="navAdvanced">Advanced</a>
             </form>
-            <a href="search.html" class="hidden lg:inline text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navAdvanced">Advanced</a>
-            <button id="bwMenuBtn" type="button" class="sm:hidden ml-auto text-xs font-bold px-2.5 py-1.5 rounded-md bg-white/10 text-blue-50" aria-expanded="false" aria-controls="bwTopNav" data-i18n="menuBtn">Menu</button>
+            <div class="flex items-center gap-x-4 gap-y-2 flex-wrap shrink-0 min-w-0 max-w-full max-[640px]:basis-full text-xs">
+                    <a href="account.html" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</a>
+                    <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                    <button type="button" onclick="bwGoWishlist()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span>
+                        <span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
+                         dormant on purpose: display:none until the One Store
+                         build (Sun Dec 6, 2026) lands the basket itself and
+                         switches this door on by removing the inline style and
+                         setting the real basket href. No header rework then. -->
+                    <a href="#" data-bw-basket-slot="band" style="display:none" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5" aria-hidden="true">
+                        <i data-lucide="shopping-basket" class="w-5 h-5 text-brandYellow"></i>
+                        <span data-i18n="navBasket">Basket</span>
+                    </a>
+                    <div id="bwAppsWrap" class="relative shrink-0">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-blue-100 hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
+                        </button>
+                        <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#004794] border border-white/20 rounded-2xl shadow-2xl p-3">
+                            <div class="grid grid-cols-3 gap-1">
+                    <a href="https://blacksmithandwitches.com/" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="store" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorStore">Store</span></a>
+                    <a href="bookstore.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="library" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorBookstore">Bookstore</span></a>
+                    <a href="https://catalogue.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="book-open" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorCatalogue">Catalogue</span></a>
+                    <a href="reading-room.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="glasses" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorReading">Reading Room</span></a>
+                    <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="pen-line" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navPublishing">Publishing</span></a>
+                    <a href="services.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="wrench" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navServices">Services</span></a>
+                    <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="newspaper" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navNews">News</span></a>
+                    <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="monitor-play" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navWatch">Watch</span></a>
+                    <a href="https://elchrent.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="key" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navRent">Rent</span></a>
+                    <!-- BASKET SLOT (apps grid) — dormant like the band slot:
+                         Sunday's One Store build removes style="display:none"
+                         and sets the real basket href. -->
+                    <a href="#" data-bw-basket-slot="apps" style="display:none" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-basket" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Basket</span></a>
+                    <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="music" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navMusic">Music</span></a>
+                    <a href="help.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="life-buoy" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navHelp">Help and Support</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                    <div id="bwStyleMount" class="shrink-0"></div>
+                    <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
+            </div>
         </div>
-        <div class="border-t border-white/10">
-            <nav id="bwTopNav" class="bw-topnav bw-catrow" aria-label="Marketplace departments">
-            <a href="https://news.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="newspaper" class="w-3.5 h-3.5"></i><span data-i18n="navNews">News</span></a>
-            <a href="https://movies.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="clapperboard" class="w-3.5 h-3.5"></i><span data-i18n="navFilms">Films</span></a>
-            <a href="https://musicband.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="music" class="w-3.5 h-3.5"></i><span data-i18n="navMusic">Music</span></a>
-            <a href="https://watch.blacksmithandwitches.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="play-circle" class="w-3.5 h-3.5"></i><span data-i18n="navWatch">Watch</span></a>
-            <a href="https://elchrent.com" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="key-round" class="w-3.5 h-3.5"></i><span data-i18n="navRent">Rent</span></a>
-            <a href="services.html" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[13px] font-semibold text-blue-100 hover:bg-white/10 hover:text-brandYellow transition whitespace-nowrap"><i data-lucide="briefcase" class="w-3.5 h-3.5"></i><span data-i18n="navServices">Services</span></a>
-            </nav>
-        </div>
+        <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
+            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
+            <a href="bookstore.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorBookstore">Bookstore</a>
+            <a href="https://catalogue.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorCatalogue">Catalogue</a>
+            <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
+            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
+            <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navRent">Rent</a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navFilms">Films</a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navMusic">Music</a>
+            <div class="flex items-center gap-x-4 ml-auto shrink-0">
+                <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
+                <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
+            </div>
+        </nav>
+        <script>
+        /* Apps grid (Dec 4, 2026) — the nine-dot door chooser in the band.
+           Self-contained IIFE, no globals; the panel's critical geometry is
+           inline on the panel itself, so no stylesheet can strand it
+           (the Dec 4 dropdown lesson). */
+        (function () {
+            'use strict';
+            var bwAppsBtn = document.getElementById('bwAppsBtn');
+            var bwAppsPanel = document.getElementById('bwAppsPanel');
+            var bwAppsWrap = document.getElementById('bwAppsWrap');
+            if (!bwAppsBtn || !bwAppsPanel || !bwAppsWrap) return;
+            function bwAppsClose() { bwAppsPanel.style.display = 'none'; bwAppsBtn.setAttribute('aria-expanded', 'false'); }
+            function bwAppsOpen() {
+                bwAppsPanel.style.display = 'block';
+                /* Keep the panel fully inside the viewport at any width:
+                   sit it under the button, clamped to the viewport's
+                   edges (Dec 4, 2026 — the dropdown lesson). */
+                var bwWrapR = bwAppsWrap.getBoundingClientRect();
+                var bwPw = bwAppsPanel.offsetWidth;
+                var bwX = Math.max(8, Math.min(bwWrapR.right - bwPw, window.innerWidth - bwPw - 8));
+                bwAppsPanel.style.left = (bwX - bwWrapR.left) + 'px';
+                bwAppsPanel.style.right = 'auto';
+                bwAppsBtn.setAttribute('aria-expanded', 'true');
+            }
+            bwAppsBtn.addEventListener('click', function () {
+                if (bwAppsPanel.style.display !== 'none') { bwAppsClose(); }
+                else { bwAppsOpen(); }
+            });
+            document.addEventListener('click', function (e) { if (!bwAppsWrap.contains(e.target)) bwAppsClose(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') bwAppsClose(); });
+        })();
+        </script>
     </header>
     <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
         <div class="space-y-2">
