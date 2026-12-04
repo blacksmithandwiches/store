@@ -16,7 +16,12 @@
    (__help) and the navHelp/footerTelegram labels became Help and Support. */
 /* v7 (Nov 30, 2026): the Help page's rental-boards text no longer names
    childcare — the boards carry housing, jobs and internships only. */
-const CACHE = 'bw-shell-v10';
+/* v11 (Dec 4, 2026): latent defect repaired — navigation responses were
+   cached under the single key '/' regardless of URL, so the offline
+   fallback could answer a failed navigation to any page with whatever
+   page was cached last. Navigations are now cached under their own
+   request URL, and the fallback matches the requested page first. */
+const CACHE = 'bw-shell-v11';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
@@ -35,10 +40,10 @@ self.addEventListener('fetch', (event) => {
       fetch(event.request)
         .then((res) => {
           const copy = res.clone();
-          caches.open(CACHE).then((cache) => cache.put('/', copy));
+          caches.open(CACHE).then((cache) => cache.put(event.request, copy));
           return res;
         })
-        .catch(() => caches.match('/'))
+        .catch(() => caches.match(event.request).then((hit) => hit || caches.match('/')))
     );
     return;
   }

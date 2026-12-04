@@ -4705,14 +4705,18 @@ ${actionBarHtml}
                 </div>`;
         }
 
-        /* ==== BW Cyrillic-aware search matching (Dec 4, 2026) ====
+                /* ==== BW Cyrillic-aware search matching (Dec 4, 2026) ====
            Matching layer only — product data is never changed. A query typed in
            Cyrillic also matches through (1) per-author Cyrillic aliases held in
-           BW_SEARCH_ALIASES (search-only, never shown in the UI) and (2) a real
-           character-map transliteration of the query into Latin spelling variants,
-           so "Чехов" finds Chekhov and "Достоевский" finds Dostoevsky. Latin
-           queries keep their original behaviour and additionally land through the
-           alias forms and folded spelling variants (Dostoyevsky, Kotlyarevskiy). */
+           BW_SEARCH_ALIASES (search-only, never shown in the UI), (2) per-title
+           Cyrillic aliases held in BW_TITLE_ALIASES (FIX 2, Dec 4, 2026 — the
+           canonical Russian/Ukrainian titles of the works, keyed by normalised
+           work key; transliteration alone cannot bridge a translated title) and
+           (3) a real character-map transliteration of the query into Latin
+           spelling variants, so "Чехов" finds Chekhov and "Достоевский" finds
+           Dostoevsky. Latin queries keep their original behaviour and
+           additionally land through the alias forms and folded spelling
+           variants (Dostoyevsky, Kotlyarevskiy). */
         var BW_CYR_MAP = {
           'а': 'a', 'б': 'b', 'в': 'v', 'г': ['g', 'h'], 'ґ': 'g', 'д': 'd',
           'е': ['e', 'ye'], 'є': ['ye', 'e'], 'ё': ['yo', 'e'], 'ж': 'zh', 'з': 'z',
@@ -4794,12 +4798,137 @@ ${actionBarHtml}
           'ludwig van beethoven': ['бетховен', 'людвиг ван бетховен'],
           'john stuart mill': ['милль', 'джон стюарт милль']
         };
+        /* Per-title Cyrillic aliases (FIX 2, Dec 4, 2026): the canonical Russian
+           and Ukrainian published titles of the works in the data, keyed by the
+           normalised work key bwTitleKey() derives from the product title.
+           Search-only, never shown in the UI — exactly like the author aliases.
+           Works with no established RU/UK title carry no entry (house bundles,
+           services, and a few obscure titles — see the coverage log in
+           ~/workspace/search-check-dec04.md). A few famous works the house does
+           not hold yet (Dead Souls, The Idiot, The Cherry Orchard, War and
+           Peace, The Brothers Karamazov) stand ready, as the author aliases
+           for Pushkin/Shevchenko did before them. */
+        var BW_TITLE_ALIASES = {
+          'paul of teraura': ['пол с терауры', 'пол з тераури'],
+          'paul von teraura': ['пол с терауры', 'пол з тераури'],
+          'paul de teraura': ['пол с терауры', 'пол з тераури'],
+          'paul of teraura: titans and dragons': ['пол с терауры: титаны и драконы', 'пол з тераури: титани і дракони'],
+          'paul of teraura — trailer short': ['пол с терауры', 'пол з тераури'],
+          'paul of teraura — the animated series': ['пол с терауры', 'пол з тераури'],
+          'selected stories': ['избранные рассказы', 'вибрані оповідання'],
+          'meditations': ['размышления', 'наедине с собой', 'роздуми', 'до самого себе'],
+          'tao te ching': ['дао дэ цзин', 'дао де цзін'],
+          'the last days of socrates': ['апология сократа', 'апологія сократа', 'последние дни сократа', 'останні дні сократа'],
+          'the prince': ['государь', 'державець', 'володар'],
+          'the time machine': ['машина времени', 'машина часу'],
+          'notes from underground': ['записки из подполья', 'записки з підпілля'],
+          'twenty thousand leagues under the seas': ['двадцать тысяч лье под водой', 'двадцять тисяч льє під водою'],
+          'the overcoat and other stories': ['шинель', 'шинель и другие рассказы', 'шинель та інші оповідання'],
+          'thus spoke zarathustra': ['так говорил заратустра', 'так казав заратустра', 'так говорив заратустра'],
+          'selected poems': ['избранные стихотворения', 'избранные стихи', 'вибрані поезії', 'вибрані вірші'],
+          'the lower depths': ['на дне', 'на дні'],
+          'the letters of mozart': ['письма моцарта', 'листи моцарта'],
+          "beethoven's letters": ['письма бетховена', 'листи бетховена'],
+          'johann sebastian bach: his life, art and work': ['иоганн себастьян бах', 'йоганн себастьян бах'],
+          'the republic': ['государство', 'держава', 'республіка'],
+          'michelangelo: his works, sonnets & letters': ['сонеты микеланджело', 'сонети мікеланджело'],
+          'the nicomachean ethics': ['никомахова этика', 'нікомахова етика'],
+          'on liberty': ['о свободе', 'про свободу'],
+          'second treatise of government': ['второй трактат о правлении', 'другий трактат про правління'],
+          'the social contract': ['об общественном договоре', 'общественный договор', 'про суспільну угоду', 'суспільний договір'],
+          'groundwork of the metaphysics of morals': ['основы метафизики нравственности', 'основоположения метафизики нравов', 'основи метафізики моральності'],
+          'meditations on first philosophy': ['размышления о первой философии', 'метафизические размышления', 'роздуми про першу філософію', 'метафізичні роздуми'],
+          'leviathan': ['левиафан', 'левіафан'],
+          'an enquiry concerning human understanding': ['исследование о человеческом разумении', 'исследование о человеческом познании', 'дослідження про людське розуміння', 'розвідка про людське розуміння'],
+          'an introduction to the principles of morals and legislation': ['введение в основания нравственности и законодательства', 'вступ до принципів моралі та законодавства'],
+          'the spirit of the laws': ['о духе законов', 'про дух законів'],
+          'letters from a stoic': ['нравственные письма к луцилию', 'письма к луцилию', 'моральні листи до луцілія', 'листи до луцілія'],
+          'enchiridion & discourses: a selection': ['энхиридион', 'беседы эпиктета', 'енхірідіон', 'бесіди епіктета'],
+          'memorabilia': ['воспоминания о сократе', 'спогади про сократа'],
+          'politics': ['политика', 'політика'],
+          'lives of the eminent philosophers: a selection': ['о жизни, учениях и изречениях знаменитых философов', 'о жизни знаменитых философов', 'про життя, вчення та висловлювання славетних філософів'],
+          'the gallic war': ['записки о галльской войне', 'записки про галльську війну', 'нотатки про галльську війну'],
+          'the twelve caesars': ['жизнь двенадцати цезарей', 'життя дванадцяти цезарів'],
+          'the annals': ['анналы', 'аннали'],
+          'utilitarianism': ['утилитаризм', 'утилітаризм'],
+          'the lady with the dog and other stories': ['дама с собачкой', 'дама с собачкой и другие рассказы', 'дама з собачкою', 'дама з собачкою та інші оповідання'],
+          'frankenstein': ['франкенштейн', 'франкенштайн'],
+          'dracula': ['дракула'],
+          'strange case of dr jekyll and mr hyde': ['странная история доктора джекила и мистера хайда', 'доктор джекил и мистер хайд', 'дивна історія доктора джекіла і містера хайда', 'доктор джекіл і містер хайд'],
+          'the invisible man': ['человек-невидимка', 'человек невидимка', 'людина-невидимка', 'людина невидимка'],
+          'the island of doctor moreau': ['остров доктора моро', 'острів доктора моро'],
+          'the lost world': ['затерянный мир', 'загублений світ'],
+          'a journey to the centre of the earth': ['путешествие к центру земли', 'подорож до центру землі'],
+          'the mysterious island': ['таинственный остров', 'таємничий острів'],
+          'the land that time forgot': ['земля, позабытая временем', 'земля, забута часом'],
+          'the moon pool': ['лунный бассейн', 'місячний басейн'],
+          'the house on the borderland': ['дом на границе'],
+          'the purple cloud': ['пурпурное облако'],
+          'the war of the worlds': ['война миров', 'війна світів'],
+          'the call of the wild': ['зов предков', 'поклик пращурів'],
+          'a princess of mars': ['принцесса марса', 'принцеса марса'],
+          'from the earth to the moon and around the moon': ['с земли на луну', 'вокруг луны', 'із землі на місяць', 'з землі на місяць', 'навколо місяця'],
+          'the scarlet plague': ['алая чума', 'червона чума'],
+          'white fang': ['белый клык', 'біле ікло'],
+          'the sea-wolf': ['морской волк', 'морський вовк'],
+          'hector servadac': ['гектор сервадак'],
+          'the iron heel': ['железная пята', "залізна п'ята", 'залізна п’ята', 'залізна пʼята'],
+          'the chessmen of mars': ['марсианские шахматы', 'шахматы марса', 'марсіанські шахи'],
+          'the gods of mars': ['боги марса'],
+          'the warlord of mars': ['владыка марса', 'володар марса'],
+          'tarzan of the apes': ['тарзан, приёмыш обезьян', 'тарзан, приемыш обезьян', 'тарзан из племени обезьян', 'тарзан'],
+          "at the earth's core": ['пеллюсидар'],
+          'the first men in the moon': ['первые люди на луне', 'перші люди на місяці'],
+          'pride and prejudice': ['гордость и предубеждение', 'гордість і упередження'],
+          "king solomon's mines": ['копи царя соломона', 'копальні царя соломона'],
+          'the hound of the baskervilles': ['собака баскервилей', 'собака баскервілів'],
+          'odes and selected poems': ['оды и избранные стихотворения', 'оди і вибрані поезії'],
+          'she': ['она', 'вона', 'аэша'],
+          'treasure island': ['остров сокровищ', 'острів скарбів'],
+          'the picture of dorian gray': ['портрет дориана грея', 'портрет доріана грея'],
+          'jane eyre': ['джейн эйр', 'джейн ейр'],
+          'wuthering heights': ['грозовой перевал', 'буремний перевал'],
+          'around the world in eighty days': ['вокруг света за восемьдесят дней', 'вокруг света за 80 дней', 'навколо світу за вісімдесят днів', 'довкола світу за вісімдесят днів'],
+          'poems of emily dickinson': ['стихотворения эмили дикинсон', 'поезії емілі дікінсон'],
+          'the count of monte cristo': ['граф монте-кристо', 'граф монте-крісто'],
+          'hamlet': ['гамлет'],
+          'songs of innocence and of experience': ['песни невинности и опыта', 'пісні невинності та досвіду'],
+          'the communist manifesto': ['манифест коммунистической партии', 'маніфест комуністичної партії'],
+          'heart of darkness': ['сердце тьмы', 'серце пітьми', 'серце темряви'],
+          'oedipus the king, oedipus at colonus, and antigone': ['царь эдип', 'эдип в колоне', 'антигона', 'цар едіп', 'едіп у колоні', 'антігона'],
+          'the odyssey': ['одиссея', 'одіссея'],
+          'crime and punishment': ['преступление и наказание', 'злочин і кара'],
+          'the great gatsby': ['великий гэтсби', 'великий гетсбі'],
+          'hugo the hedgehog and the forest path': ["ёжик хьюго и лесная тропинка", "їжачок х'юго і лісова стежка", 'їжачок хʼюго і лісова стежка'],
+          'hugo the hedgehog and the race to the animal hospital': ["ёжик хьюго и гонка к больнице для животных", "їжачок х'юго і перегони до лікарні для тварин", 'їжачок хʼюго і перегони до лікарні для тварин'],
+          'dead souls': ['мёртвые души', 'мертвые души', 'мертві душі'],
+          'the idiot': ['идиот', 'ідіот'],
+          'the cherry orchard': ['вишнёвый сад', 'вишневый сад', 'вишневий сад'],
+          'war and peace': ['война и мир', 'війна і мир'],
+          'the brothers karamazov': ['братья карамазовы', 'брати карамазови']
+        };
         function bwHasCyrillic(s) { return /[\u0400-\u04FF]/.test(s || ''); }
         function bwNormKey(s) {
           return (s || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
         }
         function bwAliasesFor(creator) {
           var a = BW_SEARCH_ALIASES[bwNormKey(creator)];
+          return a ? a.join(' ') : '';
+        }
+        /* Normalised work key for a product title: edition tags in parentheses
+           ("(Annotated)", "(Illustrated)"), the cover-art / Book-Two-art /
+           bilingual dash suffixes, and a trailing ", Parts I–II" all come off,
+           so the book, its cover-art print and its bilingual edition share one
+           key into BW_TITLE_ALIASES. */
+        function bwTitleKey(title) {
+          var k = bwNormKey(title);
+          k = k.replace(/\([^)]*\)/g, ' ');
+          k = k.replace(/\s*[—–-]\s*(cover art|book two art|bilingual)\b.*$/, '');
+          k = k.replace(/,\s*parts\s+[0-9ivx–— -]+$/, '');
+          return k.replace(/\s+/g, ' ').trim();
+        }
+        function bwTitleAliasesFor(title) {
+          var a = BW_TITLE_ALIASES[bwTitleKey(title)];
           return a ? a.join(' ') : '';
         }
         /* Fold Latin spelling variants to one comparison form (Dostoyevsky ->
@@ -4846,10 +4975,13 @@ ${actionBarHtml}
           }
           return states;
         }
-        /* Haystack extended with the creator's aliases and, when it holds any
-           Cyrillic, the transliteration of the whole string. */
-        function bwHayExt(hay, creator) {
-          var ex = hay + ' ' + bwAliasesFor(creator);
+        /* Haystack extended with the creator's aliases and the title's aliases
+           and, when it holds any Cyrillic, the transliteration of the whole
+           string. Author and title aliases land in the same haystack, so a
+           mixed query ("достоевский идиот", "чехов дама с собачкой") can hit on
+           every token. */
+        function bwHayExt(hay, creator, title) {
+          var ex = hay + ' ' + bwAliasesFor(creator) + ' ' + bwTitleAliasesFor(title);
           if (bwHasCyrillic(ex)) ex += ' ' + bwTranslitPrimary(ex);
           return ex;
         }
@@ -4864,26 +4996,56 @@ ${actionBarHtml}
           }
           return false;
         }
-        /* One query token against an extended haystack (hayF = bwFoldLat(hay)). */
+        /* True when tok occurs in hay as a whole word — bounded by non-word
+           characters (word characters are letters and apostrophes, so
+           "человек-невидимка" contains the word "невидимка", but "мир" does
+           not occur in "миров"). */
+        function bwWordHit(hay, tok) {
+          if (!tok) return false;
+          var idx = hay.indexOf(tok);
+          while (idx > -1) {
+            var before = idx === 0 ? '' : hay.charAt(idx - 1);
+            var after = idx + tok.length >= hay.length ? '' : hay.charAt(idx + tok.length);
+            if (!/[a-z\u0400-\u04FF'ʼ’]/.test(before) && !/[a-z\u0400-\u04FF'ʼ’]/.test(after)) return true;
+            idx = hay.indexOf(tok, idx + 1);
+          }
+          return false;
+        }
+        /* One query token against an extended haystack (hayF = bwFoldLat(hay)).
+           Latin tokens keep the original substring behaviour. Cyrillic tokens
+           match Cyrillic text as whole words only — otherwise a title word
+           lands inside a different word ("мир" inside "миров" would put
+           «Война миров» in front of a «Война и мир» search; the house holds
+           no Tolstoy, so that query is the honest empty, exactly as in Latin).
+           Transliteration variants still match at word starts. */
         function bwTokenHit(tok, hay, hayF) {
           if (!tok) return true;
-          if (hay.indexOf(tok) > -1) return true;
-          if (hayF.indexOf(bwFoldLat(tok)) > -1) return true;
           if (bwHasCyrillic(tok)) {
+            if (bwWordHit(hay, tok) || bwWordHit(hayF, bwFoldLat(tok))) return true;
             var vs = bwTranslitVariants(tok, 24);
             for (var i = 0; i < vs.length; i++) {
-              if (bwPrefixHit(hay, vs[i]) || bwPrefixHit(hayF, bwFoldLat(vs[i]))) return true;
+              var v = vs[i], vF = bwFoldLat(v);
+              if (v.length < 2) continue;
+              if (bwWordHit(hay, v) || bwWordHit(hayF, vF)) return true;
+              /* Prefix matching only for distinctive stems of 4+ letters
+                 ("vern" lands on "Verne"); a short variant like "mir" must
+                 not land inside "mirov", nor "i"/"y" (from «и») on every
+                 English word that starts with those letters. */
+              if (v.length >= 4 && (bwPrefixHit(hay, v) || bwPrefixHit(hayF, vF))) return true;
             }
+            return false;
           }
+          if (hay.indexOf(tok) > -1) return true;
+          if (hayF.indexOf(bwFoldLat(tok)) > -1) return true;
           return false;
         }
         /* Full-query match (store home / catalogue semantics): the original
            substring test first, then alias/fold forms, then — for Cyrillic
            queries only — a per-token pass. q and hay are lowercase strings. */
-        function bwQueryHit(q, hay, creator) {
+        function bwQueryHit(q, hay, creator, title) {
           if (!q) return true;
           if (hay.indexOf(q) > -1) return true;
-          var ex = bwHayExt(hay, creator), exF = bwFoldLat(ex);
+          var ex = bwHayExt(hay, creator, title), exF = bwFoldLat(ex);
           if (ex.indexOf(q) > -1) return true;
           if (exF.indexOf(bwFoldLat(q)) > -1) return true;
           if (bwHasCyrillic(q)) {
@@ -4891,7 +5053,6 @@ ${actionBarHtml}
           }
           return false;
         }
-
         function renderProducts() {
             const grid = document.getElementById('productGrid');
             const empty = document.getElementById('emptyState');
@@ -4911,7 +5072,7 @@ ${actionBarHtml}
                 const matchesCat = currentCategory === 'all' || p.category === currentCategory;
                 const q = searchQuery.trim().toLowerCase();
                 const hay = [p.title, p.creator, p.category, p.description, p.excerpt].filter(Boolean).join(' ').toLowerCase();
-                const matchesSearch = !q || bwQueryHit(q, hay, p.creator);
+                const matchesSearch = !q || bwQueryHit(q, hay, p.creator, p.title);
                 const matchesWish = !wishlistOnly || isWished(p.id);
                 const matchesSeries = !currentSeries || (seriesOf(p) || {}).key === currentSeries;
                 return matchesCat && matchesSearch && matchesWish && matchesSeries;
