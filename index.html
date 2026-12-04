@@ -4705,6 +4705,193 @@ ${actionBarHtml}
                 </div>`;
         }
 
+        /* ==== BW Cyrillic-aware search matching (Dec 4, 2026) ====
+           Matching layer only — product data is never changed. A query typed in
+           Cyrillic also matches through (1) per-author Cyrillic aliases held in
+           BW_SEARCH_ALIASES (search-only, never shown in the UI) and (2) a real
+           character-map transliteration of the query into Latin spelling variants,
+           so "Чехов" finds Chekhov and "Достоевский" finds Dostoevsky. Latin
+           queries keep their original behaviour and additionally land through the
+           alias forms and folded spelling variants (Dostoyevsky, Kotlyarevskiy). */
+        var BW_CYR_MAP = {
+          'а': 'a', 'б': 'b', 'в': 'v', 'г': ['g', 'h'], 'ґ': 'g', 'д': 'd',
+          'е': ['e', 'ye'], 'є': ['ye', 'e'], 'ё': ['yo', 'e'], 'ж': 'zh', 'з': 'z',
+          'и': ['i', 'y'], 'і': 'i', 'ї': ['yi', 'i'], 'й': ['y', 'i'], 'к': 'k',
+          'л': 'l', 'м': 'm', 'н': 'n', 'о': 'o', 'п': 'p', 'р': 'r', 'с': 's',
+          'т': 't', 'у': 'u', 'ф': 'f', 'х': 'kh', 'ц': 'ts', 'ч': 'ch', 'ш': 'sh',
+          'щ': 'shch', 'ъ': '', 'ы': 'y', 'ь': '', 'э': 'e', 'ю': 'yu', 'я': 'ya'
+        };
+        var BW_CYR_VOWELS = 'аеєиіїоуюяэё';
+        var BW_SEARCH_ALIASES = {
+          'anton chekhov': ['чехов', 'антон чехов'],
+          'fyodor dostoevsky': ['достоевский', 'фёдор достоевский', 'федор достоевский', 'достоєвський', 'федір достоєвський', 'dostoyevsky'],
+          'nikolai gogol': ['гоголь', 'николай гоголь', 'микола гоголь'],
+          'maxim gorky': ['горький', 'максим горький'],
+          'alexander pushkin': ['пушкин', 'александр пушкин', 'олександр пушкін'],
+          'leo tolstoy': ['толстой', 'лев толстой'],
+          'ivan turgenev': ['тургенев', 'иван тургенев', 'іван тургенєв'],
+          'mikhail bulgakov': ['булгаков', 'михаил булгаков', 'михайло булгаков'],
+          'taras shevchenko': ['шевченко', 'тарас шевченко'],
+          'ivan franko': ['франко', 'иван франко', 'іван франко'],
+          'ivan kotlyarevsky': ['котляревський', 'иван котляревский', 'іван котляревський', 'kotlyarevskiy'],
+          'lesya ukrainka': ['леся українка', 'леся украинка'],
+          'леся украінка': ['lesya ukrainka', 'леся украинка', 'леся українка'],
+          'dima grossman': ['дима гроссман', 'діма гроссман', 'гроссман'],
+          'alexandre dumas': ['дюма', 'александр дюма'],
+          'jules verne': ['жюль верн', 'жуль верн', 'верн'],
+          'homer': ['гомер'],
+          'plato': ['платон'],
+          'aristotle': ['аристотель'],
+          'sophocles': ['софокл'],
+          'marcus aurelius': ['марк аврелий', 'аврелий'],
+          'seneca': ['сенека'],
+          'epictetus': ['эпиктет'],
+          'xenophon': ['ксенофонт'],
+          'tacitus': ['тацит'],
+          'suetonius': ['светоний'],
+          'diogenes laertius': ['диоген лаэртский', 'диоген лаертский'],
+          'julius caesar': ['юлий цезарь', 'гай юлий цезарь', 'цезарь'],
+          'laozi': ['лао-цзы', 'лаоцзы', 'лао цзы'],
+          'niccolo machiavelli': ['макиавелли', 'никколо макиавелли'],
+          'immanuel kant': ['кант', 'иммануил кант'],
+          'friedrich nietzsche': ['ницше', 'фридрих ницше'],
+          'rene descartes': ['декарт', 'рене декарт'],
+          'john locke': ['локк', 'джон локк'],
+          'david hume': ['юм', 'дэвид юм'],
+          'thomas hobbes': ['гоббс', 'томас гоббс'],
+          'jeremy bentham': ['бентам', 'джереми бентам'],
+          'jean-jacques rousseau': ['руссо', 'жан-жак руссо'],
+          'montesquieu': ['монтескьё', 'монтескье', 'шарль монтескьё'],
+          'michelangelo buonarroti': ['микеланджело', 'микеланджело буонарроти'],
+          'oscar wilde': ['уайльд', 'оскар уайльд'],
+          'bram stoker': ['стокер', 'брэм стокер', 'брем стокер'],
+          'mary shelley': ['шелли', 'мэри шелли', 'мері шеллі'],
+          'percy bysshe shelley': ['шелли', 'перси биши шелли'],
+          'robert louis stevenson': ['стивенсон', 'роберт льюис стивенсон'],
+          'arthur conan doyle': ['конан дойл', 'конан дойль', 'артур конан дойл'],
+          'h. g. wells': ['уэллс', 'герберт уэллс'],
+          'edgar rice burroughs': ['берроуз', 'эдгар райс берроуз'],
+          'jack london': ['лондон', 'джек лондон'],
+          'joseph conrad': ['конрад', 'джозеф конрад'],
+          'jane austen': ['остин', 'джейн остин', 'остін', 'джейн остін'],
+          'emily bronte': ['бронте', 'эмили бронте', 'емілі бронте'],
+          'charlotte bronte': ['бронте', 'шарлотта бронте'],
+          'f. scott fitzgerald': ['фицджеральд', 'фрэнсис скотт фицджеральд', 'фіцджеральд'],
+          'william shakespeare': ['шекспир', 'уильям шекспир', 'вільям шекспір'],
+          'william blake': ['блейк', 'уильям блейк'],
+          'john keats': ['китс', 'джон китс'],
+          'lord byron': ['байрон', 'джордж байрон'],
+          'christina rossetti': ['россетти', 'кристина россетти'],
+          'emily dickinson': ['дикинсон', 'эмили дикинсон'],
+          'h. rider haggard': ['хаггард', 'генри райдер хаггард'],
+          'karl marx and friedrich engels': ['маркс', 'энгельс', 'карл маркс', 'фридрих энгельс'],
+          'garrett p. serviss': ['сервисс'],
+          'a. merritt': ['мерритт'],
+          'm. p. shiel': ['шил'],
+          'william hope hodgson': ['ходжсон', 'уильям хоуп ходжсон'],
+          'johann nikolaus forkel': ['форкель'],
+          'wolfgang amadeus mozart': ['моцарт', 'вольфганг амадей моцарт'],
+          'ludwig van beethoven': ['бетховен', 'людвиг ван бетховен'],
+          'john stuart mill': ['милль', 'джон стюарт милль']
+        };
+        function bwHasCyrillic(s) { return /[\u0400-\u04FF]/.test(s || ''); }
+        function bwNormKey(s) {
+          return (s || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+        }
+        function bwAliasesFor(creator) {
+          var a = BW_SEARCH_ALIASES[bwNormKey(creator)];
+          return a ? a.join(' ') : '';
+        }
+        /* Fold Latin spelling variants to one comparison form (Dostoyevsky ->
+           Dostoevsky, -skiy -> -sky). Applied to both sides of a comparison. */
+        function bwFoldLat(s) {
+          return (s || '').replace(/skiy\b/g, 'sky').replace(/iy\b/g, 'y')
+            .replace(/([aeiou])ye/g, '$1e').replace(/\bye/g, 'e');
+        }
+        /* One deterministic transliteration of a (lowercase) string. */
+        function bwTranslitPrimary(s) {
+          var out = '';
+          for (var i = 0; i < (s || '').length; i++) {
+            var ch = s[i], rep = BW_CYR_MAP[ch];
+            if (rep === undefined) { out += ch; continue; }
+            var opts = Array.isArray(rep) ? rep : [rep], pick = opts[0];
+            var prev = i > 0 ? s[i - 1] : '';
+            if (ch === 'е') {
+              pick = (i === 0 || BW_CYR_VOWELS.indexOf(prev) > -1 || prev === 'ь' || prev === 'ъ') ? 'ye' : 'e';
+            }
+            if (ch === 'ї') { /* Ukrainka, not Ukrayinka: ї is yi only at a word start */
+              pick = (i === 0 || prev === ' ' || prev === '-') ? 'yi' : 'i';
+            }
+            out += pick;
+          }
+          return out;
+        }
+        /* All transliteration variants of one Cyrillic word (capped). */
+        function bwTranslitVariants(word, cap) {
+          cap = cap || 24;
+          var states = [''];
+          for (var i = 0; i < (word || '').length; i++) {
+            var ch = word[i], rep = BW_CYR_MAP[ch];
+            if (rep === undefined) { states = states.map(function (s) { return s + ch; }); continue; }
+            var opts = Array.isArray(rep) ? rep.slice() : [rep];
+            if (ch === 'е') {
+              var prev = i > 0 ? word[i - 1] : '';
+              opts = (i === 0 || BW_CYR_VOWELS.indexOf(prev) > -1 || prev === 'ь' || prev === 'ъ') ? ['e', 'ye'] : ['e'];
+            }
+            var next = [];
+            for (var a = 0; a < states.length; a++) {
+              for (var b = 0; b < opts.length; b++) { next.push(states[a] + opts[b]); }
+            }
+            states = next.slice(0, cap);
+          }
+          return states;
+        }
+        /* Haystack extended with the creator's aliases and, when it holds any
+           Cyrillic, the transliteration of the whole string. */
+        function bwHayExt(hay, creator) {
+          var ex = hay + ' ' + bwAliasesFor(creator);
+          if (bwHasCyrillic(ex)) ex += ' ' + bwTranslitPrimary(ex);
+          return ex;
+        }
+        /* True when v occurs in hay at the start of a word (so the transliteration
+           "vern" lands on "Verne" but not inside "government"). */
+        function bwPrefixHit(hay, v) {
+          if (!v) return false;
+          var idx = hay.indexOf(v);
+          while (idx > -1) {
+            if (idx === 0 || /[^a-z\u0400-\u04FF]/.test(hay.charAt(idx - 1))) return true;
+            idx = hay.indexOf(v, idx + 1);
+          }
+          return false;
+        }
+        /* One query token against an extended haystack (hayF = bwFoldLat(hay)). */
+        function bwTokenHit(tok, hay, hayF) {
+          if (!tok) return true;
+          if (hay.indexOf(tok) > -1) return true;
+          if (hayF.indexOf(bwFoldLat(tok)) > -1) return true;
+          if (bwHasCyrillic(tok)) {
+            var vs = bwTranslitVariants(tok, 24);
+            for (var i = 0; i < vs.length; i++) {
+              if (bwPrefixHit(hay, vs[i]) || bwPrefixHit(hayF, bwFoldLat(vs[i]))) return true;
+            }
+          }
+          return false;
+        }
+        /* Full-query match (store home / catalogue semantics): the original
+           substring test first, then alias/fold forms, then — for Cyrillic
+           queries only — a per-token pass. q and hay are lowercase strings. */
+        function bwQueryHit(q, hay, creator) {
+          if (!q) return true;
+          if (hay.indexOf(q) > -1) return true;
+          var ex = bwHayExt(hay, creator), exF = bwFoldLat(ex);
+          if (ex.indexOf(q) > -1) return true;
+          if (exF.indexOf(bwFoldLat(q)) > -1) return true;
+          if (bwHasCyrillic(q)) {
+            return q.split(' ').filter(Boolean).every(function (tok) { return bwTokenHit(tok, ex, exF); });
+          }
+          return false;
+        }
+
         function renderProducts() {
             const grid = document.getElementById('productGrid');
             const empty = document.getElementById('emptyState');
@@ -4724,7 +4911,7 @@ ${actionBarHtml}
                 const matchesCat = currentCategory === 'all' || p.category === currentCategory;
                 const q = searchQuery.trim().toLowerCase();
                 const hay = [p.title, p.creator, p.category, p.description, p.excerpt].filter(Boolean).join(' ').toLowerCase();
-                const matchesSearch = !q || hay.includes(q);
+                const matchesSearch = !q || bwQueryHit(q, hay, p.creator);
                 const matchesWish = !wishlistOnly || isWished(p.id);
                 const matchesSeries = !currentSeries || (seriesOf(p) || {}).key === currentSeries;
                 return matchesCat && matchesSearch && matchesWish && matchesSeries;
