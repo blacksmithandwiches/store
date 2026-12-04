@@ -1,5 +1,8 @@
 /* Blacksmith & Witches PWA service worker — shell cache only.
    Cross-origin requests (Supabase, CDNs) are never intercepted. */
+/* v10 (Dec 4, 2026): bw-i18n.js gained the navPublishing key (the slim
+   Amazon-pattern header's departments row + apps grid) — bump per the
+   v2 rule so returning visitors fetch the fresh dictionary. */
 /* v9 (Dec 4, 2026): bw-site-style.css/js hardened (the Style panel's
    geometry is now also set inline by the JS) — the bump forces every
    returning browser to drop its cached subresources and fetch the
@@ -13,7 +16,7 @@
    (__help) and the navHelp/footerTelegram labels became Help and Support. */
 /* v7 (Nov 30, 2026): the Help page's rental-boards text no longer names
    childcare — the boards carry housing, jobs and internships only. */
-const CACHE = 'bw-shell-v9';
+const CACHE = 'bw-shell-v10';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
