@@ -15,7 +15,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/paul-en.jpg",
   "description": "A pre-teen boy on the planet Teraura. A stray dog named Chara. An alien invasion closing in — and a mind the invaders cannot take. Book One of the Teraura Saga, a grim sci-fi survival adventure.",
   "excerpt": "Book One of the Teraura Saga. An invasion, a resistance, and a young man whose mind the invaders cannot take.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "amazon",
@@ -36,6 +36,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-paul.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq4gzg7B7Fr4Qq7xL3VC3w"
    }
   ]
  },
@@ -55,7 +60,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/paul-de.jpg",
   "description": "Die deutsche Ausgabe von Paul of Teraura — Book One of the Teraura Saga. A boy, a dog named Chara, and an invasion closing in, in German translation.",
   "excerpt": "Paul of Teraura in German. Book One of the Teraura Saga.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
@@ -66,6 +71,11 @@
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dima-grossman/paul-von-teraura/ebook/product-dyqgey6.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14AdR95sX6Bner0bO13VC3x"
    }
   ]
  },
@@ -85,7 +95,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/paul-uk.jpg",
   "description": "Українське видання «Paul of Teraura» — Book One of the Teraura Saga. The full text also reads free on Booknet.",
   "excerpt": "Paul of Teraura in Ukrainian. Book One of the Teraura Saga.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "booknet",
@@ -101,6 +111,11 @@
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dima-grossman/%D0%BF%D0%BE%D0%BB-%D0%B7-%D1%82%D0%B5%D1%80%D0%B0%D1%83%D1%80%D0%B8/ebook/product-zmj7eky.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E9AT9Jd0cZaaK3hv3VC3y"
    }
   ]
  },
@@ -120,7 +135,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/paul-ru.jpg",
   "description": "Русское издание «Paul of Teraura» — Book One of the Teraura Saga, in Russian translation.",
   "excerpt": "Paul of Teraura in Russian. Book One of the Teraura Saga.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
@@ -131,6 +146,11 @@
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dima-grossman/%D0%BF%D0%BE%D0%BB-%D1%81-%D1%82%D0%B5%D1%80%D0%B0%D1%83%D1%80%D1%8B/ebook/product-8486drg.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/dRmcN5aNh0cZciSbO13VC3z"
    }
   ]
  },
@@ -150,12 +170,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/paul-fr.jpg",
   "description": "L'édition française de Paul of Teraura — Book One of the Teraura Saga, en traduction française.",
   "excerpt": "Paul of Teraura in French. Book One of the Teraura Saga.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dima-grossman/paul-de-teraura/ebook/product-e7v597d.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14AdR9bRl8JvaaK19n3VC3A"
    }
   ]
  },
@@ -176,7 +201,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/chekhov.jpg",
   "description": "Ten essential stories in Constance Garnett's classic translations, with an original introduction, a note before every story, a short life of Chekhov, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 1.",
   "excerpt": "Ten essential stories in Constance Garnett translations, with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "amazon",
@@ -197,6 +222,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-chekhov.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/aFadR96x1aRD3MmbO13VC3B"
    }
   ]
  },
@@ -217,7 +247,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/meditations.jpg",
   "description": "The complete twelve books in George Long's 1862 translation, with an original introduction, a note before each book, a short life of Marcus Aurelius, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 2.",
   "excerpt": "The twelve books in George Long 1862 translation, with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -233,6 +263,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://bw-reading.pages.dev/meditations/"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ3cvdZtgbX4Qq4lz3VC3C"
    }
   ]
  },
@@ -253,7 +288,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/tao.jpg",
   "description": "A bilingual Chinese–English edition: the traditional Chinese text with James Legge's 1891 translation on the same page, all 81 chapters, annotated by editor Dima Grossman. Blacksmith & Witches Classics, Volume 3.",
   "excerpt": "The eighty-one chapters in Chinese and English (James Legge, 1891), with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -264,6 +299,11 @@
     "kind": "lulu",
     "label": "Paperback on Lulu",
     "url": "https://www.lulu.com/shop/laozi-and-dima-grossman-and-james-legge/tao-te-ching-annotated/paperback/product-w46r94m.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq28r6x17Fr4Qq19n3VC3D"
    }
   ]
  },
@@ -284,7 +324,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/plato.jpg",
   "description": "The Apology, Crito, and Phaedo complete in Benjamin Jowett's classic 1871 translation, with an original introduction, a note before each dialogue, a short life of Socrates and Plato, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 4.",
   "excerpt": "Euthyphro, Apology, Crito and Phaedo in Benjamin Jowett translations, with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -300,6 +340,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://bw-reading.pages.dev/last-days-of-socrates/"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A00jcVpgbX3Mm7xL3VC3E"
    }
   ]
  },
@@ -320,7 +365,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/prince.jpg",
   "description": "The complete treatise in W. K. Marriott's classic 1908 translation, with an original introduction ('Backstage — A Working Musician Reads Machiavelli'), a note before every chapter, a short life of Machiavelli, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 5.",
   "excerpt": "The complete treatise in W. K. Marriott 1908 translation, with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -336,6 +381,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://bw-reading.pages.dev/the-prince/"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w4gzbRl8Jv6Yy7xL3VC3F"
    }
   ]
  },
@@ -356,7 +406,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/wells.jpg",
   "description": "Annotated edition — original introduction by Dima Grossman · a note at the head of every chapter · author life & chronology · reading guide. The complete 1895 novella — sixteen chapters and the Epilogue: a Victorian inventor rides his machine to the year 802,701 and finds humanity divided into the gentle Eloi and the underground Morlocks, then rides on toward the dying Earth under a swollen sun. The introduction, “The House He Built — A Working Musician Reads Wells”, reads the novella as the foundation stone of science fiction. Blacksmith & Witches Classics, Volume 6.",
   "excerpt": "The first time-travel story ever told — complete, annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -367,6 +417,11 @@
     "kind": "lulu",
     "label": "Lulu — Paperback",
     "url": "https://www.lulu.com/shop/h-g-wells-and-dima-grossman/the-time-machine-annotated/paperback/product-45g8ngd.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq8wPcVpgbXer07xL3VC3G"
    }
   ]
  },
@@ -387,7 +442,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/dostoevsky.jpg",
   "description": "Annotated edition — original introduction by Dima Grossman · a note at the head of every chapter · author life & chronology · reading guide. The complete 1864 novella — the Author's Note, all eleven chapters of Part I and all ten of Part II — in Constance Garnett's classic 1918 translation: a retired clerk in St Petersburg argues with himself, with reason, and with the reader, in the book that opened modern fiction. The introduction, “The Song Nobody Was Meant to Hear — A Working Musician Reads Dostoevsky”, starts from that voice. Blacksmith & Witches Classics, Volume 7.",
   "excerpt": "I am a sick man.... I am a spiteful man. The founding text of the modern psychological novel — complete, annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -398,6 +453,11 @@
     "kind": "lulu",
     "label": "Lulu — Paperback",
     "url": "https://www.lulu.com/shop/fyodor-dostoevsky-and-dima-grossman-and-constance-garnett/notes-from-underground-annotated/paperback/product-7kn89k4.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/dRm4gzg7BbVHbeO9FT3VC3H"
    }
   ]
  },
@@ -418,7 +478,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/verne.jpg",
   "description": "Annotated edition — original introduction by Dima Grossman · a note at the head of every chapter · author life & chronology · reading guide. The classic 1873 English translation by Mercier Lewis — stated plainly on the copyright page: the shortened Victorian version through which the English-speaking world first met Captain Nemo, the Nautilus, and Professor Aronnax's voyage under every ocean on Earth. The introduction, “The Organ at the Bottom of the Sea”, is about Nemo's music, his library, and his exile. Blacksmith & Witches Classics, Volume 8.",
   "excerpt": "The classic 1873 English translation by Mercier Lewis, with notes and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -429,6 +489,11 @@
     "kind": "lulu",
     "label": "Lulu — Paperback",
     "url": "https://www.lulu.com/shop/jules-verne-and-dima-grossman-and-mercier-lewis/twenty-thousand-leagues-under-the-seas-annotated/paperback/product-9548z6k.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI9AT6x1aRDciSdW93VC3I"
    }
   ]
  },
@@ -449,7 +514,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/gogol.jpg",
   "description": "Annotated edition — original introduction by Dima Grossman · a note before every story · author life & chronology · reading guide. All five Petersburg tales — The Overcoat, Nevsky Prospekt, The Nose, Diary of a Madman, and The Portrait — in Constance Garnett's classic translation (Revised and Enlarged Edition): a copying clerk saves kopeck by kopeck for one warm coat; a nose leaves its owner's face and takes on a life of its own; a minor official's diary slides, entry by entry, into madness. The introduction, “The One Warm Coat — A Working Musician Reads Gogol”, begins with the clerk. Blacksmith & Witches Classics, Volume 9.",
   "excerpt": "All five Petersburg tales in Constance Garnett's translation — Revised and Enlarged Edition.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -460,6 +525,11 @@
     "kind": "lulu",
     "label": "Lulu — Paperback",
     "url": "https://www.lulu.com/shop/nikolai-gogol-and-dima-grossman-and-constance-garnett/the-overcoat-and-other-stories-annotated/paperback/product-dyqdm5q.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B66oHf3x3pb2Iif0d3VC3J"
    }
   ]
  },
@@ -480,7 +550,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/nietzsche.jpg",
   "description": "The complete Zarathustra — the Prologue and all eighty discourses of the four parts — in Thomas Common's classic 1909 translation, with an original introduction ('The Book That Sings — A Working Musician Reads Zarathustra'), a note before the Prologue and each part, a short life of Nietzsche with chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 10.",
   "excerpt": "The complete Zarathustra in Thomas Common's classic translation, annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -496,6 +566,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-nietzsche.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe14naNhcZL96GaJX3VC3K"
    }
   ]
  },
@@ -516,7 +591,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/dickinson.jpg",
   "description": "130 poems from the first editions of 1890, 1891 and 1896, in the first editions' own order — Life, Love, Nature, Time and Eternity — printed in the first editions' regularised texts, and saying so plainly. With an original introduction ('The Room and the Drawer — A Working Musician Reads Dickinson'), a note on the texts, a note before each section, a short life of the poet with chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 11.",
   "excerpt": "Hope is the thing with feathers — 130 poems from the first editions of the 1890s, annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -532,6 +607,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-dickinson.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY3cv2gLbVHciS3hv3VC3L"
    }
   ]
  },
@@ -552,7 +632,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/gorky.jpg",
   "description": "The complete play in four acts — the Moscow Art Theatre's 1902 triumph — in Jenny Covan's classic 1922 translation: seventeen lodgers at the bottom of the world, the old pilgrim Luka with a comforting lie for every sufferer, and Satine, who answers him with the truth. With an original introduction ('The Orchestra in the Cellar — A Working Musician Reads Gorky'), a note on the text and the translation, a note before each act, a short life of Gorky with chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 12.",
   "excerpt": "Seventeen lodgers at the bottom of the world, Luka's comforting lies and Satine's truth — annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -568,6 +648,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-gorky.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x214n9Jde3P6Yy4lz3VC3M"
    }
   ]
  },
@@ -588,7 +673,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/mozart.jpg",
   "description": "Forty-nine letters, 1769–1791, spanning Mozart's whole life, in Lady Wallace's classic 1865 translation (from Nohl's collection): the boy wonder's Italian tours, Mannheim and first love, Paris and his mother's death, the Idomeneo winter, the walk-out from the Archbishop of Salzburg's service, Figaro and Don Giovanni in triumph, and the begging letters to Puchberg — money, patrons, deadlines and singers fitted with arias 'as accurately as a well-made coat'. With an original introduction ('Backstage Talk'), a note on the texts, a note before each of the six periods, a short life of Mozart with chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 13.",
   "excerpt": "Forty-nine letters across a life — the boy wonder, the lover, the rebel who walked out of Salzburg — annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -604,6 +689,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-mozart.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oUeVd4oT9NzaaK6tH3VC3N"
    }
   ]
  },
@@ -624,7 +714,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/beethoven.jpg",
   "description": "Fifty-five letters, 1783–1827, spanning Beethoven's whole life, in Lady Wallace's classic 1866 translation (from Nohl's collection): the Bonn boyhood, the secret of the deafness confessed at last in 1801, the Heiligenstadt Testament complete — the farewell he wrote and declined, 'Art alone deterred me' — the heroic years, the annuity fight, the five-year guardianship war for his nephew Karl, the Missa Solemnis and the Ninth Symphony, and the last dictated letters and codicil of March 1827. With an original introduction ('Writing Through Silence'), a note on the texts, a note before each of the six periods, a short life of Beethoven with chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 14.",
   "excerpt": "Fifty-five letters across a life — the deafness confessed, the Heiligenstadt Testament, the Ninth Symphony — annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -640,6 +730,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-beethoven.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU6oHcVp6BnaaKg4h3VC3O"
    }
   ]
  },
@@ -660,7 +755,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/bach.jpg",
   "description": "Forkel's biography of Bach (1802) complete — the Preface and all eleven chapters — in Charles Sanford Terry's classic 1920 translation: the first life of Bach ever published as a book, built from years of questioning Bach's own sons, Carl Philipp Emanuel and Wilhelm Friedemann — how he played, how he fingered, how he taught, what he demanded of a pupil. The Thuringian clan of musicians; the career from Eisenach and Ohrdruf to Cöthen, Leipzig and Potsdam; Bach the clavier player, organist, composer and teacher; the catalogue of the works as the world knew them in 1802; and the famous closing judgement — 'the greatest orator-poet that ever addressed the world in the language of music'. With an original introduction ('To Save Bach from Oblivion'), a note on the text and the translation, a short life of Bach with chronology, a note before each chapter, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 15.",
   "excerpt": "The first Bach biography (1802), built from the testimony of Bach's own sons to save him from oblivion — annotated by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -676,6 +771,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-bach.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A5kDcVp5xjbeO2dr3VC3P"
    }
   ]
  },
@@ -852,7 +952,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/republic.jpg",
   "description": "The complete Republic in ten books — 118,322 words — in Benjamin Jowett's classic 1871 translation, with an original introduction, a note before each book, a short life of Plato and Socrates, a glossary of the Greek terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 16.",
   "excerpt": "The complete Republic in ten books — Jowett's classic translation, the cave, the philosopher-king, and a note before each book by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -868,6 +968,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-republic.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu28r5sX6Bn96Gf0d3VC3Q"
    }
   ]
  },
@@ -888,7 +993,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/michelangelo.jpg",
   "description": "Vasari's Life of Michelangelo complete in Gaston de Vere's translation — the David, the Pietà, the Sistine ceiling, the Last Judgment, the dome of St Peter's — with the complete sonnets in Symonds's 1878 translation, thirty-four letters (1496–1563) from Carden's 1913 record, twelve plates of the works, and an introduction, chronology, plate notes and reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 35.",
   "excerpt": "Vasari's Life complete, the sonnets complete, and thirty-four letters — the David from a ruined block, the ceiling, the dome, with twelve plates of the works.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -904,6 +1009,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-michelangelo.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/aFacN55sX2l7beOg4h3VC3R"
    }
   ]
  },
@@ -924,7 +1034,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/aristotle-ethics.jpg",
   "description": "The complete Nicomachean Ethics in ten books — 91,147 words, 116 chapters — in F. H. Peters's classic 1881 translation, with an original introduction, a note before each book, a short life of Aristotle, a glossary of the Greek terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 17.",
   "excerpt": "The complete Ethics in ten books — Peters's classic translation, habit and the mean, practical wisdom, friendship, and a note before each book by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -940,6 +1050,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-aristotle.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu6oH2gL9Nz5Uu19n3VC3S"
    }
   ]
  },
@@ -960,7 +1075,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/mill-on-liberty.jpg",
   "description": "Mill's On Liberty complete in five chapters — 47,724 words, with his dedication, epigraph, and his own footnotes — the classic statement of the harm principle and the defence of free thought and individuality, with an original introduction, a note before each chapter, a short life of Mill, a glossary of his terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 18.",
   "excerpt": "Mill's classic essay on the freedom of thought, discussion, and individuality — complete in five chapters, with the harm principle, a note before each chapter, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -976,6 +1091,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-mill.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM4gz6x18Jver0bO13VC3T"
    }
   ]
  },
@@ -996,7 +1116,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/locke-second-treatise.jpg",
   "description": "Locke's Second Treatise of Government complete — his Preface and all nineteen chapters, 55,332 words, §1–§243 — the state of nature, property by labour, consent, the bounded legislative, and the dissolution of government, with an original introduction, a note before each chapter, a short life of Locke, a glossary of his terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 19.",
   "excerpt": "Locke's founding essay on government by consent — complete, Preface and nineteen chapters (§1–§243), with a note before each chapter, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1012,6 +1132,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-locke.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY28r3kP7Fr5Uu8BP3VC3U"
    }
   ]
  },
@@ -1032,7 +1157,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/rousseau-social-contract.jpg",
   "description": "Rousseau's Social Contract complete — his Foreword and all four Books, forty-eight chapters, 44,651 words, with his own forty-seven footnotes — in G. D. H. Cole's classic 1913 translation: the social compact, the general will, sovereignty inalienable and indivisible, government as a commission, and civil religion, with an original introduction, a note before each Book, a short life of Rousseau, a glossary of his terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 20.",
   "excerpt": "Rousseau's founding essay on the general will — complete, Foreword and four Books (48 chapters) in Cole's 1913 translation, with a note before each Book, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1048,6 +1173,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-rousseau.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJeeVdg7B7Fr5Uu2dr3VC3V"
    }
   ]
  },
@@ -1068,7 +1198,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/kant-groundwork.jpg",
   "description": "Kant's Groundwork complete — his Preface and all three Sections, 30,718 words, with his own eighteen footnotes — in Thomas Kingsmill Abbott's classic 1873 translation: the good will, duty against inclination, the categorical imperative, humanity as an end in itself, autonomy against heteronomy, and the kingdom of ends, with an original introduction, a note before the Preface and each Section, a short life of Kant, a glossary of his terms, and a reading guide by editor Dima Grossman. Blacksmith & Witches Classics, Volume 21.",
   "excerpt": "Kant's founding treatise of modern moral philosophy — complete, Preface and three Sections in Abbott's 1873 translation, with a note before the Preface and each Section, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1084,6 +1214,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-kant.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28EfZh2gL8Jver07xL3VC3W"
    }
   ]
  },
@@ -1104,7 +1239,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/descartes-meditations.jpg",
   "description": "Descartes's Meditations complete — his Letter of Dedication, Preface to the Reader, and Synopsis with all six Meditations, 30,128 words, under his own headings and with the 1901 edition's paragraph numbers — in John Veitch's classic translation (1853; reprinted 1901): methodical doubt, the dreaming argument, the malignant demon, the cogito — I am, I exist — the piece of wax, God's existence twice argued, and the real distinction of mind and body, with an original introduction, a note before each of the nine pieces, a short life of Descartes, a glossary of his terms, and a reading guide by editor Dima Grossman. The seventh volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, and Kant. Blacksmith & Witches Classics, Volume 22.",
   "excerpt": "The cogito, complete: Descartes's Dedication, Preface, Synopsis and all six Meditations in John Veitch's translation — I am, I exist.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1120,6 +1255,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-descartes.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq8wP8F9bVHer0g4h3VC3X"
    }
   ]
  },
@@ -1140,7 +1280,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hobbes-leviathan.jpg",
   "description": "Hobbes's Leviathan, Parts I–II complete — his Introduction and thirty-one chapters, Of Man and Of Common-Wealth, 104,740 words, in his own spelling and with his marginal subject-headings — from the text of the first edition (1651): sense, imagination, speech, reason, and the passions; the state of nature and the war of every man against every man; the laws of nature, covenant, and the generation of the commonwealth — sovereignty, civil law, crimes, punishments, and the office of the sovereign — with an original introduction, a note before the Introduction, each Part, and each chapter, a short life of Hobbes, a glossary of his terms, and a reading guide by editor Dima Grossman. Parts III–IV are not reprinted; the scope is stated openly in the book. The eighth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, and Descartes. Blacksmith & Witches Classics, Volume 23.",
   "excerpt": "The state of nature and the way out: Hobbes's Introduction and Parts I–II complete — Of Man and Of Common-Wealth, thirty-one chapters.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1156,6 +1296,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-hobbes.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x200j8F9gbX5UudW93VC3Y"
    }
   ]
  },
@@ -1176,7 +1321,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hume-enquiry.jpg",
   "description": "Hume's Enquiry complete — all twelve Sections, 53,610 words, in his final text of 1777, with his own thirty-four footnotes and the standard paragraph numbering: impressions and ideas, the association of ideas, the sceptical doubts concerning cause and effect and their solution in custom, the idea of necessary connexion, liberty and necessity, the reason of animals, miracles, and the mitigated scepticism of the close — with an original introduction, a note before each Section, a short life of Hume, a glossary of his terms, and a reading guide by editor Dima Grossman. The ninth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, and Hobbes. Blacksmith & Witches Classics, Volume 24.",
   "excerpt": "Why do we believe the future will resemble the past? Hume's Enquiry complete — all twelve Sections, his own thirty-four footnotes, the standard paragraph numbering.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1192,6 +1337,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-hume.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E5kD1cH6BndmWdW93VC3Z"
    }
   ]
  },
@@ -1212,7 +1362,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/bentham-principles.jpg",
   "description": "Bentham's Introduction to the Principles of Morals and Legislation complete — the Preface and all seventeen chapters, 141,894 words, in the text of the second edition of 1823, with his own three hundred and sixty-three footnotes: the principle of utility and the greatest happiness principle, the principles adverse to utility, the four sanctions, the felicific calculus, the catalogues of pleasures, pains, and motives, circumstances influencing sensibility, intentionality and consciousness, dispositions, the consequences of a mischievous act, the cases unmeet for punishment, the proportion between punishments and offences, the properties of punishment, the division of offences, and the limits of the penal branch of jurisprudence — with an original introduction, a note before the Preface and each chapter, a short life of Bentham, a glossary of his terms, and a reading guide by editor Dima Grossman. The tenth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, Hobbes, and Hume. Blacksmith & Witches Classics, Volume 25.",
   "excerpt": "Bentham's Principles of Morals and Legislation complete — the Preface and all seventeen chapters in the text of 1823, with his own three hundred and sixty-three footnotes, a note before the Preface and each chapter, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1228,6 +1378,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-bentham.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY4gzbRl3pb3Mm4lz3VC40"
    }
   ]
  },
@@ -1248,7 +1403,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/montesquieu-spirit-of-laws.jpg",
   "description": "Montesquieu's Spirit of the Laws in its theoretical core — a selection, stated openly: the Author's Preface and Books I–VIII complete, Book XI complete, and Book XIX complete, 67,381 words with the author's own notes, in Thomas Nugent's translation of 1750: the nature and principle of republic, monarchy, and despotism; virtue, honour, and fear; the corruption of principles; political liberty and the constitution of England, with the separation of the legislative, executive, and judicial powers; and the general spirit, morals, and customs of a nation — with an original introduction, a note before the Preface and each book, a short life of Montesquieu, a glossary of his terms, and a reading guide by editor Dima Grossman. The eleventh volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, and Bentham. Blacksmith & Witches Classics, Volume 26.",
   "excerpt": "Montesquieu's Spirit of the Laws in its theoretical core — the Author's Preface, Books I–VIII, Book XI, and Book XIX complete in Nugent's translation of 1750, with the author's own notes, a note before the Preface and each book, a glossary, and a reading guide by Dima Grossman. A selection, stated openly.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1264,6 +1419,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-montesquieu.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq14ndZt8JvaaK4lz3VC41"
    }
   ]
  },
@@ -1284,7 +1444,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/seneca-letters.jpg",
   "description": "Seneca's Letters to Lucilius in a selection stated openly — forty of the 124 letters, each complete, 64,936 words, in Richard Mott Gummere's translation of 1917–1925: on saving time, on crowds, on true and false friendship, on the terrors of death, on old age, on master and slave, on the shortness of life, on grief, on liberal and vocational studies, on style as a mirror of character, and the correspondence's last letter, on the true good as attained by reason — with an original introduction, a short note before each letter, a short life of Seneca, a glossary of Stoic terms, and a reading guide by editor Dima Grossman. The twelfth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, Bentham, and Montesquieu. Blacksmith & Witches Classics, Volume 27.",
   "excerpt": "Seneca's Letters to Lucilius in a selection stated openly — forty of the 124 letters, each complete, in Gummere's translation, with a short note before each letter, a glossary of Stoic terms, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1300,6 +1460,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-seneca.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00wdR9bRl3pber04lz3VC42"
    }
   ]
  },
@@ -1320,7 +1485,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/epictetus-handbook-discourses.jpg",
   "description": "Epictetus's Enchiridion complete — all fifty-three chapters — with a selection of the Discourses stated openly: twenty-four of the ninety-five surviving chapters, each complete and uncut, in P. E. Matheson's translation of 1916, with Arrian's Prologue: on things in our power, on progress, on contentment, on constancy, on the struggle against impressions, on the names we bear, on adornment, and the great chapter on freedom — with an original introduction, a note on the text naming the selection, a short life of Epictetus, a glossary of Stoic terms, and a reading guide by editor Dima Grossman. The thirteenth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, Bentham, Montesquieu, and Seneca. Blacksmith & Witches Classics, Volume 28.",
   "excerpt": "Epictetus's Enchiridion complete — all fifty-three chapters — with twenty-four chapters of the Discourses, each complete, in Matheson's translation, with a note before the Enchiridion and each book group, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1336,6 +1501,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-epictetus.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28EfZhbRl3pbfv4g4h3VC43"
    }
   ]
  },
@@ -1356,7 +1526,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/xenophon-memorabilia.jpg",
   "description": "Xenophon's Memorabilia complete — all four books, thirty-nine chapters, 58,402 words — the Recollections of Socrates by the soldier who knew him: the defence against the charges of impiety and corrupting the young, the argument from design, self-control as the foundation of virtue, the Choice of Heracles, on the worth and choosing of friends, the would-be general and the would-be statesman, the examination of Euthydemus, and the last days of Socrates — in H. G. Dakyns's translation of 1897, with an original introduction, a note on the text, a short life of Xenophon, a glossary of Socratic terms, and a reading guide by editor Dima Grossman. The fourteenth volume of the philosophy shelf, after Plato, Aristotle, Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, Bentham, Montesquieu, Seneca, and Epictetus. Blacksmith & Witches Classics, Volume 29.",
   "excerpt": "Xenophon's Memorabilia complete — all four books, thirty-nine chapters — the Recollections of Socrates by the soldier who knew him, in Dakyns's translation, with a note before each book, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1372,6 +1542,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-xenophon.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28EcN5aNhcZLer03hv3VC44"
    }
   ]
  },
@@ -1392,7 +1567,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/aristotle-politics.jpg",
   "description": "Aristotle's Politics complete — all eight books, one hundred and three chapters, 87,707 words — the founding work of political science: the city by nature and man the political animal, the household and the doctrine of natural slavery, the answer to Plato's Republic, the citizen and the classification of constitutions, the middle class and the best state possible, the anatomy of revolution, and the best state with its education for leisure — in Benjamin Jowett's translation (Clarendon Press, 1885; revised 1908), with an original introduction, a note on the text, a short life of Aristotle, a glossary of political terms, and a reading guide by editor Dima Grossman. The fifteenth volume of the philosophy shelf, after Plato, Aristotle (the Ethics), Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, Bentham, Montesquieu, Seneca, Epictetus, and Xenophon. Blacksmith & Witches Classics, Volume 30.",
   "excerpt": "Aristotle's Politics complete — all eight books, one hundred and three chapters — the founding work of political science, in Jowett's translation, with a note before each book, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1408,6 +1583,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-aristotle-politics.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq7sL4oTcZL3Mm9FT3VC45"
    }
   ]
  },
@@ -1428,7 +1608,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/diogenes-laertius-lives.jpg",
   "description": "A selection, stated openly — eight lives complete and uncut from Diogenes Laërtius's Lives of the Eminent Philosophers, 82,400 words: Thales, Socrates, Plato, Aristotle, Diogenes of Sinope, Zeno of Citium, Pyrrho, and Epicurus, with Epicurus's three letters and Principal Doctrines entire — the gossip, the doctrines, the wills, and the last words of Greek philosophy, in R. D. Hicks's Loeb translation of 1925, with an original introduction, a note on the text, a short life of Diogenes Laërtius, a glossary, and a reading guide by editor Dima Grossman. The sixteenth volume of the philosophy shelf, after Plato, Aristotle (Ethics), Mill, Locke, Rousseau, Kant, Descartes, Hobbes, Hume, Bentham, Montesquieu, Seneca, Epictetus, Xenophon, and Aristotle (Politics). Blacksmith & Witches Classics, Volume 31.",
   "excerpt": "The ancient world's biographer of philosophy — eight lives complete and uncut: Thales, Socrates, Plato, Aristotle, Diogenes the Cynic, Zeno, Pyrrho, and Epicurus, in Hicks's Loeb translation, with a note before each life, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1444,6 +1624,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-diogenes.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu14n6x17Fr3MmaJX3VC46"
    }
   ]
  },
@@ -1464,7 +1649,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/caesar-gallic-war.jpg",
   "description": "The conqueror's own account of the conquest of Gaul (58–50 BC), complete in eight books — 403 chapters, some 84,000 words — in H. J. Edwards's translation (Loeb, 1917): the Helvetii and Ariovistus, the Belgae and the Sambre, the Veneti sea-fight, the Rhine bridge, two descents on Britain, the ethnography of Gauls, Germans and Britons, and Vercingetorix's revolt ending at Alesia. Books I–VII by Caesar; Book VIII by his officer Aulus Hirtius, printed openly as his, ending mid-sentence as transmitted. With an introduction, a note on the text, a life of Caesar, a note before each book, a glossary and a reading guide by Dima Grossman. Volume 32 opens the Roman shelf — history, after the philosophy shelf.",
   "excerpt": "“Gaul is a whole divided into three parts” — the conqueror's own account of the conquest of Gaul, complete in eight books (the eighth by his officer Aulus Hirtius, printed openly as his), in H. J. Edwards's 1917 Loeb translation, with a note before each book, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1480,6 +1665,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-caesar.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI7sL7B58JvbeObO13VC47"
    }
   ]
  },
@@ -1500,7 +1690,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/mill-utilitarianism.jpg",
   "description": "The greatest-happiness principle stated by its author — Mill's Utilitarianism complete in five chapters: what utilitarianism is, with the answer to the charge that it is a doctrine worthy only of swine (pleasures differ in quality, the competent judges decide, and it is better to be Socrates dissatisfied than a fool satisfied); the ultimate sanction of the principle of utility, in conscience and in the desire for unity with our fellow creatures; the sort of proof the principle admits — the sole evidence that anything is desirable is that people do actually desire it; and the connexion between justice and utility, justice rebuilt as utility's strongest branch. In the text of the seventh edition (1879), with Mill's own four footnotes. With an introduction, a note on the text, a short life of Mill with chronology, a note before each chapter, a glossary and a reading guide by Dima Grossman. This volume is the companion to On Liberty (Volume 18) and closes the Expansion-2 run. Blacksmith & Witches Classics, Volume 36.",
   "excerpt": "“It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.” — Mill's Utilitarianism complete in five chapters, with his own four footnotes, an introduction, a note before each chapter, a short life, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1516,6 +1706,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-mill-utilitarianism.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14AcN52gLbVH6Yy4lz3VD00"
    }
   ]
  },
@@ -1536,7 +1731,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/suetonius-twelve-caesars.jpg",
   "description": "The emperors of Rome as their own secretary filed them — Suetonius, Hadrian's ab epistulis, with the palace archive open before him. All twelve lives complete — 541 chapters, some 124,000 words — in J. C. Rolfe's translation (Loeb, Vol. I 1913, Vol. II 1914): the deified Julius, the deified Augustus (his letters, his will, his deathbed), Tiberius on Capri, Gaius (Caligula), the deified Claudius, Nero, Galba, Otho, Vitellius, the deified Vespasian, the deified Titus, and Domitian — documents and gossip side by side, rumour marked as rumour. The transmitted lacuna at the head of the Julius is stated openly and left unfilled. With an introduction, a note on the text, a life of Suetonius, a note before each life, a glossary and a reading guide by Dima Grossman. Volume 33 is the second volume of the Roman shelf opened by Caesar's Gallic War (Volume 32).",
   "excerpt": "“Since well I've played my part, all clap your hands” — Augustus's deathbed, in the dossier of the twelve Caesars filed by their own secretary: all twelve lives complete, in J. C. Rolfe's Loeb translation (1913–14), with a note before each life, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1552,6 +1747,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-suetonius.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2bJ18F90cZ5UuaJX3VD01"
    }
   ]
  },
@@ -1572,7 +1772,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/tacitus-annals.jpg",
   "description": "The senatorial prosecution of the first imperial house — Tacitus, consul and proconsul, writing the emperors he served under as an indictment, with the senate itself in the dock beside them. The Annals as transmitted — Books I–VI and XI–XVI, 721 chapters, some 158,000 words — in A. J. Church and W. J. Brodribb's translation (Macmillan, 1876): Augustus's death and Tiberius's accession, the mutinies and Germanicus, the treason trials, Sejanus, Tiberius on Capri and the five-period obituary, Messalina's fall, Agrippina and the poisoning of Claudius, Nero, the fire of Rome, Seneca's death, and Thrasea Paetus, where the text breaks off. The losses of the tradition are stated openly and nowhere filled: Books VII–X lost entire, Book V mutilated, Book XI opening mid-sentence, Book XVI breaking off mid-sentence. With an introduction, a note on the text, a life of Tacitus, a note before each book, a glossary and a reading guide by Dima Grossman. Volume 34 closes the Roman shelf opened by Caesar's Gallic War (Volume 32) and Suetonius's Twelve Caesars (Volume 33).",
   "excerpt": "“Without either bitterness or partiality” — Tacitus's promise, and the coldest history ever written: the Annals as transmitted — Tiberius, Germanicus, Sejanus, Nero — in Church & Brodribb's translation (Macmillan, 1876), with a note before each book, a glossary, and a reading guide by Dima Grossman.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "lulu",
@@ -1588,6 +1788,11 @@
     "kind": "reading-room",
     "label": "Read a free sample — Reading Room",
     "url": "https://home.blacksmithandwitches.com/reading-room-tacitus.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w3cv4oT3pb96G8BP3VD02"
    }
   ]
  },
@@ -1682,7 +1887,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo1-en.jpg",
   "description": "Hugo the Hedgehog sets out along the forest path to visit Auntie Hazel — a gentle picture-book adventure about courage, asking for help, and finding the way home. For young readers ages 4–7.",
   "excerpt": "Hugo the Hedgehog sets out along the forest path to visit Auntie Hazel — a gentle picture-book adventure about courage, asking for help, and finding the way home. For young readers ages 4–7.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
@@ -1693,6 +1898,11 @@
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dmitri-grossman/hugo-the-hedgehog-and-the-forest-path/ebook/product-yv6jrrd.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe14n3kP9Nz0Aa2dr3VD03"
    }
   ]
  },
@@ -1712,12 +1922,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo1-de.jpg",
   "description": "Hugo der Igel macht sich auf den Waldweg, um Tante Hazel zu besuchen — ein sanftes Bilderbuch-Abenteuer über Mut, darum, um Hilfe zu bitten, und den Weg nach Hause zu finden. Für junge Leser von 4 bis 7 Jahren.",
   "excerpt": "Hugo der Igel macht sich auf den Waldweg, um Tante Hazel zu besuchen — ein sanftes Bilderbuch-Abenteuer über Mut, darum, um Hilfe zu bitten, und den Weg nach Hause zu finden. Für junge Leser von 4 bis 7 Jahren.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/ebook/hugo-der-igel-und-der-waldweg"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY3cv1cHf7TbeO8BP3VD04"
    }
   ]
  },
@@ -1737,12 +1952,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo1-uk.jpg",
   "description": "Їжачок Х'юго вирушає лісовою стежкою в гості до тітоньки Гейзел — добра книжка-картинка про сміливість, про те, як попросити про допомогу, і як знайти дорогу додому. Для юних читачів 4–7 років.",
   "excerpt": "Їжачок Х'юго вирушає лісовою стежкою в гості до тітоньки Гейзел — добра книжка-картинка про сміливість, про те, як попросити про допомогу, і як знайти дорогу додому. Для юних читачів 4–7 років.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/search?query=1990000138645"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A8wP6x14tfciS6tH3VD05"
    }
   ]
  },
@@ -1762,12 +1982,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo1-ru.jpg",
   "description": "Ёжик Хьюго отправляется по лесной тропинке в гости к тёте Хейзел — трогательная книжка-картинка о смелости, о том, как попросить о помощи и найти дорогу домой. Для юных читателей 4–7 лет.",
   "excerpt": "Ёжик Хьюго отправляется по лесной тропинке в гости к тёте Хейзел — трогательная книжка-картинка о смелости, о том, как попросить о помощи и найти дорогу домой. Для юных читателей 4–7 лет.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/search?query=1990000138676"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B6cN58F9aRDciS6tH3VD06"
    }
   ]
  },
@@ -1787,12 +2012,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo1-fr.jpg",
   "description": "Hugo le hérisson part sur le sentier de la forêt pour rendre visite à Tante Hazel — une douce aventure sur le courage, demander de l'aide et retrouver le chemin de la maison. Pour les jeunes lecteurs de 4 à 7 ans.",
   "excerpt": "Hugo le hérisson part sur le sentier de la forêt pour rendre visite à Tante Hazel — une douce aventure sur le courage, demander de l'aide et retrouver le chemin de la maison. Pour les jeunes lecteurs de 4 à 7 ans.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/ebook/hugo-le-herisson-et-le-sentier-de-la-foret"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A4gz4oT2l7ciSbO13VD07"
    }
   ]
  },
@@ -1812,7 +2042,7 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo2-en.jpg",
   "description": "When Auntie Hazel breaks her ankle and cannot walk, little Hugo races all the way to the Animal Hospital in town to bring her help. A gentle sequel about caring for someone you love — for young readers ages 4–7.",
   "excerpt": "When Auntie Hazel breaks her ankle and cannot walk, little Hugo races all the way to the Animal Hospital in town to bring her help. A gentle sequel about caring for someone you love — for young readers ages 4–7.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
@@ -1823,6 +2053,11 @@
     "kind": "lulu",
     "label": "Buy on Lulu",
     "url": "https://www.lulu.com/shop/dmitri-grossman/hugo-the-hedgehog-and-the-race-to-the-animal-hospital/ebook/product-nvegr5z.html"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZudR91cH7Frgz8f0d3VD08"
    }
   ]
  },
@@ -1842,12 +2077,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo2-de.jpg",
   "description": "Als Tante Hazel sich den Knöchel bricht und nicht mehr laufen kann, eilt der kleine Hugo zur Tierklinik in der Stadt, um Hilfe zu holen. Eine sanfte Fortsetzung über Fürsorge — für junge Leser von 4 bis 7 Jahren.",
   "excerpt": "Als Tante Hazel sich den Knöchel bricht und nicht mehr laufen kann, eilt der kleine Hugo zur Tierklinik in der Stadt, um Hilfe zu holen. Eine sanfte Fortsetzung über Fürsorge — für junge Leser von 4 bis 7 Jahren.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/ebook/hugo-der-igel-und-der-wettlauf-zur-tierklinik"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNibJ1aNh1h31Ee6tH3VD09"
    }
   ]
  },
@@ -1867,12 +2107,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo2-uk.jpg",
   "description": "Коли тітонька Гейзел ламає щиколотку й не може ходити, маленький Х'юго мчить до лікарні для тварин у місті, щоб привести допомогу. Добре продовження про турботу — для юних читачів 4–7 років.",
   "excerpt": "Коли тітонька Гейзел ламає щиколотку й не може ходити, маленький Х'юго мчить до лікарні для тварин у місті, щоб привести допомогу. Добре продовження про турботу — для юних читачів 4–7 років.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/search?query=1990000138959"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY00jcVp0cZer0cS53VD0a"
    }
   ]
  },
@@ -1892,12 +2137,17 @@
   "cover": "https://keplers-catalogue.vercel.app/covers/hugo2-ru.jpg",
   "description": "Когда тётя Хейзел ломает лодыжку и не может ходить, маленький Хьюго мчится в больницу для животных в городе, чтобы привести помощь. Доброе продолжение о заботе — для юных читателей 4–7 лет.",
   "excerpt": "Когда тётя Хейзел ломает лодыжку и не может ходить, маленький Хьюго мчится в больницу для животных в городе, чтобы привести помощь. Доброе продолжение о заботе — для юных читателей 4–7 лет.",
-  "basket_eligible": false,
+  "basket_eligible": true,
   "doors": [
    {
     "kind": "kobo",
     "label": "Buy on Kobo",
     "url": "https://www.kobo.com/ca/en/search?query=1990000138997"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY28r9Jde3P82CcS53VD0b"
    }
   ]
  },
