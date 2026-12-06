@@ -5111,6 +5111,31 @@
   ]
  },
  {
+  "id": 181,
+  "slug": "the-time-machine-audiobook",
+  "title": "The Time Machine — Audiobook",
+  "creator": "H. G. Wells",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 6 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/wells.jpg",
+  "description": "The complete audiobook of H. G. Wells’ The Time Machine, narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 6). All sixteen chapters and the Epilogue, read in a single voice — total runtime 3 hours 20 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM7sL3kPf7Tfv4g4h3VD0c"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",

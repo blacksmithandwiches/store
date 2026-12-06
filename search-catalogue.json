@@ -2634,5 +2634,20 @@
   "cover": null,
   "url": "https://buy.stripe.com/bJebJ108D6Bngz8aJX3VC21",
   "badge": "Blacksmith & Witches Services - The Author's Start"
+ },
+ {
+  "id": 181,
+  "title": "The Time Machine — Audiobook",
+  "creator": "H. G. Wells",
+  "category": "books",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "excerpt": "",
+  "description": "The complete audiobook of H. G. Wells’ The Time Machine, narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 6). All sixteen chapters and the Epilogue, read in a single voice — total runtime 3 hours 20 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "cover": "https://keplers-catalogue.vercel.app/covers/wells.jpg",
+  "url": "https://buy.stripe.com/4gM7sL3kPf7Tfv4g4h3VD0c",
+  "badge": "Blacksmith & Witches Classics - Volume 6 (Audiobook)"
  }
 ]
