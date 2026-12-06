@@ -94,7 +94,7 @@
   var products = [];
   function money(n) { return '$' + Number(n).toFixed(2); }
   function subtotalText(n, total) {
-    return 'Subtotal (' + n + (n === 1 ? ' item' : ' items') + '): <strong>' + money(total) + '</strong>';
+    return 'Subtotal (' + n + (n === 1 ? ' item' : ' items') + '): <strong>' + money(total) + ' CAD</strong>';
   }
   function render() {
     var ids = window.bwBasket.get();
@@ -117,7 +117,7 @@
       var row = document.createElement('div'); row.className = 'item';
       row.innerHTML = (p.cover ? '<img src="' + p.cover + '" alt="">' : '') +
         '<div><div class="t"></div><div class="c"></div></div>' +
-        '<div class="p">' + money(p.price) + '</div>';
+        '<div class="p">' + money(p.price) + ' CAD</div>';
       row.querySelector('.t').textContent = p.title;
       row.querySelector('.c').textContent = 'by ' + p.creator + ' · ' + (Array.isArray(p.formats) ? p.formats.join(' • ') : '');
       var del = document.createElement('button'); del.className = 'del'; del.type = 'button'; del.textContent = 'Delete';
