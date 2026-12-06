@@ -80,6 +80,17 @@
   .tile .row{margin-top:auto;padding-top:8px;display:flex;align-items:center;justify-content:space-between}
   .tile .go{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.72rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--teal)}
 
+  /* --- Cart wiring (Dec 6, 2026) — the bookstore carries the same cart as
+         the front page: basket.js drives the header doors' counts and the
+         full-cart icon state (its injected rule fills svg.lucide-shopping-cart
+         under a.bw-cart-full), and each cart-eligible tile carries its own
+         Add to Cart button under the tile's door link. --- */
+  .tile>a.tile-door{display:flex;flex-direction:column;flex:1;text-decoration:none;color:var(--ink)}
+  [data-bw-basket-count]{font-weight:700;color:#FFD500}
+  .bw-basket-door svg{color:#FFD500}
+  .bw-addcart{margin:0 12px 12px;background:#FFD500;color:#0A2458;border:none;border-radius:999px;padding:9px 14px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:.78rem;font-weight:700;letter-spacing:.04em;cursor:pointer;box-shadow:0 1px 2px rgba(17,24,39,.08)}
+  .bw-addcart:hover{background:#E6BF00}
+
   /* --- House header (the main page's header system, Nov 28, 2026) --- */
   .bw-head{background:#005BBB;color:#FFFFFF;position:sticky;top:0;z-index:60;box-shadow:0 2px 10px rgba(13,46,44,.35)}
   .bw-head a{color:#FFFFFF;text-decoration:none}
@@ -211,9 +222,9 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
              (Sun Dec 6, 2026) lands the basket itself and switches this
              door on by removing the inline style and setting the real
              basket href. No header rework then. -->
-        <a href="#" data-bw-basket-slot="band" style="display:none" class="bw-basket-door" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#FFD500" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg>
-          <span data-i18n="navBasket">Cart</span>
+        <a href="basket.html" data-bw-basket-slot="band" class="bw-basket-door">
+          <svg class="lucide-shopping-cart" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#FFD500" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg>
+          <span data-i18n="navBasket">Cart</span><span data-bw-basket-count></span>
         </a>
         <div id="bwAppsWrap" class="bw-apps-wrap">
           <button type="button" id="bwAppsBtn" class="bw-apps-btn" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
@@ -233,7 +244,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <!-- BASKET SLOT (apps grid) — dormant like the band slot:
                Sunday's One Store build removes style="display:none"
                and sets the real basket href. -->
-          <a class="bw-apps-tile" href="#" data-bw-basket-slot="apps" style="display:none" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg><span data-i18n="navBasket">Cart</span></a>
+          <a class="bw-apps-tile" href="basket.html" data-bw-basket-slot="apps"><svg class="lucide-shopping-cart" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg><span data-i18n="navBasket">Cart</span><span data-bw-basket-count></span></a>
           <a class="bw-apps-tile" href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg><span data-i18n="navMusic">Music</span></a>
           <a class="bw-apps-tile" href="https://blacksmithandwitches.com/help.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4"/><path d="m5.2 5.2 3.9 3.9M14.9 14.9l3.9 3.9M18.8 5.2l-3.9 3.9M9.1 14.9l-3.9 3.9"/></svg><span data-i18n="navHelp">Help and Support</span></a>
             </div>
@@ -322,7 +333,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <p class="sec-note" data-i18n="bkNoteClassics">Annotated editions with our own introductions, notes and reading guides — the first four also stand on Amazon. Thirteen of the eighty-two:</p>
 
     <div class="grid">
-      <a class="tile" href="https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D">
         <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="Wuthering Heights (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Wuthering Heights (Annotated)</h3>
@@ -330,8 +341,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(134, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/fZu5kDf3x9Nz5Uu3hv3VC2U">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/fZu5kDf3x9Nz5Uu3hv3VC2U">
         <img src="https://keplers-catalogue.vercel.app/covers/shelley-selected-poems.jpg" alt="Shelley — Selected Poems (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Selected Poems (Annotated)</h3>
@@ -339,8 +352,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(157, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/7sYdR9bRl0cZ6Yy9FT3VC2D">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/7sYdR9bRl0cZ6Yy9FT3VC2D">
         <img src="https://keplers-catalogue.vercel.app/covers/shakespeare-hamlet.jpg" alt="Hamlet (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Hamlet (Annotated)</h3>
@@ -348,8 +363,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(153, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i">
         <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Jane Eyre (Annotated)</h3>
@@ -357,8 +374,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(118, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h">
         <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>The Picture of Dorian Gray (Annotated)</h3>
@@ -366,8 +385,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(117, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/28E6oHaNhe3P0Aa3hv3VC2C">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/28E6oHaNhe3P0Aa3hv3VC2C">
         <img src="https://keplers-catalogue.vercel.app/covers/dumas-monte-cristo.jpg" alt="The Count of Monte Cristo (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>The Count of Monte Cristo (Annotated)</h3>
@@ -375,8 +396,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(152, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/5kQ9AT1cHaRD3Mmf0d3VC0u">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/5kQ9AT1cHaRD3Mmf0d3VC0u">
         <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="Frankenstein (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Frankenstein (Annotated)</h3>
@@ -384,8 +407,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(67, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/00w4gzdZt4tf0AacS53VC0F">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/00w4gzdZt4tf0AacS53VC0F">
         <img src="https://keplers-catalogue.vercel.app/covers/wells-war-of-the-worlds.jpg" alt="The War of the Worlds (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>The War of the Worlds (Annotated)</h3>
@@ -393,6 +418,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(78, this)">Add to Cart</button>
+      </div>
 
       <a class="tile" href="https://www.lulu.com/shop/h-g-wells-and-dima-grossman/the-time-machine-annotated/ebook/product-rmqrgkk.html">
         <img src="https://keplers-catalogue.vercel.app/covers/wells.jpg" alt="The Time Machine (Annotated) cover" loading="lazy">
@@ -412,7 +439,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </span>
       </a>
 
-      <a class="tile" href="https://buy.stripe.com/4gM6oH2gL9Nz82CaJX3VC0H">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/4gM6oH2gL9Nz82CaJX3VC0H">
         <img src="https://keplers-catalogue.vercel.app/covers/burroughs-princess-of-mars.jpg" alt="A Princess of Mars (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>A Princess of Mars (Annotated)</h3>
@@ -420,8 +447,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$3.99</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(80, this)">Add to Cart</button>
+      </div>
 
-      <a class="tile" href="https://buy.stripe.com/eVq5kD5sXgbXer06tH3VC0v">
+      <div class="tile"><a class="tile-door" href="https://buy.stripe.com/eVq5kD5sXgbXer06tH3VC0v">
         <img src="https://keplers-catalogue.vercel.app/covers/stoker-dracula.jpg" alt="Dracula (Annotated) cover" loading="lazy">
         <span class="t-body">
           <h3>Dracula (Annotated)</h3>
@@ -429,6 +458,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="row"><span class="price">$5.45</span><span class="go" data-i18n="bkGo">Get it →</span></span>
         </span>
       </a>
+        <button type="button" class="bw-addcart" onclick="bwBasketAdd(68, this)">Add to Cart</button>
+      </div>
 
       <a class="tile" href="https://www.lulu.com/shop/anton-chekhov-and-dima-grossman-and-constance-garnett/selected-stories-annotated/ebook/product-7kne7mw.html">
         <img src="https://keplers-catalogue.vercel.app/covers/chekhov.jpg" alt="Chekhov — Selected Stories (Annotated) cover" loading="lazy">
@@ -566,5 +597,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 </div>
 <script>document.addEventListener('DOMContentLoaded', function () { applyLang(curLang); });</script>
 <script src="bw-site-style.js" defer></script>
+<script src="basket.js" defer></script>
 </body>
 </html>
