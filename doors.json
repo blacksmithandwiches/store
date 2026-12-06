@@ -5136,6 +5136,31 @@
   ]
  },
  {
+  "id": 182,
+  "slug": "roughing-it-in-the-bush-annotated",
+  "title": "Roughing It in the Bush (Annotated)",
+  "creator": "Susanna Moodie",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 97",
+  "cover": "https://keplers-catalogue.vercel.app/covers/roughing-it-in-the-bush.jpg",
+  "description": "Susanna Moodie, Roughing It in the Bush (Annotated) — Blacksmith & Witches Classics, Volume 97. The complete book, 178,796 words: the Introduction to the Third Edition, Chapters I–XXVIII, Appendix B (Canada: A Contrast, 1871) and Appendix C (Jeanie Burns), with the poems and songs printed within the chapters — the cholera landing at Grosse Isle in 1832, the borrowing neighbours, the logging-bee, the fire, and the farewell to the woods. The founding work of Canadian settler literature, a fixture of Canadian university reading lists. With an original introduction, a note on the texts, chapter notes, a short life of Moodie with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sYbJ19Jd6Bngz84lz3VD0d"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
