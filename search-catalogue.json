@@ -2619,5 +2619,20 @@
   "cover": null,
   "url": "https://buy.stripe.com/9B628r7B5bVH6YybO13VC2M",
   "badge": "Blacksmith & Witches Services - Registration Prep Pack"
+ },
+ {
+  "id": 180,
+  "title": "The Author's Start",
+  "creator": "Blacksmith & Witches",
+  "category": "services",
+  "price": 945,
+  "formats": [
+   "Service"
+  ],
+  "excerpt": "Three house services in one bundle — Author Website, Google Business Profile Setup and Catalogue & Store Audit in one order for $945 (regular $1,035), one price until December 31, 2026.",
+  "description": "Author Website, Google Business Profile Setup and Catalogue & Store Audit in one order. Website delivered within 14 days of receiving your materials; audit report within 5 business days. One fixed price, stated before work begins — regular $1,035; the bundle price of $945 runs until December 31, 2026. How it works: pay once, and we contact you at your checkout email — the work on all three services begins on payment.",
+  "cover": null,
+  "url": "https://buy.stripe.com/bJebJ108D6Bngz8aJX3VC21",
+  "badge": "Blacksmith & Witches Services - The Author's Start"
  }
 ]

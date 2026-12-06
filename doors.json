@@ -4836,6 +4836,31 @@
   ]
  },
  {
+  "id": 180,
+  "slug": "authors-start",
+  "title": "The Author's Start",
+  "creator": "Blacksmith & Witches",
+  "category": "services",
+  "section": "Services",
+  "price": 945,
+  "formats": [
+   "Service"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Services - The Author's Start",
+  "cover": null,
+  "description": "Author Website, Google Business Profile Setup and Catalogue & Store Audit in one order. Website delivered within 14 days of receiving your materials; audit report within 5 business days. One fixed price, stated before work begins — regular $1,035; the bundle price of $945 runs until December 31, 2026. How it works: pay once, and we contact you at your checkout email — the work on all three services begins on payment.",
+  "excerpt": "Three house services in one bundle — Author Website, Google Business Profile Setup and Catalogue & Store Audit in one order for $945 (regular $1,035), one price until December 31, 2026.",
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Service — Blacksmith & Witches Store",
+    "url": "https://buy.stripe.com/bJebJ108D6Bngz8aJX3VC21"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",

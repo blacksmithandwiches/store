@@ -244,6 +244,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <p class="text-sm font-semibold text-slate-600 pt-4" data-i18n="offDeadline"></p>
             <div class="pt-4 flex flex-col sm:flex-row items-center gap-3">
                 <a href="https://buy.stripe.com/bJebJ108D6Bngz8aJX3VC21" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-6 py-3 rounded-xl text-base transition shadow" data-i18n="offBuy"></a>
+                <button type="button" onclick="bwBasketAdd('180', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-sm transition shadow">Add to Cart</button>
                 <p class="text-xs text-slate-500" data-i18n="offFullOnly"></p>
             </div>
             <p class="text-sm text-slate-600 pt-4" data-i18n="offHow"></p>
@@ -379,5 +380,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         })();
     </script>
 <script src="bw-site-style.js" defer></script>
+<script src="basket.js" defer></script>
 </body>
 </html>
