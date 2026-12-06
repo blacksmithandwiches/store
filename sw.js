@@ -21,7 +21,15 @@
    fallback could answer a failed navigation to any page with whatever
    page was cached last. Navigations are now cached under their own
    request URL, and the fallback matches the requested page first. */
-const CACHE = 'bw-shell-v11';
+/* v12 (Dec 6, 2026): the Amazon-pattern cart redo renamed the dictionary's
+   navBasket value "Basket" -> "Cart" in bw-i18n.js and rewrote basket.js
+   (confirmation panel; the cart door's icon now fills when the cart holds
+   items). Subresources are cache-first below, so without this bump a
+   returning visitor's browser kept overwriting the fresh pages' "Cart"
+   label with the stale cached dictionary's "Basket" — Dmitri saw exactly
+   that on the front page. The bump drops the v11 cache on activate, so
+   bw-i18n.js, basket.js and basket.html are fetched fresh. */
+const CACHE = 'bw-shell-v12';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())

@@ -20,10 +20,28 @@
     try { localStorage.setItem(KEY, JSON.stringify(ids)); } catch (e) { /* private mode */ }
     renderCounts();
   }
+  /* Full-cart icon state (Dmitri, Dec 6, 2026): when the cart holds one or
+     more items, each cart door's Lucide cart glyph renders FILLED (solid,
+     in the icon's own colour) instead of the empty outline. renderCounts
+     toggles .bw-cart-full on the door anchor; CSS does the filling, so the
+     state holds whenever Lucide swaps the door's <i> for its <svg> —
+     before or after this script runs — and every door on the page switches
+     together on add, delete and empty. Size and layout never change. */
+  var ICON_CSS = 'a.bw-cart-full svg.lucide-shopping-cart{fill:currentColor}';
+  function ensureIconCss() {
+    if (!document.head || document.getElementById('bwCartIconCss')) return;
+    var s = document.createElement('style');
+    s.id = 'bwCartIconCss';
+    s.textContent = ICON_CSS;
+    document.head.appendChild(s);
+  }
   function renderCounts() {
+    ensureIconCss();
     var n = get().length;
     document.querySelectorAll('[data-bw-basket-count]').forEach(function (el) {
       el.textContent = n ? ' (' + n + ')' : '';
+      var door = el.closest ? el.closest('a') : null;
+      if (door && door.classList) door.classList.toggle('bw-cart-full', n > 0);
     });
   }
   function remove(id) {
