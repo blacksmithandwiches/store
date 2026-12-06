@@ -31,7 +31,8 @@
   .door{display:block;text-align:center;font-weight:900;text-decoration:none;border-radius:12px;padding:13px 16px;border:2px solid var(--line);color:var(--dark);background:#fff}
   .door.primary{background:var(--yellow);border-color:var(--yellow)}
   .door:hover{border-color:var(--blue)}
-  .basketBtn{background:var(--blue);color:#fff;border:none;font-weight:900;border-radius:12px;padding:13px 16px;cursor:pointer;font-size:17px}
+  .basketBtn{background:var(--yellow);color:var(--dark);border:none;font-weight:900;border-radius:999px;padding:13px 16px;cursor:pointer;font-size:17px}
+  .buyNowBtn{display:block;text-align:center;background:var(--blue);color:#fff;font-weight:900;border-radius:999px;padding:13px 16px;font-size:17px;text-decoration:none}
   .wait{color:var(--mut);text-align:center;padding:40px 0}
   footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
 </style>
@@ -46,7 +47,7 @@
     <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
     <a href="/publish.html">Publish</a>
     <a href="/services.html">Services</a>
-    <a href="/basket.html">Basket<span data-bw-basket-count></span></a>
+    <a href="/basket.html">Cart<span data-bw-basket-count></span></a>
   </nav>
 </header>
 <main>
@@ -95,12 +96,19 @@
     box.querySelector('.desc').textContent = p.description || '';
     if (p.basket_eligible && p.id) {
       var btn = document.createElement('button');
-      btn.className = 'basketBtn'; btn.textContent = 'Add to basket';
+      btn.className = 'basketBtn'; btn.textContent = 'Add to Cart';
       btn.addEventListener('click', function () { window.bwBasketAdd(p.id, btn); });
       document.getElementById('basketDoor').appendChild(btn);
+      var stripeDoor = doors.find(function (d) { return d.kind === 'stripe'; });
+      if (stripeDoor) {
+        var buy = document.createElement('a');
+        buy.className = 'buyNowBtn'; buy.href = stripeDoor.url; buy.target = '_blank'; buy.rel = 'noopener';
+        buy.textContent = 'Buy Now';
+        document.getElementById('basketDoor').appendChild(buy);
+      }
       var note = document.createElement('p');
       note.style.cssText = 'font-size:14px;color:var(--mut);margin:0';
-      note.textContent = 'Basket items check out together in one payment — promotion codes apply to the whole basket.';
+      note.textContent = 'Cart items check out together in one payment — promotion codes apply to the whole cart.';
       document.getElementById('basketDoor').appendChild(note);
     }
   }).catch(function () { box.textContent = 'The store list could not be loaded. Please reload the page.'; });

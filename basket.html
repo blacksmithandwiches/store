@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Basket — Blacksmith &amp; Witches</title>
-<meta name="description" content="Your basket at Blacksmith & Witches — one checkout for everything the house sells and delivers itself. Promotion codes, including WINTER20, apply to the whole basket.">
+<title>Shopping Cart — Blacksmith &amp; Witches</title>
+<meta name="description" content="Your shopping cart at Blacksmith & Witches — one checkout for everything the house sells and delivers itself. Promotion codes, including WINTER20, apply to the whole cart.">
 <style>
   :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
   *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.5}
@@ -16,18 +16,27 @@
   .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
   .band nav a:hover{color:var(--yellow)}
   .util{background:var(--blue);color:#fff;text-align:center;padding:6px 12px;font-size:14px;font-weight:700}
-  main{max-width:900px;margin:0 auto;padding:28px 20px 60px}
+  main{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
   h1{font-size:34px;color:var(--dark);margin:8px 0 4px}
   .sub{color:var(--mut);margin:0 0 24px}
-  .item{display:flex;gap:16px;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px;align-items:center;background:#fff}
-  .item img{width:64px;height:96px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
-  .item .t{font-weight:900;color:var(--dark);font-size:19px}
+  .cols{display:flex;gap:24px;align-items:flex-start;flex-wrap:wrap}
+  .leftCol{flex:1 1 480px;min-width:280px}
+  .rightCol{flex:0 0 320px;width:320px;max-width:100%}
+  .item{display:flex;gap:16px;border-bottom:1px solid var(--line);padding:16px 0;align-items:flex-start;background:#fff}
+  .item img{width:80px;height:120px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+  .item .t{font-weight:900;color:var(--dark);font-size:19px;line-height:1.3}
   .item .c{color:var(--mut);font-size:15px}
-  .item .p{margin-left:auto;font-weight:900;color:var(--dark);white-space:nowrap}
-  .rm{background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-weight:700;cursor:pointer;color:#b91c1c}
-  .total{display:flex;justify-content:space-between;font-size:22px;font-weight:900;color:var(--dark);border-top:3px solid var(--yellow);padding-top:14px;margin-top:18px}
-  .checkout{display:block;width:100%;text-align:center;background:var(--yellow);color:var(--dark);font-weight:900;font-size:20px;border:none;border-radius:14px;padding:16px;cursor:pointer;margin-top:18px}
+  .item .p{margin-left:auto;font-weight:900;color:var(--dark);white-space:nowrap;font-size:19px}
+  .del{background:none;border:none;padding:0;margin-top:8px;font:inherit;font-size:15px;color:var(--blue);cursor:pointer;text-decoration:none}
+  .del:hover{text-decoration:underline}
+  .subBox{border:1px solid var(--line);border-radius:14px;padding:20px;background:#fff}
+  .subBox .subTotal{font-size:20px;color:var(--dark)}
+  .subBox .subTotal strong{font-weight:900}
+  .subBox .promoLine{font-size:15px;color:var(--mut);margin:10px 0 0}
+  .checkout{display:block;width:100%;text-align:center;background:var(--yellow);color:var(--dark);font-weight:900;font-size:18px;border:none;border-radius:999px;padding:14px;cursor:pointer;margin-top:16px}
   .checkout:disabled{opacity:.55;cursor:wait}
+  .belowSub{text-align:right;font-size:20px;color:var(--dark);padding-top:14px}
+  .belowSub strong{font-weight:900}
   .note{font-size:15px;color:var(--mut);margin-top:14px}
   .empty{border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
   .err{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:12px 16px;margin-top:14px;display:none}
@@ -44,20 +53,30 @@
     <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
     <a href="publish.html">Publish</a>
     <a href="services.html">Services</a>
-    <a href="basket.html">Basket<span data-bw-basket-count></span></a>
+    <a href="basket.html">Cart<span data-bw-basket-count></span></a>
   </nav>
 </header>
 <main>
-  <h1>Your basket</h1>
-  <p class="sub">One checkout for everything the house sells and delivers itself. Books and items sold through Lulu, Amazon or Kobo are not basket items — those shops run their own baskets, and their doors stay on each item's page.</p>
-  <div id="list"></div>
-  <div id="emptyBox" class="empty" style="display:none">
-    <p><strong>Your basket is empty.</strong></p>
-    <p><a href="index.html">Browse the store</a> — every house item carries an “Add to basket” button.</p>
+  <h1>Shopping Cart</h1>
+  <p class="sub">One checkout for everything the house sells and delivers itself. Books and items sold through Lulu, Amazon or Kobo are not cart items — those shops run their own carts, and their doors stay on each item's page.</p>
+  <div class="cols" id="cols" style="display:none">
+    <div class="leftCol">
+      <div id="list"></div>
+      <div id="belowSub" class="belowSub" style="display:none"></div>
+    </div>
+    <div class="rightCol">
+      <div class="subBox">
+        <div class="subTotal" id="subTotalBox"></div>
+        <p class="promoLine">Have a promotion code? You can enter it at checkout — <strong>WINTER20</strong> takes 20% off the whole cart until December 25.</p>
+        <button id="goBtn" class="checkout">Proceed to checkout</button>
+        <p class="note">After payment, your delivery page shows every item's download or delivery note at once.</p>
+      </div>
+    </div>
   </div>
-  <div id="totalRow" class="total" style="display:none"><span>Total (CAD)</span><span id="totalVal">$0.00</span></div>
-  <button id="goBtn" class="checkout" style="display:none">Go to checkout →</button>
-  <p class="note" id="promoNote" style="display:none">Have a promotion code? Enter it on the checkout page — <strong>WINTER20</strong> takes 20% off the whole basket until December 25. After payment, your delivery page shows every item's download or delivery note at once.</p>
+  <div id="emptyBox" class="empty" style="display:none">
+    <p><strong>Your cart is empty.</strong></p>
+    <p><a href="index.html">Browse the store shelves</a> — every house item carries an “Add to Cart” button.</p>
+  </div>
   <div id="errBox" class="err"></div>
 </main>
 <footer>Blacksmith &amp; Witches — the one store. Prices in Canadian dollars.</footer>
@@ -67,44 +86,48 @@
   var SERVICE = 'https://blacksmithpay-connect.vercel.app';
   var listEl = document.getElementById('list');
   var emptyBox = document.getElementById('emptyBox');
-  var totalRow = document.getElementById('totalRow');
-  var totalVal = document.getElementById('totalVal');
+  var cols = document.getElementById('cols');
+  var belowSub = document.getElementById('belowSub');
+  var subTotalBox = document.getElementById('subTotalBox');
   var goBtn = document.getElementById('goBtn');
-  var promoNote = document.getElementById('promoNote');
   var errBox = document.getElementById('errBox');
   var products = [];
   function money(n) { return '$' + Number(n).toFixed(2); }
+  function subtotalText(n, total) {
+    return 'Subtotal (' + n + (n === 1 ? ' item' : ' items') + '): <strong>' + money(total) + '</strong>';
+  }
   function render() {
     var ids = window.bwBasket.get();
     var byId = {};
     products.forEach(function (p) { byId[p.id] = p; });
     var items = ids.map(function (id) { return byId[id]; }).filter(Boolean);
-    // Drop ids that are no longer basket items (sold elsewhere / removed).
+    // Drop ids that are no longer cart items (sold elsewhere / removed).
     var kept = items.filter(function (p) { return p.basket_eligible; }).map(function (p) { return p.id; });
     if (kept.length !== ids.length) window.bwBasket.set(kept);
     listEl.innerHTML = '';
     if (!items.length) {
-      emptyBox.style.display = 'block'; totalRow.style.display = 'none'; goBtn.style.display = 'none'; promoNote.style.display = 'none';
+      emptyBox.style.display = 'block'; cols.style.display = 'none';
       return;
     }
-    emptyBox.style.display = 'none';
-    var total = 0;
+    emptyBox.style.display = 'none'; cols.style.display = 'flex';
+    var total = 0, count = 0;
     items.forEach(function (p) {
       if (!p.basket_eligible) return;
-      total += Number(p.price);
+      total += Number(p.price); count++;
       var row = document.createElement('div'); row.className = 'item';
       row.innerHTML = (p.cover ? '<img src="' + p.cover + '" alt="">' : '') +
         '<div><div class="t"></div><div class="c"></div></div>' +
         '<div class="p">' + money(p.price) + '</div>';
       row.querySelector('.t').textContent = p.title;
       row.querySelector('.c').textContent = 'by ' + p.creator + ' · ' + (Array.isArray(p.formats) ? p.formats.join(' • ') : '');
-      var rm = document.createElement('button'); rm.className = 'rm'; rm.textContent = 'Remove';
-      rm.addEventListener('click', function () { window.bwBasket.remove(p.id); render(); });
-      row.appendChild(rm);
+      var del = document.createElement('button'); del.className = 'del'; del.type = 'button'; del.textContent = 'Delete';
+      del.addEventListener('click', function () { window.bwBasket.remove(p.id); render(); });
+      row.querySelector('.c').parentNode.appendChild(del);
       listEl.appendChild(row);
     });
-    totalVal.textContent = money(total);
-    totalRow.style.display = 'flex'; goBtn.style.display = 'block'; promoNote.style.display = 'block';
+    subTotalBox.innerHTML = subtotalText(count, total);
+    belowSub.innerHTML = subtotalText(count, total);
+    belowSub.style.display = 'block';
   }
   goBtn.addEventListener('click', function () {
     var ids = window.bwBasket.get();
@@ -119,9 +142,9 @@
         window.location.href = res.j.checkoutUrl;
       })
       .catch(function (e) {
-        errBox.textContent = 'Checkout could not be opened: ' + e.message + ' Your basket is unchanged.';
+        errBox.textContent = 'Checkout could not be opened: ' + e.message + ' Your cart is unchanged.';
         errBox.style.display = 'block';
-        goBtn.disabled = false; goBtn.textContent = 'Go to checkout →';
+        goBtn.disabled = false; goBtn.textContent = 'Proceed to checkout';
       });
   });
   fetch('doors.json').then(function (r) { return r.json(); }).then(function (d) { products = d; render(); })

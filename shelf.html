@@ -26,7 +26,7 @@
   .card .c{color:var(--mut);font-size:14px}
   .card .p{font-weight:900;color:var(--dark);margin-top:auto}
   .card a.open{font-weight:800;text-decoration:none}
-  .bb{background:var(--blue);color:#fff;border:none;font-weight:800;border-radius:10px;padding:9px 12px;cursor:pointer;font-size:15px}
+  .bb{background:var(--yellow);color:var(--dark);border:none;font-weight:800;border-radius:999px;padding:9px 14px;cursor:pointer;font-size:15px}
   .wait{color:var(--mut);text-align:center;padding:40px 0}
   footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
 </style>
@@ -41,7 +41,7 @@
     <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
     <a href="publish.html">Publish</a>
     <a href="services.html">Services</a>
-    <a href="basket.html">Basket<span data-bw-basket-count></span></a>
+    <a href="basket.html">Cart<span data-bw-basket-count></span></a>
   </nav>
 </header>
 <main>
@@ -69,7 +69,7 @@
       card.querySelector('.t').textContent = p.title;
       card.querySelector('.c').textContent = 'by ' + p.creator;
       if (p.basket_eligible && p.id) {
-        var b = document.createElement('button'); b.className = 'bb'; b.textContent = 'Add to basket';
+        var b = document.createElement('button'); b.className = 'bb'; b.textContent = 'Add to Cart';
         b.addEventListener('click', function () { window.bwBasketAdd(p.id, b); });
         card.appendChild(b);
       }

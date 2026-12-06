@@ -288,8 +288,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                          switches this door on by removing the inline style and
                          setting the real basket href. No header rework then. -->
                     <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5">
-                        <i data-lucide="shopping-basket" class="w-5 h-5 text-brandYellow"></i>
-                        <span data-i18n="navBasket">Basket</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-brandYellow"></i>
+                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
                     </a>
                     <div id="bwAppsWrap" class="relative shrink-0">
                         <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-blue-100 hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
@@ -309,7 +309,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <!-- BASKET SLOT (apps grid) — dormant like the band slot:
                          Sunday's One Store build removes style="display:none"
                          and sets the real basket href. -->
-                    <a href="basket.html" data-bw-basket-slot="apps" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-basket" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Basket</span><span data-bw-basket-count class="text-[11px] font-black text-brandYellow"></span></a>
+                    <a href="basket.html" data-bw-basket-slot="apps" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-cart" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[11px] font-black text-brandYellow"></span></a>
                     <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="music" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navMusic">Music</span></a>
                     <a href="help.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="life-buoy" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navHelp">Help and Support</span></a>
                             </div>
@@ -328,7 +328,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
             <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
             <a href="publish.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Publish</a>
-            <a href="basket.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Basket<span data-bw-basket-count class="text-brandYellow font-black"></span></a>
+            <a href="basket.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Cart<span data-bw-basket-count class="text-brandYellow font-black"></span></a>
             <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
             <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
             <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
@@ -4372,7 +4372,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 </div>`;
             const actionBarHtml = (svcDetailBarHtml(p) || standardBarHtml) + svcPageLinkHtml(p);
             const basketBarHtml = (!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0)
-                ? `<div class="mt-3"><button type="button" onclick="bwBasketAdd('${p.id}', this)" class="w-full bg-brandBlue hover:bg-brandDarkBlue text-white font-bold px-4 py-3 rounded-xl text-sm transition shadow">Add to basket — check out together, codes apply to the whole basket</button></div>`
+                ? `<div class="mt-3 flex flex-col gap-2"><button type="button" onclick="bwBasketAdd('${p.id}', this)" class="w-full bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-3 rounded-full text-sm transition shadow">Add to Cart</button><a href="${p.download_url}" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-brandBlue hover:bg-brandDarkBlue text-white font-bold px-4 py-3 rounded-full text-sm transition shadow">Buy Now</a><p class="text-xs text-slate-500">Cart items check out together in one payment — promotion codes apply to the whole cart.</p></div>`
                 : '';
             box.innerHTML = `
                 <nav class="flex items-center gap-1.5 text-xs font-semibold text-slate-500 pb-4 flex-wrap" aria-label="Breadcrumb">
@@ -5359,7 +5359,7 @@ ${basketBarHtml}
                         <div class="flex items-center space-x-2">
                             <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-lg leading-none px-1.5 py-1 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
                             <button type="button" onclick="openProduct('${p.id}')" class="bg-white border border-slate-300 text-brandDarkBlue hover:border-brandBlue font-bold px-3 py-2 rounded-xl text-xs transition">${t('detailsBtn')}</button>
-                            ${!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0 ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="bg-brandBlue hover:bg-brandDarkBlue text-white font-bold px-3 py-2 rounded-xl text-xs transition shadow">Add to basket</button>` : ''}
+                            ${!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0 ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-xs transition shadow">Add to Cart</button>` : ''}
                             ${isOwner ? `<button onclick="deleteProduct('${p.id}')" class="text-xs text-red-500 hover:text-red-700 font-semibold px-2 py-1.5">${t('deleteBtn')}</button>` : ''}
                             ${!isFree && !svcPlanFor(p.id) ? `<button onclick="startCheckout('${p.title.replace(/'/g, "\\'")}', ${Number(p.price)})" class="bg-white border-2 border-brandYellow text-brandDarkBlue hover:bg-brandYellow font-bold px-3 py-2 rounded-xl text-xs transition shadow inline-flex items-center space-x-1" title="${t('stripeTestTitle')}">
                                 <span>${t('stripeTest')}</span>
