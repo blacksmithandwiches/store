@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Delivery — Blacksmith &amp; Witches</title>
+<meta name="description" content="Your Blacksmith & Witches delivery page — every purchased item's download or delivery note, shown at once after payment is verified.">
+<style>
+  :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.5}
+  a{color:var(--blue)}
+  .band{background:var(--dark);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .band .mark{font-weight:900;font-size:22px;color:#fff;text-decoration:none}
+  .band .mark .sun{color:var(--yellow)}
+  .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+  .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a:hover{color:var(--yellow)}
+  main{max-width:900px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:34px;color:var(--dark);margin:8px 0 4px}
+  .sub{color:var(--mut);margin:0 0 24px}
+  .item{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+  .item .t{font-weight:900;color:var(--dark);font-size:20px}
+  .item .c{color:var(--mut);font-size:15px}
+  .dl{display:inline-block;background:var(--yellow);color:var(--dark);font-weight:900;text-decoration:none;border-radius:12px;padding:12px 18px;margin-top:10px}
+  .wait{border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
+  footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band">
+  <a class="mark" href="index.html"><span class="sun">🌻</span> Blacksmith &amp; Witches</a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="bookstore.html">Bookstore</a>
+    <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
+    <a href="publish.html">Publish</a>
+    <a href="services.html">Services</a>
+    <a href="basket.html">Basket<span data-bw-basket-count></span></a>
+  </nav>
+</header>
+<main>
+  <h1>Your delivery</h1>
+  <p class="sub">This page checks your payment with Stripe first. A paid basket shows every item's download or delivery note at once, right here.</p>
+  <div id="box" class="wait">Checking your payment…</div>
+</main>
+<footer>Blacksmith &amp; Witches — the one store. Keep your files somewhere safe.</footer>
+<script src="basket.js"></script>
+<script>
+(function () {
+  var SERVICE = 'https://blacksmithpay-connect.vercel.app';
+  var box = document.getElementById('box');
+  var sid = new URLSearchParams(window.location.search).get('session_id');
+  function show(msg) { box.className = 'wait'; box.textContent = msg; }
+  if (!sid) { show('No payment session was given. If you just paid, use the link in your Stripe receipt, or write to the house from the Help page.'); return; }
+  fetch(SERVICE + '/api/basket/delivery?session_id=' + encodeURIComponent(sid))
+    .then(function (r) { return r.json().then(function (j) { return { status: r.status, j: j }; }); })
+    .then(function (res) {
+      if (res.status === 403 || (res.j && res.j.paid === false)) {
+        show('This payment is not complete, so nothing is released yet. If the charge went through, wait a minute and reload this page.');
+        return;
+      }
+      if (!res.j || !res.j.paid) { show('This payment session was not found. Nothing is released.'); return; }
+      // Paid: clear the basket in this browser and show every item at once.
+      try { window.bwBasket.clear(); } catch (e) { /* ignore */ }
+      box.className = '';
+      box.innerHTML = '<p><strong>Payment confirmed — thank you.</strong> Everything you bought is below.</p>';
+      res.j.items.forEach(function (it) {
+        var row = document.createElement('div'); row.className = 'item';
+        var head = document.createElement('div');
+        head.innerHTML = '<div class="t"></div><div class="c"></div>';
+        head.querySelector('.t').textContent = it.title;
+        head.querySelector('.c').textContent = 'by ' + it.creator;
+        row.appendChild(head);
+        if (it.delivery_url) {
+          var a = document.createElement('a'); a.className = 'dl'; a.href = it.delivery_url; a.textContent = 'Download your file ↓';
+          row.appendChild(a);
+          var n = document.createElement('p'); n.className = 'c'; n.textContent = it.delivery_note || '';
+          row.appendChild(n);
+        } else {
+          var n2 = document.createElement('p'); n2.textContent = it.delivery_note || '';
+          row.appendChild(n2);
+        }
+        box.appendChild(row);
+      });
+    })
+    .catch(function () { show('The payment check could not be reached. Reload this page in a minute — nothing is lost.'); });
+})();
+</script>
+</body>
+</html>

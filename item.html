@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Item — Blacksmith &amp; Witches</title>
+<meta name="description" content="An item at Blacksmith & Witches — cover, full description, formats, and every buy door: buy the ebook here, paperback and other editions where they live.">
+<style>
+  :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.55}
+  a{color:var(--blue)}
+  .band{background:var(--dark);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .band .mark{font-weight:900;font-size:22px;color:#fff;text-decoration:none}
+  .band .mark .sun{color:var(--yellow)}
+  .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+  .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a:hover{color:var(--yellow)}
+  .util{background:var(--blue);color:#fff;text-align:center;padding:6px 12px;font-size:14px;font-weight:700}
+  main{max-width:1000px;margin:0 auto;padding:28px 20px 60px}
+  .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}
+  .wrap{display:flex;gap:28px;flex-wrap:wrap}
+  .wrap img.cover{width:240px;height:360px;object-fit:cover;border-radius:12px;border:1px solid var(--line);box-shadow:0 8px 24px rgba(10,36,88,.12)}
+  .info{flex:1;min-width:280px}
+  .sec{display:inline-block;background:#eaf2fd;color:var(--blue);font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px;text-transform:uppercase;letter-spacing:.06em}
+  h1{font-size:34px;color:var(--dark);margin:10px 0 4px;line-height:1.2}
+  .by{color:var(--mut);margin:0 0 12px}
+  .price{font-size:26px;font-weight:900;color:var(--dark)}
+  .fmt{color:var(--mut);font-size:15px;margin-top:4px}
+  .desc{margin-top:16px;white-space:pre-line}
+  .doors{margin-top:22px;display:flex;flex-direction:column;gap:10px;max-width:520px}
+  .door{display:block;text-align:center;font-weight:900;text-decoration:none;border-radius:12px;padding:13px 16px;border:2px solid var(--line);color:var(--dark);background:#fff}
+  .door.primary{background:var(--yellow);border-color:var(--yellow)}
+  .door:hover{border-color:var(--blue)}
+  .basketBtn{background:var(--blue);color:#fff;border:none;font-weight:900;border-radius:12px;padding:13px 16px;cursor:pointer;font-size:17px}
+  .wait{color:var(--mut);text-align:center;padding:40px 0}
+  footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<div class="util">20% off everything until December 25 — enter <strong>WINTER20</strong> at checkout.</div>
+<header class="band">
+  <a class="mark" href="index.html"><span class="sun">🌻</span> Blacksmith &amp; Witches</a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="bookstore.html">Bookstore</a>
+    <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
+    <a href="publish.html">Publish</a>
+    <a href="services.html">Services</a>
+    <a href="basket.html">Basket<span data-bw-basket-count></span></a>
+  </nav>
+</header>
+<main>
+  <div id="box" class="wait">Loading this item…</div>
+</main>
+<footer>Blacksmith &amp; Witches — the one store. Prices in Canadian dollars.</footer>
+<script src="basket.js"></script>
+<script>
+(function () {
+  var box = document.getElementById('box');
+  var q = new URLSearchParams(window.location.search);
+  var wantId = q.get('id'); var wantSlug = q.get('slug');
+  if (!wantSlug && window.location.pathname.indexOf('/item/') !== -1) {
+    wantSlug = window.location.pathname.split('/item/')[1].replace(/\/$/, '');
+  }
+  var LABELS = { stripe: 'Buy the ebook here', lulu: 'Buy on Lulu', kobo: 'Buy on Kobo', amazon: 'Buy the paperback on Amazon', youtube: 'Watch on YouTube', watch: 'Watch here', 'reading-room': 'Read free in the Reading Room', booknet: 'Buy via BookNet', link: 'Open' };
+  fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
+    var p = null;
+    if (wantId) p = items.find(function (x) { return String(x.id) === String(wantId); });
+    if (!p && wantSlug) p = items.find(function (x) { return x.slug === wantSlug; });
+    if (!p) { box.textContent = 'This item was not found. Browse the store from the front page.'; return; }
+    document.title = p.title + ' — Blacksmith & Witches';
+    var doors = (p.doors || []).slice();
+    // The house Stripe door leads; the basket covers it too.
+    doors.sort(function (a, b) { return (a.kind === 'stripe' ? 0 : 1) - (b.kind === 'stripe' ? 0 : 1); });
+    var doorHtml = doors.map(function (d, i) {
+      var label = d.kind === 'stripe' ? 'Buy the ebook here — $' + Number(p.price).toFixed(2) : (LABELS[d.kind] || d.label || 'Open');
+      return '<a class="door' + (i === 0 && d.kind === 'stripe' ? ' primary' : '') + '" href="' + d.url + '" target="_blank" rel="noopener">' + label + '</a>';
+    }).join('');
+    box.className = '';
+    box.innerHTML =
+      '<div class="crumb"><a href="index.html">Store</a> › <a href="shelf.html?section=' + encodeURIComponent(p.section) + '">' + p.section + '</a> › ' + p.title.replace(/</g, '&lt;') + '</div>' +
+      '<div class="wrap">' +
+      (p.cover ? '<img class="cover" src="' + p.cover + '" alt="Cover of ' + p.title.replace(/"/g, '&quot;') + '">' : '') +
+      '<div class="info">' +
+      '<span class="sec">' + p.section + '</span>' +
+      '<h1></h1><p class="by"></p>' +
+      '<div class="price">$' + Number(p.price).toFixed(2) + ' CAD</div>' +
+      '<div class="fmt">Formats: ' + (Array.isArray(p.formats) ? p.formats.join(' • ') : p.formats) + (p.status !== 'approved' ? ' · ' + p.status : '') + '</div>' +
+      '<div class="desc"></div>' +
+      '<div class="doors">' + doorHtml + '</div>' +
+      '<div class="doors" id="basketDoor"></div>' +
+      '</div></div>';
+    box.querySelector('h1').textContent = p.title;
+    box.querySelector('.by').textContent = 'by ' + p.creator;
+    box.querySelector('.desc').textContent = p.description || '';
+    if (p.basket_eligible && p.id) {
+      var btn = document.createElement('button');
+      btn.className = 'basketBtn'; btn.textContent = 'Add to basket';
+      btn.addEventListener('click', function () { window.bwBasketAdd(p.id, btn); });
+      document.getElementById('basketDoor').appendChild(btn);
+      var note = document.createElement('p');
+      note.style.cssText = 'font-size:14px;color:var(--mut);margin:0';
+      note.textContent = 'Basket items check out together in one payment — promotion codes apply to the whole basket.';
+      document.getElementById('basketDoor').appendChild(note);
+    }
+  }).catch(function () { box.textContent = 'The store list could not be loaded. Please reload the page.'; });
+})();
+</script>
+</body>
+</html>

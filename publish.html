@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Publish — Blacksmith &amp; Witches</title>
+<meta name="description" content="Publish with Blacksmith & Witches — big icons, one step per screen, every cost stated before the till. Publish a book, or record and produce a release. The house checks everything by hand before anything goes public.">
+<style>
+  :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.55}
+  a{color:var(--blue)}
+  .band{background:var(--dark);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .band .mark{font-weight:900;font-size:22px;color:#fff;text-decoration:none}
+  .band .mark .sun{color:var(--yellow)}
+  .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+  .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a:hover{color:var(--yellow)}
+  main{max-width:920px;margin:0 auto;padding:28px 20px 60px}
+  h1{font-size:36px;color:var(--dark);margin:8px 0 6px}
+  .sub{color:var(--mut);font-size:19px;margin:0 0 26px}
+  .lanes{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:640px){.lanes{grid-template-columns:1fr}}
+  .lane{border:2px solid var(--line);border-radius:18px;padding:26px;text-align:center;background:#fff;cursor:pointer;width:100%;font:inherit}
+  .lane:hover{border-color:var(--blue)}
+  .lane .ic{color:var(--blue);display:block;margin-bottom:10px}
+  .lane .t{font-size:24px;font-weight:900;color:var(--dark);display:block}
+  .lane .d{color:var(--mut);font-size:16px;display:block;margin-top:6px}
+  .screen{display:none;border:1px solid var(--line);border-radius:18px;padding:28px;margin-top:10px}
+  .screen.on{display:block}
+  .screen .ic{color:var(--blue);text-align:center;display:block;margin-bottom:8px}
+  .screen h2{font-size:27px;color:var(--dark);text-align:center;margin:4px 0 8px}
+  .screen .why{text-align:center;color:var(--mut);margin:0 auto 20px;max-width:560px}
+  .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .choice{border:2px solid var(--line);border-radius:14px;padding:18px;text-align:center;font-weight:800;color:var(--dark);background:#fff}
+  .choice .ic{color:var(--blue);display:block;margin-bottom:6px}
+  .check{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+  .check li{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;gap:14px;align-items:flex-start}
+  .check .box{flex:none;width:26px;height:26px;border:2px solid var(--blue);border-radius:7px;margin-top:2px}
+  .check .t{font-weight:900;color:var(--dark)}
+  .fields{display:flex;flex-direction:column;gap:12px}
+  .field{border:1px solid var(--line);border-radius:14px;padding:16px}
+  .field .t{font-weight:900;color:var(--dark)}
+  .field .d{color:var(--mut);font-size:16px}
+  .field .in{margin-top:8px;border:1px dashed var(--line);border-radius:10px;padding:10px 12px;color:var(--mut);font-size:15px;background:#f8fafc}
+  .price{border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:12px}
+  .price .t{font-weight:900;color:var(--dark);font-size:20px}
+  .price .p{font-size:22px;font-weight:900;color:var(--blue)}
+  .price .d{color:var(--mut);font-size:16px}
+  .bb{background:var(--blue);color:#fff;border:none;font-weight:900;border-radius:11px;padding:11px 16px;cursor:pointer;font-size:16px;margin-top:10px}
+  .bb.y{background:var(--yellow);color:var(--dark)}
+  .nav{display:flex;justify-content:space-between;margin-top:22px}
+  .nav button{background:#fff;border:2px solid var(--line);border-radius:12px;padding:11px 18px;font-weight:900;cursor:pointer;color:var(--dark);font-size:16px}
+  .nav button.next{background:var(--yellow);border-color:var(--yellow)}
+  .dots{text-align:center;color:var(--mut);font-size:14px;margin-top:14px}
+  .standing{border:2px solid var(--yellow);background:#fffbe6;border-radius:14px;padding:16px 18px;margin-top:26px;font-size:17px}
+  footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+  svg{display:inline-block}
+</style>
+</head>
+<body>
+<header class="band">
+  <a class="mark" href="index.html"><span class="sun">🌻</span> Blacksmith &amp; Witches</a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="bookstore.html">Bookstore</a>
+    <a href="https://catalogue.blacksmithandwitches.com">Catalogue</a>
+    <a href="publish.html">Publish</a>
+    <a href="services.html">Services</a>
+    <a href="basket.html">Basket<span data-bw-basket-count></span></a>
+  </nav>
+</header>
+<main>
+  <h1>Publish with the house</h1>
+  <p class="sub">Like a self-checkout: big icons, one step per screen, and every cost stated before the till. Choose your lane to walk the steps.</p>
+
+  <div class="lanes" id="lanePick">
+    <button class="lane" data-lane="book">
+      <span class="ic"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></span>
+      <span class="t">Publish a book</span>
+      <span class="d">You have words — a manuscript, finished or nearly. We turn it into a book on sale.</span>
+    </button>
+    <button class="lane" data-lane="record">
+      <span class="ic"><svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></svg></span>
+      <span class="t">Record &amp; produce</span>
+      <span class="d">You have music — an idea, a track, a session. We shape it into a release listeners can buy.</span>
+    </button>
+  </div>
+
+  <div id="wizard"></div>
+
+  <div class="standing"><strong>The standing house rule:</strong> the house checks everything by hand before anything goes public. This function replaces the email-and-forms road — not the checking.</div>
+  <p style="color:var(--mut);font-size:15px;margin-top:14px">This Publish door is the design, live on the site. Until the upload door itself opens, the same steps run through <a href="services.html">Services</a> — the house takes your manuscript or recording and walks these exact steps with you.</p>
+</main>
+<footer>Blacksmith &amp; Witches — the one store. Prices in Canadian dollars, stated before you commit.</footer>
+<script src="basket.js"></script>
+<script>
+(function () {
+  var IC = {
+    have: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8v13H3V8"/><path d="M1 3h22v5H1z"/><path d="M10 12h4"/></svg>',
+    needs: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>',
+    upload: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5"/><path d="M12 3v12"/></svg>',
+    proof: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
+    till: '<svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>',
+    music: '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+    book: '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+    both: '<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18"/><path d="M7 6h1v4"/><path d="M16.71 13.88l.7.7-2.82 2.82"/></svg>'
+  };
+  function priceRow(t, p, d, btn) {
+    return '<div class="price"><div class="t">' + t + '</div><div class="p">' + p + '</div><div class="d">' + d + '</div>' + (btn || '') + '</div>';
+  }
+  function basketBtn(id, label) {
+    return '<button class="bb" data-basket="' + id + '">' + label + '</button>';
+  }
+  var LANES = {
+    book: [
+      { icon: 'have', h: 'Step 1 — What you have', why: 'Tell the house what exists today. There is no wrong answer — the next steps follow from it.',
+        body: '<div class="choices"><div class="choice"><span class="ic">' + IC.book + '</span>A manuscript</div><div class="choice"><span class="ic">' + IC.music + '</span>A recording</div><div class="choice"><span class="ic">' + IC.both + '</span>Both</div></div>' },
+      { icon: 'needs', h: 'Step 2 — What a finished book needs', why: 'Three things make a book. Here is each one, in plain words.',
+        body: '<ul class="check">' +
+          '<li><span class="box"></span><span><span class="t">The text file</span> — your manuscript as one file, the words in order. This is what readers read.</span></li>' +
+          '<li><span class="box"></span><span><span class="t">The cover</span> — the picture readers see first. Yours, or the house makes one with you.</span></li>' +
+          '<li><span class="box"></span><span><span class="t">The title-page facts</span> — the title, the author name, and the year. These print inside the front of every copy.</span></li></ul>' },
+      { icon: 'upload', h: 'Step 3 — Upload and details', why: 'One screen at a time, in this order — the same fields the house fills by hand today. Each field says why it is asked.',
+        body: '<div class="fields">' +
+          '<div class="field"><div class="t">1. Title</div><div class="d">The name on the cover and in the store.</div><div class="in">Your book\u2019s title…</div></div>' +
+          '<div class="field"><div class="t">2. Author name</div><div class="d">The name readers see — your own, or your pen name.</div><div class="in">Name as it should print…</div></div>' +
+          '<div class="field"><div class="t">3. Your manuscript</div><div class="d">The text file from Step 2. The house formats it — you do not.</div><div class="in">Upload the file…</div></div>' +
+          '<div class="field"><div class="t">4. Description</div><div class="d">The back-cover words that sell the book. A few sentences is enough.</div><div class="in">What the book is, and who it is for…</div></div>' +
+          '<div class="field"><div class="t">5. Category and keywords</div><div class="d">Where the book stands in the store, and the words readers search by.</div><div class="in">Pick the shelf…</div></div>' +
+          '<div class="field"><div class="t">6. Price and formats</div><div class="d">What readers pay, and in which forms: ebook, paperback, or both.</div><div class="in">Your price, in CAD…</div></div></div>' },
+      { icon: 'proof', h: 'Step 4 — The proof', why: 'Before anything is charged or published, you see your book exactly as readers will — cover, title page, and first pages.',
+        body: '<div class="choices"><div class="choice">The cover, full size</div><div class="choice">The title page</div><div class="choice">The first pages</div></div><p style="color:var(--mut)">Nothing goes public from this screen. You approve the proof, or the house fixes what you name.</p>' },
+      { icon: 'till', h: 'Step 5 — Checkout', why: 'Every cost stands here, before you commit — the self-checkout rule: no surprises at the till. Paying runs through the same basket as everything else in the store.',
+        body: priceRow('Publish-Ready Package', '$2,195', 'Everything a finished manuscript needs to go on sale: cover design (ebook cover plus print wrap), EPUB and print-interior formatting, and publishing setup — metadata, categories and keywords for KDP / Lulu. One book up to 120,000 words; 2 revision rounds on the cover.', basketBtn(126, 'Add Publish-Ready to my basket')) +
+          priceRow('The Author\u2019s Start — December', '$945 until Dec 31, 2026 (regular $1,035)', 'Author Website ($595) + Google Business Profile Setup ($295) + Catalogue &amp; Store Audit ($145), taken together for December. Its own door stands on the Services page.', '<a class="bb y" style="display:inline-block;text-decoration:none" href="services.html">See the Author\u2019s Start on Services →</a>') +
+          priceRow('Single steps, if you only need one', 'from $145', 'Catalogue &amp; Store Audit $145 · Proofreading $160 · Copy Editing $220 · Premium Cover Design $345 · Ebook Distribution Setup $395 · KDP Setup $395 · Author Website $595. Each stands on its own page under Services, and each can go in the basket.', '<a class="bb" style="display:inline-block;text-decoration:none" href="services.html">See all services →</a>') }
+    ],
+    record: [
+      { icon: 'have', h: 'Step 1 — What you have', why: 'A song idea counts. So does a finished track. The house starts where the music stands.',
+        body: '<div class="choices"><div class="choice"><span class="ic">' + IC.music + '</span>An idea or a melody</div><div class="choice"><span class="ic">' + IC.music + '</span>A recorded track</div><div class="choice"><span class="ic">' + IC.both + '</span>A full session or album</div></div>' },
+      { icon: 'needs', h: 'Step 2 — What a finished release needs', why: 'Three things make a release listeners can buy.',
+        body: '<ul class="check">' +
+          '<li><span class="box"></span><span><span class="t">The audio</span> — the finished recording, mixed. This is what listeners hear.</span></li>' +
+          '<li><span class="box"></span><span><span class="t">The cover picture</span> — the image the release carries in every store and stream.</span></li>' +
+          '<li><span class="box"></span><span><span class="t">The title and credits</span> — the release title, the artist name, and who played and wrote what.</span></li></ul>' },
+      { icon: 'upload', h: 'Step 3 — Upload and details', why: 'One screen at a time, in this order — title, artist name, the audio, a short description, the shelf it stands on, and the price.',
+        body: '<div class="fields">' +
+          '<div class="field"><div class="t">1. Release title</div><div class="d">The name listeners see everywhere.</div><div class="in">Your release title…</div></div>' +
+          '<div class="field"><div class="t">2. Artist name</div><div class="d">The name the release is credited to.</div><div class="in">Artist name…</div></div>' +
+          '<div class="field"><div class="t">3. The audio</div><div class="d">Your recording. The house prepares it for release — you do not master for stores.</div><div class="in">Upload the audio…</div></div>' +
+          '<div class="field"><div class="t">4. Description</div><div class="d">A few sentences about the music, for the release page.</div><div class="in">About this release…</div></div>' +
+          '<div class="field"><div class="t">5. Category and price</div><div class="d">Where it stands, and what listeners pay.</div><div class="in">Pick the shelf and price…</div></div></div>' },
+      { icon: 'proof', h: 'Step 4 — The proof', why: 'You hear and see the release exactly as listeners will — the house\u2019s Musicband pieces carry the listening proof.',
+        body: '<div class="choices"><div class="choice">Hear the track</div><div class="choice">See the release page</div><div class="choice">Check the credits</div></div><p style="color:var(--mut)">The listening shelf lives on <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener">Musicband</a> — the same pieces this lane reuses. Nothing goes public before you approve the proof.</p>' },
+      { icon: 'till', h: 'Step 5 — Checkout', why: 'Recording and production are quoted per project, in writing, before any payment — no surprises at the till. The release services below carry standing prices today, and pay through the same basket as everything else.',
+        body: priceRow('Social Media Content Package', '$595', 'A month of social content for one release or artist profile — twelve posts with images, a hook bank and a posting calendar.', basketBtn(146, 'Add to my basket')) +
+          priceRow('Social Media Starter', '$295', 'The starter set for a new artist profile or release.', basketBtn(145, 'Add to my basket')) +
+          priceRow('Book Promotion Plan', '$495', 'A written promotion plan — the same planning the house sells for books, applied to a release launch.', basketBtn(143, 'Add to my basket')) }
+    ]
+  };
+  var wizard = document.getElementById('wizard');
+  var lane = null, step = 0;
+  function render() {
+    if (!lane) { wizard.innerHTML = ''; return; }
+    var s = LANES[lane][step];
+    wizard.innerHTML = '<section class="screen on"><span class="ic" style="color:var(--blue)">' + IC[s.icon] + '</span><h2>' + s.h + '</h2><p class="why">' + s.why + '</p>' + s.body +
+      '<div class="nav"><button id="wPrev"' + (step === 0 ? ' disabled style="opacity:.4"' : '') + '>← Back</button>' +
+      '<button class="next" id="wNext">' + (step === LANES[lane].length - 1 ? 'Back to the lanes ↑' : 'Next step →') + '</button></div>' +
+      '<div class="dots">Step ' + (step + 1) + ' of ' + LANES[lane].length + ' · ' + (lane === 'book' ? 'Publish a book' : 'Record &amp; produce') + '</div></section>';
+    var prev = document.getElementById('wPrev'), next = document.getElementById('wNext');
+    if (prev) prev.addEventListener('click', function () { if (step > 0) { step--; render(); } });
+    if (next) next.addEventListener('click', function () {
+      if (step === LANES[lane].length - 1) { lane = null; step = 0; render(); document.getElementById('lanePick').scrollIntoView({ behavior: 'smooth' }); }
+      else { step++; render(); }
+    });
+    wizard.querySelectorAll('[data-basket]').forEach(function (b) {
+      b.addEventListener('click', function () { window.bwBasketAdd(Number(b.getAttribute('data-basket')), b); });
+    });
+    wizard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  document.querySelectorAll('[data-lane]').forEach(function (btn) {
+    btn.addEventListener('click', function () { lane = btn.getAttribute('data-lane'); step = 0; render(); });
+  });
+})();
+</script>
+</body>
+</html>
