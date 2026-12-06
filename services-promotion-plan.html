@@ -235,7 +235,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <a href="https://buy.stripe.com/cNi6oH08DbVHaaKg4h3VC29" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $495</a>
                 <a href="https://buy.stripe.com/3cI4gzg7B6Bn0Aa4lz3VC2p" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 3 × $176<span data-i18n="svcPerMo"></span></a>
                 <a href="https://buy.stripe.com/aFabJ16x1cZL6Yy2dr3VC2q" target="_blank" rel="noopener noreferrer" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayParts"></span> · 6 × $88<span data-i18n="svcPerMo"></span></a>
-            </div>
+            <button type="button" onclick="bwBasketAdd('143', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-sm transition shadow">Add to Cart</button>
+                </div>
             <p class="text-xs text-slate-500" data-i18n="svcMech"></p>
             <p class="text-xs font-semibold text-slate-500" data-i18n="svcNoTax"></p>
         </section>
@@ -275,5 +276,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         })();
     </script>
 <script src="bw-site-style.js" defer></script>
+<script src="basket.js" defer></script>
 </body>
 </html>

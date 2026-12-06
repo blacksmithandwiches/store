@@ -231,7 +231,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             </div>
             <div class="flex flex-wrap items-center gap-2">
                 <a href="https://buy.stripe.com/cNi6oH3kP6Bnfv419n3VC2d" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow"><span data-i18n="svcPayFull"></span> · $25</a>
-            </div>
+            <button type="button" onclick="bwBasketAdd('147', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-sm transition shadow">Add to Cart</button>
+                </div>
             <p class="text-xs font-semibold text-slate-500" data-i18n="svcNoTax"></p>
         </section>
     </main>
@@ -270,5 +271,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         })();
     </script>
 <script src="bw-site-style.js" defer></script>
+<script src="basket.js" defer></script>
 </body>
 </html>
