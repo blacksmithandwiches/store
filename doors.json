@@ -5186,6 +5186,106 @@
   ]
  },
  {
+  "id": 184,
+  "slug": "pride-and-prejudice-audiobook",
+  "title": "Pride and Prejudice — Audiobook",
+  "creator": "Jane Austen",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 66 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/austen-pride-and-prejudice.jpg",
+  "description": "The complete audiobook of Jane Austen’s Pride and Prejudice, narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 66). All sixty-one chapters, read in a single voice — total runtime 12 hours 15 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2dR9cVpaRDbeO3hv3VD0f"
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "slug": "the-iliad-annotated",
+  "title": "The Iliad (Annotated)",
+  "creator": "Homer",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 99",
+  "cover": "https://keplers-catalogue.vercel.app/covers/iliad.jpg",
+  "description": "Homer, The Iliad (Annotated) — Blacksmith & Witches Classics, Volume 99. The complete Iliad in Samuel Butler's prose translation, 151,966 words in twenty-four Books: the anger of Achilles, the war without him, the embassy, the death of Patroclus, the vengeance, and the ransom of Hector. With an original introduction, a note on the texts, grouped book notes, a short life of Homer and Butler with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gMdR9f3x8JvciSdW93VD0g"
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "slug": "meditations-audiobook",
+  "title": "Meditations — Audiobook",
+  "creator": "Marcus Aurelius",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 2 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/meditations.jpg",
+  "description": "The complete audiobook of Marcus Aurelius’ Meditations, in George Long’s 1862 translation, narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 2). All twelve books, read in a single voice — total runtime 4 hours 40 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI9AT1cHgbX6Yy4lz3VD0h"
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "slug": "frankenstein-audiobook",
+  "title": "Frankenstein — Audiobook",
+  "creator": "Mary Shelley",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 38 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg",
+  "description": "The complete audiobook of Mary Shelley’s Frankenstein (1831 text), narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 38). All four letters and twenty-four chapters, read in a single voice — total runtime 7 hours 47 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B6fZhg7B9NzbeOaJX3VD0i"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
