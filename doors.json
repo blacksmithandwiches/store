@@ -5286,6 +5286,31 @@
   ]
  },
  {
+  "id": 188,
+  "slug": "the-aeneid-annotated",
+  "title": "The Aeneid (Annotated)",
+  "creator": "Virgil",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 100",
+  "cover": "https://keplers-catalogue.vercel.app/covers/aeneid.jpg",
+  "description": "Virgil, The Aeneid (Annotated) — Blacksmith & Witches Classics, Volume 100. The complete Aeneid in John Dryden's verse translation, 13,702 verse lines, 106,333 words in twelve Books: the storm and Carthage, the fall of Troy, Dido, the descent to the dead, and the Italian war to the death of Turnus. With an original introduction, a note on the texts, grouped book notes, a short life of Virgil and Dryden with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe4gz08DcZL6YyaJX3VD0j"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
