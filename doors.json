@@ -5386,6 +5386,31 @@
   ]
  },
  {
+  "id": 192,
+  "slug": "dracula-audiobook",
+  "title": "Dracula — Audiobook",
+  "creator": "Bram Stoker",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 39 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/stoker-dracula.jpg",
+  "description": "The complete audiobook of Dracula by Bram Stoker, narrated from the house's annotated edition (Blacksmith & Witches Classics, Volume 39). All twenty-seven chapters plus the prefatory and closing notes, read in a single voice — total runtime 15 hours 31 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM9AT08D7FrdmWcS53VD0n"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
