@@ -5336,6 +5336,31 @@
   ]
  },
  {
+  "id": 190,
+  "slug": "the-scarlet-letter-annotated",
+  "title": "The Scarlet Letter (Annotated)",
+  "creator": "Nathaniel Hawthorne",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 102",
+  "cover": "https://keplers-catalogue.vercel.app/covers/scarlet-letter.jpg",
+  "description": "Nathaniel Hawthorne, The Scarlet Letter (Annotated) — Blacksmith & Witches Classics, Volume 102. Genre: Fiction · Classics. The complete romance — \"The Custom-House\" introductory essay entire and all twenty-four chapters, 82,787 words: Hester Prynne on the scaffold, Pearl, Dimmesdale's hidden guilt, and Chillingworth's revenge, closing with the heraldic device on the shared tombstone. With an original introduction, a note on the texts, chapter notes, a short life of Hawthorne with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/aFa28rcVp3pb3Mmf0d3VD0l"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
