@@ -120,13 +120,18 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     .bw-xmas, .bw-xmas * { pointer-events: none !important; }
     .bw-xmas-garland { position: absolute; top: 64px; left: 0; right: 0; height: 68px; z-index: 30; overflow: hidden; }
     .bw-xmas-garland svg { display: block; width: 100%; height: 68px; }
-    .bw-xmas-card { position: absolute; top: 88px; right: max(16px, calc((100% - 80rem) / 2 + 24px)); width: 190px; z-index: 30; border: 3px solid #ffffff; border-radius: 14px; box-shadow: 0 10px 24px rgba(0,0,0,.35); transform: rotate(2deg); overflow: hidden; background: #ffffff; }
+    .bw-xmas-card { display: none; position: absolute; top: 88px; width: 190px; z-index: 30; border: 3px solid #ffffff; border-radius: 14px; box-shadow: 0 10px 24px rgba(0,0,0,.35); transform: rotate(2deg); overflow: hidden; background: #ffffff; }
     .bw-xmas-card img { display: block; width: 100%; height: auto; }
-    @media (max-width: 1180px) { .bw-xmas-card { width: 150px; } }
-    @media (max-width: 980px) { .bw-xmas-card { display: none; } }
-    .bw-xmas-tree { position: fixed; left: 10px; bottom: 10px; width: 84px; z-index: 30; }
+    /* Dec 7, 2026 fix: the framed tree photo stood inside the content column and covered
+       services-band text on the right. It now shows only where the empty right margin can
+       hold it whole (viewport >= 1700px), standing 8px clear of the content column. */
+    @media (min-width: 1700px) { .bw-xmas-card { display: block; right: calc((100% - 80rem) / 2 - 198px); } }
+    .bw-xmas-tree { display: none; position: fixed; bottom: 10px; width: 84px; z-index: 30; }
     .bw-xmas-tree svg { display: block; width: 100%; height: auto; }
-    @media (max-width: 640px) { .bw-xmas-tree { width: 58px; left: 6px; bottom: 6px; } }
+    /* Dec 7, 2026 fix: the corner tree floated over scrolled content (card prices included).
+       It now shows only where the empty left margin can hold it whole (viewport >= 1500px),
+       standing 10px clear of the content column. */
+    @media (min-width: 1500px) { .bw-xmas-tree { display: block; left: calc((100% - 80rem) / 2 - 94px); } }
     .bw-xmas-glow { animation: bwXmasTwinkle 1.5s ease-in-out infinite alternate; }
     .bw-xmas-bulbc { animation: bwXmasBulb 1.5s ease-in-out infinite alternate; }
     .bw-xmas-bauble { transform-box: view-box; animation: bwXmasSway 3.6s ease-in-out infinite alternate; }
@@ -403,7 +408,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-3">
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg><span data-i18n="svc1Name">Author Website</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-website.jpg" alt="Author Website" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc1Name">Author Website</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc1Desc">A complete author website — home, books, about and contact — built like our own house sites.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc1Inst">6 monthly payments of $106</span>
@@ -412,7 +417,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="3.5" y="7" width="17" height="14"/><path d="M3.5 7 12 3l8.5 4"/><path d="M3.5 10.5h17"/><path d="M12 3v7.5"/></svg><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-publish.jpg" alt="Publish-Ready Package" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc2Desc">Cover design, EPUB + print formatting, and publishing setup for one book — ready to upload.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc2Inst">6 monthly payments of $391</span>
@@ -421,7 +426,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M2.5 10 5 3.5h14L21.5 10"/><path d="M2.5 10q3.17 4 6.33 0 3.17 4 6.34 0 3.17 4 6.33 0"/><rect x="4.5" y="13.5" width="15" height="7.5"/><rect x="10" y="16" width="4" height="5"/></svg><span data-i18n="svc3Name">Storefront Build</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-storefront.jpg" alt="Storefront Build" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc3Name">Storefront Build</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc3Desc">Your own online store and catalogue with Stripe checkout — the same machinery as this store.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc3Inst">6 monthly payments of $267</span>
@@ -430,7 +435,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><rect x="5" y="3" width="14" height="18.5" rx="1.5"/><rect x="9.5" y="1.5" width="5" height="4" rx="1"/><path d="M8.3 14l2.7 2.7 5.3-7"/></svg><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-audit.jpg" alt="Catalogue &amp; Store Audit" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc4Desc">A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc4Inst">6 monthly payments of $26</span>
@@ -439,7 +444,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M12 21.5S5.5 15.9 5.5 11a6.5 6.5 0 1 1 13 0c0 4.9-6.5 10.5-6.5 10.5z"/><circle cx="12" cy="11" r="2.3"/></svg><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-gbp.jpg" alt="Google Business Profile Setup" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc5Desc">We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc5Inst">6 monthly payments of $53</span>
@@ -448,7 +453,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><img src="https://bw-files.vercel.app/svc-img/goddess-xsvc18.jpg" alt="Digital Catalogue &amp; Menu Build" width="18" height="18" class="shrink-0" style="border-radius:22%;object-fit:cover"><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc18Desc">A digital catalogue or menu for your shop, café or studio — designed once, delivered as a web page and a print-ready PDF.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc18Inst">6 monthly payments of $79</span>
