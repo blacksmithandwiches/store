@@ -5436,6 +5436,31 @@
   ]
  },
  {
+  "id": 194,
+  "slug": "crime-and-punishment-audiobook",
+  "title": "Crime and Punishment — Audiobook",
+  "creator": "Fyodor Dostoevsky",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 87 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/crime-and-punishment.jpg",
+  "description": "The complete audiobook of Crime and Punishment by Fyodor Dostoevsky, in Constance Garnett's translation, narrated from the house's annotated edition (Blacksmith & Witches Classics, Volume 87). All six parts and the epilogue, read in a single voice — total runtime 20 hours 49 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI3cvg7B6Bngz819n3VD0p"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
