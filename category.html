@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Category — Blacksmith &amp; Witches</title>
+<meta name="description" content="One category of the one Blacksmith & Witches store, on its own page — 20 releases per page, real page addresses.">
+<style>
+  :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
+  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.5}
+  a{color:var(--blue)}
+  .band{background:var(--dark);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .band .mark{font-weight:900;font-size:22px;color:#fff;text-decoration:none}
+  .band .mark .sun{color:var(--yellow)}
+  .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
+  .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a:hover{color:var(--yellow)}
+  .util{background:var(--blue);color:#fff;text-align:center;padding:6px 12px;font-size:14px;font-weight:700}
+  main{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+  .crumb{font-size:14px;color:var(--mut);margin-bottom:18px}
+  h1{font-size:34px;color:var(--dark);margin:8px 0 4px}
+  .sub{color:var(--mut);margin:0 0 24px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+  .card{border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:6px;background:#fff}
+  .card img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+  .card .sec{align-self:flex-start;background:#eaf2fd;color:var(--blue);font-weight:800;font-size:11px;padding:3px 8px;border-radius:7px;text-transform:uppercase;letter-spacing:.06em}
+  .card .t{font-weight:900;color:var(--dark);font-size:17px;line-height:1.3}
+  .card .c{color:var(--mut);font-size:14px}
+  .card .f{color:var(--mut);font-size:13px}
+  .card .p{font-weight:900;color:var(--dark);margin-top:auto}
+  .card a.open{font-weight:800;text-decoration:none}
+  .bb{background:var(--yellow);color:var(--dark);border:none;font-weight:800;border-radius:999px;padding:9px 14px;cursor:pointer;font-size:15px}
+  .pager{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+  .pager a,.pager span{padding:9px 15px;border-radius:12px;font-weight:700;font-size:15px;text-decoration:none}
+  .pager a{background:#eef2f7;color:var(--ink)}
+  .pager a:hover{background:#dbe4ee}
+  .pager span.cur{background:var(--dark);color:#fff}
+  .wait{color:var(--mut);text-align:center;padding:40px 0}
+  footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<div class="util">20% off everything until December 25 — enter <strong>WINTER20</strong> at checkout.</div>
+<header class="band">
+  <a class="mark" href="index.html"><span class="sun">🌻</span> Blacksmith &amp; Witches</a>
+  <nav>
+    <a href="index.html">Store</a>
+    <a href="publish.html">Publish</a>
+    <a href="services.html">Services</a>
+    <a href="basket.html" data-bw-basket-slot="band">Cart<span data-bw-basket-count></span></a>
+  </nav>
+</header>
+<main>
+  <div class="crumb"><a href="index.html">Store</a> › <span id="crumbCat"></span></div>
+  <h1 id="h">Category</h1>
+  <p class="sub" id="sub"></p>
+  <div id="grid" class="grid"><div class="wait">Loading the shelf…</div></div>
+  <nav id="pager" class="pager" aria-label="Category pages"></nav>
+</main>
+<footer>Blacksmith &amp; Witches — the one store. Prices in Canadian dollars.</footer>
+<script src="bw-i18n.js"></script>
+<script src="basket.js"></script>
+<script>
+(function () {
+  // Real category pages (Dmitri's order, Dec 7, 2026): each front-page pill
+  // lands HERE, on a page with its own address — category.html?cat=<key>&
+  // page=<n> — 20 releases per page (the front grid's standing amount),
+  // page numbers are real links. The key is the language-independent
+  // category key; every label renders in the visitor's language through
+  // the shared dictionary (bw-i18n.js).
+  var PER_PAGE = 20;
+  var KEYS = ['all', 'books', 'kids', 'video', 'art', 'services', 'gifts'];
+  var q = new URLSearchParams(window.location.search);
+  var cat = q.get('cat') || 'all';
+  if (KEYS.indexOf(cat) === -1) cat = 'all';
+  var page = parseInt(q.get('page') || '1', 10);
+  if (!(page >= 1)) page = 1;
+  document.documentElement.lang = curLang;
+  var name = cat === 'all' ? t('catAll') : catLabel(cat);
+  document.getElementById('h').textContent = name;
+  document.getElementById('crumbCat').textContent = name;
+  document.title = name + ' — Blacksmith & Witches';
+  function hrefFor(n) { return 'category.html?cat=' + encodeURIComponent(cat) + '&page=' + n; }
+  fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
+    var mine = items.filter(function (x) { return x.status === 'approved' && (cat === 'all' || x.category === cat); });
+    mine.sort(function (a, b) { return b.id - a.id; }); // newest first, the front grid's default order
+    var total = mine.length;
+    document.getElementById('sub').textContent = pluralText('result', total);
+    var totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
+    if (page > totalPages) page = totalPages;
+    var grid = document.getElementById('grid');
+    grid.innerHTML = '';
+    var slice = mine.slice((page - 1) * PER_PAGE, page * PER_PAGE);
+    if (!slice.length) {
+      grid.innerHTML = '<div class="wait">' + t('emptyTitle') + '</div>';
+      return;
+    }
+    slice.forEach(function (p) {
+      var card = document.createElement('div'); card.className = 'card';
+      var href = 'item.html?' + (p.id ? 'id=' + p.id : 'slug=' + encodeURIComponent(p.slug));
+      card.innerHTML = (p.cover ? '<a href="' + href + '"><img src="' + p.cover + '" alt="" loading="lazy"></a>' : '') +
+        '<span class="sec"></span>' +
+        '<div class="t"></div><div class="c"></div>' +
+        '<div class="f">' + (Array.isArray(p.formats) ? p.formats.join(' • ') : (p.formats || '')) + '</div>' +
+        '<div class="p">$' + Number(p.price).toFixed(2) + ' CAD</div>' +
+        '<a class="open" href="' + href + '">' + t('detailsBtn') + ' →</a>';
+      card.querySelector('.sec').textContent = catLabel(p.category);
+      card.querySelector('.t').textContent = p.title;
+      card.querySelector('.c').textContent = t('byWord') + ' ' + p.creator;
+      if (p.basket_eligible && p.id) {
+        var b = document.createElement('button'); b.className = 'bb'; b.textContent = 'Add to Cart';
+        b.addEventListener('click', function () { window.bwBasketAdd(p.id, b); });
+        card.appendChild(b);
+      }
+      grid.appendChild(card);
+    });
+    if (totalPages > 1) {
+      var pg = document.getElementById('pager');
+      var html = '';
+      if (page > 1) html += '<a href="' + hrefFor(page - 1) + '">' + t('pagePrev') + '</a>';
+      for (var i = 1; i <= totalPages; i++) {
+        html += i === page ? '<span class="cur">' + i + '</span>' : '<a href="' + hrefFor(i) + '">' + i + '</a>';
+      }
+      if (page < totalPages) html += '<a href="' + hrefFor(page + 1) + '">' + t('pageNext') + '</a>';
+      pg.innerHTML = html;
+    }
+  }).catch(function () {
+    document.getElementById('grid').innerHTML = '<div class="wait">The store list could not be loaded. Please reload the page.</div>';
+  });
+})();
+</script>
+</body>
+</html>

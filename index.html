@@ -789,13 +789,13 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
         <div class="flex flex-col md:flex-row gap-4 items-center justify-start bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
             <div class="flex flex-wrap gap-2 w-full md:w-auto" id="categoryFilters">
-                <button onclick="filterCategory('all', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</button>
-                <button onclick="filterCategory('books', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</button>
-                <button onclick="filterCategory('kids', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_kids">Kids' Books</button>
-                <button onclick="filterCategory('video', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_video">Video</button>
-                <button onclick="filterCategory('art', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_art">Art & Prints</button>
-                <button onclick="filterCategory('services', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</button>
-                <button onclick="filterCategory('gifts', this)" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</button>
+                <a href="category.html?cat=all" class="cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</a>
+                <a href="category.html?cat=books" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</a>
+                <a href="category.html?cat=kids" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_kids">Kids' Books</a>
+                <a href="category.html?cat=video" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_video">Video</a>
+                <a href="category.html?cat=art" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_art">Art & Prints</a>
+                <a href="category.html?cat=services" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</a>
+                <a href="category.html?cat=gifts" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</a>
             </div>
         </div>
         <div id="searchFeedback" style="display:none" class="mt-3 items-center justify-between gap-3 flex-wrap rounded-xl border border-brandBlue bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 shadow-sm">
@@ -4226,6 +4226,38 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                                 "description": "Homer, The Iliad (Annotated) — Blacksmith & Witches Classics, Volume 99. The complete Iliad in Samuel Butler's prose translation, 151,966 words in twenty-four Books: the anger of Achilles, the war without him, the embassy, the death of Patroclus, the vengeance, and the ransom of Hector. With an original introduction, a note on the texts, grouped book notes, a short life of Homer and Butler with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
                                 "download_url": "https://buy.stripe.com/4gMdR9f3x8JvciSdW93VD0g",
                                 "cover_url": "https://keplers-catalogue.vercel.app/covers/iliad.jpg"
+                    },
+                    {
+                                "id": 186,
+                                "title": "Meditations — Audiobook",
+                                "creator": "Marcus Aurelius",
+                                "category": "books",
+                                "price": 9.95,
+                                "formats": [
+                                            "MP3"
+                                ],
+                                "status": "approved",
+                                "badge": "Blacksmith & Witches Classics - Volume 2 (Audiobook)",
+                                "excerpt": null,
+                                "description": "The complete audiobook of Marcus Aurelius’ Meditations, in George Long’s 1862 translation, narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 2). All twelve books, read in a single voice — total runtime 4 hours 40 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+                                "download_url": "https://buy.stripe.com/3cI9AT1cHgbX6Yy4lz3VD0h",
+                                "cover_url": "https://keplers-catalogue.vercel.app/covers/meditations.jpg"
+                    },
+                    {
+                                "id": 187,
+                                "title": "Frankenstein — Audiobook",
+                                "creator": "Mary Shelley",
+                                "category": "books",
+                                "price": 9.95,
+                                "formats": [
+                                            "MP3"
+                                ],
+                                "status": "approved",
+                                "badge": "Blacksmith & Witches Classics - Volume 38 (Audiobook)",
+                                "excerpt": null,
+                                "description": "The complete audiobook of Mary Shelley’s Frankenstein (1831 text), narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 38). All four letters and twenty-four chapters, read in a single voice — total runtime 7 hours 47 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+                                "download_url": "https://buy.stripe.com/9B6fZhg7B9NzbeOaJX3VD0i",
+                                "cover_url": "https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg"
                     }
         ];
 
@@ -4916,14 +4948,28 @@ ${basketBarHtml}
             if (!bar) return;
             if (!totalPages || totalPages <= 1) { bar.innerHTML = ''; return; }
             const btnBase = 'px-3.5 py-2 rounded-xl text-sm transition ';
+            // Plain browsing (no search / series / wishlist / My Works in
+            // play): the page numbers are REAL LINKS to the category pages
+            // (Dmitri's order, Dec 7, 2026) — a click lands on that page of
+            // the category, the way a normal shop behaves, instead of
+            // re-rendering in place and jumping up the page. Filtered views
+            // keep the in-place buttons (their state lives on this page).
+            const plainBrowse = !searchQuery.trim() && !currentSeries && !wishlistOnly && !showOnlyMyWorks;
+            const pageHref = function (n) { return 'category.html?cat=' + encodeURIComponent(currentCategory) + '&page=' + n; };
             let html = '';
-            if (currentPage > 1) html += `<button onclick="goToPage(${currentPage - 1})" class="${btnBase}bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pagePrev')}</button>`;
+            if (currentPage > 1) html += plainBrowse
+                ? `<a href="${pageHref(currentPage - 1)}" class="${btnBase}inline-block bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pagePrev')}</a>`
+                : `<button onclick="goToPage(${currentPage - 1})" class="${btnBase}bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pagePrev')}</button>`;
             for (let i = 1; i <= totalPages; i++) {
                 html += i === currentPage
                     ? `<span class="${btnBase}bg-brandDarkBlue text-white font-bold shadow-sm">${i}</span>`
+                    : plainBrowse
+                    ? `<a href="${pageHref(i)}" class="${btnBase}inline-block bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${i}</a>`
                     : `<button onclick="goToPage(${i})" class="${btnBase}bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${i}</button>`;
             }
-            if (currentPage < totalPages) html += `<button onclick="goToPage(${currentPage + 1})" class="${btnBase}bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pageNext')}</button>`;
+            if (currentPage < totalPages) html += plainBrowse
+                ? `<a href="${pageHref(currentPage + 1)}" class="${btnBase}inline-block bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pageNext')}</a>`
+                : `<button onclick="goToPage(${currentPage + 1})" class="${btnBase}bg-slate-100 text-slate-700 hover:bg-slate-200 font-semibold">${t('pageNext')}</button>`;
             bar.innerHTML = html;
         }
         function goToPage(n) {
@@ -5816,7 +5862,7 @@ if ('serviceWorker' in navigator) {
     function bwPickCategory(cat) {
         var sel = document.getElementById('searchCatSelect');
         if (sel) sel.value = cat;
-        var btn = document.querySelector('#categoryFilters .cat-btn[onclick*="\'' + cat + '\'"]');
+        var btn = document.querySelector('#categoryFilters .cat-btn[href*="cat=' + cat + '"]');
         if (btn && typeof window.filterCategory === 'function') window.filterCategory(cat, btn);
         bwClosePanels();
         var grid = document.getElementById('productGrid');
