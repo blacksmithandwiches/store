@@ -5161,6 +5161,31 @@
   ]
  },
  {
+  "id": 183,
+  "slug": "confessions-annotated",
+  "title": "Confessions (Annotated)",
+  "creator": "Saint Augustine",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 98",
+  "cover": "https://keplers-catalogue.vercel.app/covers/confessions.jpg",
+  "description": "Saint Augustine, Confessions (Annotated) — Blacksmith & Witches Classics, Volume 98. The complete Confessions in E. B. Pusey's translation, 111,775 words in thirteen Books: the pear theft, the Manichaean years, Ambrose at Milan, the voice in the garden, Monica and Ostia — then memory, time, and Genesis. With an original introduction, a note on the texts, book notes, a short life of Augustine with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJedR9aNh0cZaaK2dr3VD0e"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
