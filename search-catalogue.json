@@ -2711,6 +2711,21 @@
   "badge": "Blacksmith & Witches Classics - Volume 2 (Audiobook)"
  },
  {
+  "id": 187,
+  "title": "Frankenstein — Audiobook",
+  "creator": "Mary Shelley",
+  "category": "books",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "excerpt": "",
+  "description": "The complete audiobook of Mary Shelley’s Frankenstein (1831 text), narrated from the house’s annotated edition (Blacksmith & Witches Classics, Volume 38). All four letters and twenty-four chapters, read in a single voice — total runtime 7 hours 47 minutes. Delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "cover": "https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg",
+  "url": "https://buy.stripe.com/9B6fZhg7B9NzbeOaJX3VD0i",
+  "badge": "Blacksmith & Witches Classics - Volume 38 (Audiobook)"
+ },
+ {
   "id": 185,
   "title": "The Iliad (Annotated)",
   "creator": "Homer",
