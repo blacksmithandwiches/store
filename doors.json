@@ -5411,6 +5411,31 @@
   ]
  },
  {
+  "id": 193,
+  "slug": "the-awakening-and-the-yellow-wallpaper-annotated",
+  "title": "The Awakening and The Yellow Wallpaper (Annotated)",
+  "creator": "Kate Chopin and Charlotte Perkins Gilman",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 104",
+  "cover": "https://keplers-catalogue.vercel.app/covers/awakening-yellow-wallpaper.jpg",
+  "description": "Kate Chopin and Charlotte Perkins Gilman, The Awakening and The Yellow Wallpaper (Annotated) — Blacksmith & Witches Classics, Volume 104. Genre: Fiction · Classics. The two great American classroom texts of a woman's awakening in one volume: Chopin's The Awakening complete in all thirty-nine chapters (49,661 words) — Edna Pontellier's summer at Grand Isle, her swimming, her painting, and the pigeon-house — and Gilman's \"The Yellow Wallpaper\" complete (6,078 words), the secret journal of the rest cure. With an original introduction, a note on the texts, chapter and story notes, short lives of both writers with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A28r9JdbVH5Uu19n3VD0o"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
