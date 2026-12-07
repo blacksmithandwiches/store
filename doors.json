@@ -5311,6 +5311,31 @@
   ]
  },
  {
+  "id": 189,
+  "slug": "the-wealth-of-nations-student-selections-annotated",
+  "title": "The Wealth of Nations — Student Selections (Annotated)",
+  "creator": "Adam Smith",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 101",
+  "cover": "https://keplers-catalogue.vercel.app/covers/wealth-of-nations.jpg",
+  "description": "Adam Smith, The Wealth of Nations — Student Selections (Annotated) — Blacksmith & Witches Classics, Volume 101. STUDENT SELECTIONS — not the complete work: the Introduction and Plan of the Work, Book I complete (the division of labour, money, price, wages, profit and rent) and Book II complete (stock, capital, banking, productive and unproductive labour), with Book IV Chapters I, II and VIII — the mercantile system, restraints upon importation and the invisible hand, and the conclusion of the mercantile system; 172,178 words. With an original introduction, a note on the texts, chapter notes, a short life of Smith with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY9AT7B5e3P3Mm19n3VD0k"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
