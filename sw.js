@@ -29,7 +29,12 @@
    label with the stale cached dictionary's "Basket" — Dmitri saw exactly
    that on the front page. The bump drops the v11 cache on activate, so
    bw-i18n.js, basket.js and basket.html are fetched fresh. */
-const CACHE = 'bw-shell-v12';
+/* v13 (Dec 7, 2026): the catalogue fold merged the Bookstore and
+   Catalogue nav doors into the single Store door and rewrote the
+   dictionary's doorBookstore/doorCatalogue values to "Store" in
+   all 30 languages — bump per the v2 rule so returning visitors
+   fetch the fresh dictionary and shell. */
+const CACHE = 'bw-shell-v13';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())

@@ -23,6 +23,11 @@
    "source": "/:path*"
   },
   {
+   "destination": "https://blacksmithandwitches.com/",
+   "permanent": true,
+   "source": "/bookstore.html"
+  },
+  {
    "destination": "https://home.blacksmithandwitches.com/reading-room.html",
    "permanent": true,
    "source": "/reading-room.html"
