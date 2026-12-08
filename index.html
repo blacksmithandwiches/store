@@ -68,6 +68,11 @@ html, body { overflow-x: clip; }
   .bw-topnav > div { flex-wrap: wrap; }
   #bwNavShade { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
   #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
+  /* Dec 8, 2026 header fix: the wordmark runs a touch smaller on phones so the
+     Menu button shares its row (wordmark + Menu would otherwise exceed 360-430px
+     widths and push Menu onto a row of its own). Inline font-size is overridden
+     here with !important; desktop is untouched. */
+  header a.bw-wordmark { font-size: clamp(1rem, 4.6vw, 1.25rem) !important; }
 }
 </style>
 <style id="bw-lang-gear">
@@ -226,14 +231,16 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
-                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-lg sm:text-xl shadow">
+                <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-sm sm:text-base shadow">
                     b&w
                 </div>
                 <div>
-                    <a href="https://blacksmithandwitches.com/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:clamp(1.05rem,6.4vw,1.7rem);font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & <span style="font-size:0.7em">Witches</span></a>
+                    <a href="https://blacksmithandwitches.com/" class="bw-wordmark hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:clamp(1.05rem,6.4vw,1.7rem);font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & <span style="font-size:0.7em">Witches</span></a>
                     <span class="text-xs hidden sm:block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
                 </div>
             </div>
+            <!-- Dec 8, 2026 header fix: Menu sits on the wordmark row on phones (was last in the doors cluster, where it wrapped onto a row of its own below 500px). -->
+            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0 ml-auto" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             <div class="flex items-center gap-2 flex-1 min-w-[300px] max-[900px]:order-3 max-[900px]:basis-full">
                 <label for="searchInput" class="sr-only" data-i18n="searchLabel">Search</label>
                 <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
@@ -318,7 +325,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                     <div id="bwLangMount" class="bw-lang-mount"></div>
                     <div id="bwStyleMount" class="shrink-0"></div>
-                    <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             </div>
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
