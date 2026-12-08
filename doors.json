@@ -5636,6 +5636,31 @@
   ]
  },
  {
+  "id": 202,
+  "slug": "symposium-annotated",
+  "title": "Symposium (Annotated)",
+  "creator": "Plato",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 112",
+  "cover": "https://keplers-catalogue.vercel.app/covers/symposium.jpg",
+  "description": "Plato, Symposium (Annotated) — Blacksmith & Witches Classics, Volume 112. Genre: Philosophy · Classics. The complete dialogue, unabridged, in Benjamin Jowett's classic translation: the banquet at Agathon's house, the speeches in praise of Love by Phaedrus, Pausanias, Eryximachus, Aristophanes, and Agathon, Socrates' report of Diotima's teaching and the ladder of love, and Alcibiades' drunken praise of Socrates. With an original introduction, a note on the texts, section notes covering all nine sections, a short life of Plato with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU5kDg7Bf7TciS19n3VD0x"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
