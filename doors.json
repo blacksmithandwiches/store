@@ -5561,6 +5561,31 @@
   ]
  },
  {
+  "id": 199,
+  "slug": "the-divine-comedy-annotated",
+  "title": "The Divine Comedy (Annotated)",
+  "creator": "Dante Alighieri",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 109",
+  "cover": "https://keplers-catalogue.vercel.app/covers/divine-comedy.jpg",
+  "description": "Dante Alighieri, The Divine Comedy (Annotated) — Blacksmith & Witches Classics, Volume 109. Genre: Poetry · Classics. The complete poem in Henry Francis Cary's classic blank-verse translation: Hell (34 cantos), Purgatory (33) and Paradise (33) — one hundred cantos, 13,910 lines, unabridged, from the dark wood to the Love that moves the sun and all the stars. With an original introduction, a note on the texts, canto notes in clusters covering all one hundred cantos, a short life of the author with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B69AT6x13pbgz819n3VD0u"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
