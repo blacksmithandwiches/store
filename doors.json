@@ -5611,6 +5611,31 @@
   ]
  },
  {
+  "id": 201,
+  "slug": "history-of-the-peloponnesian-war-annotated",
+  "title": "History of the Peloponnesian War (Annotated)",
+  "creator": "Thucydides",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 111",
+  "cover": "https://keplers-catalogue.vercel.app/covers/thucydides-peloponnesian-war.jpg",
+  "description": "Thucydides, History of the Peloponnesian War (Annotated) — Blacksmith & Witches Classics, Volume 111. Genre: History · Classics. The complete history in eight books and twenty-six chapters, unabridged, in Richard Crawley's classic translation of 1872: the growth of Athenian empire and Sparta's fear, Pericles' Funeral Oration, the Plague of Athens, the revolt of Mitylene, the Melian Dialogue, and the Sicilian catastrophe — ending where Thucydides left it, in the war's twenty-first year. With an original introduction, a note on the texts, chapter notes in clusters covering all 26 chapters, a short life of the author with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E9AT3kP9Nz5Uu19n3VD0w"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
