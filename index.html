@@ -4731,7 +4731,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             if (related.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandDarkBlue pb-2">${t('moreLikeThis')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${related.map(miniCardHtml).join('')}</div></div>`;
             const standardBarHtml = `                <div class="bg-slate-50 px-5 py-4 mt-6 rounded-xl border border-slate-100 flex flex-wrap items-center justify-between gap-3">
                     <span class="text-xl font-black text-brandDarkBlue">${priceDisplay}</span>
-                    <div class="flex items-center gap-2">
+                    <div class="flex flex-wrap items-center gap-2">
                         <button type="button" onclick="toggleWishlist('${p.id}')" class="bg-white border border-slate-200 hover:border-red-300 font-bold px-3 py-2 rounded-xl text-xs transition inline-flex items-center gap-1.5 ${wished ? 'text-red-500' : 'text-slate-600'}" title="${t(wished ? 'removeWishlist' : 'addWishlist')}">
                             <span class="text-base leading-none">${wished ? '&#9829;' : '&#9825;'}</span><span>${t('wishlist')}</span>
                         </button>
@@ -5737,9 +5737,9 @@ ${basketBarHtml}
                         <div class="text-xs text-slate-400 font-medium pt-2">${t('fFormats')}: ${formatsStr}</div>
                         </div>
                     </div>
-                    <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex items-center justify-between">
+                    <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
                         <span class="text-lg font-black text-brandDarkBlue">${priceDisplay}</span>
-                        <div class="flex items-center space-x-2">
+                        <div class="flex flex-wrap items-center gap-2">
                             <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-lg leading-none px-1.5 py-1 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
                             <button type="button" onclick="openProduct('${p.id}')" class="bg-white border border-slate-300 text-brandDarkBlue hover:border-brandBlue font-bold px-3 py-2 rounded-xl text-xs transition">${t('detailsBtn')}</button>
                             ${!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0 ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-xs transition shadow">Add to Cart</button>` : ''}
