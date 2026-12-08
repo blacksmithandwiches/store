@@ -396,84 +396,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         try { if (sessionStorage.getItem('bw_offer_dec2026_dismissed') === '1') { var ob = document.getElementById('offerBanner'); if (ob) ob.style.display = 'none'; } } catch (e) { /* ignore */ }
     </script>
 
-    <!-- SERVICES BAND — house services for sale, directly under the header (owner's order, Nov 23, 2026).
-         Slim by design: the books-first layout below is untouched. The four Order buttons take the
-         minted Stripe payment links — slots marked data-svc-link; see
-         ~/workspace/store-work/upgrade/services-manifest.md for the link state. -->
-    <section id="servicesBand" class="bg-white border-b-4 border-brandYellow">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
-            <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue" data-i18n="svcTitle">Services — we build it for you</h2>
-                <p class="text-sm text-slate-500 max-w-2xl mx-auto" data-i18n="svcSub">Fixed prices, no hourly meter. Built by the house behind this store — AI-assisted, disclosed plainly, delivered by email.</p>
-            </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-3">
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc1Name">Author Website</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc1Desc">A complete author website — home, books, about and contact — built like our own house sites.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc1Inst">6 monthly payments of $106</span>
-                        <!-- svc1: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
-                        <a href="services.html#svc1" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc2Desc">Cover design, EPUB + print formatting, and publishing setup for one book — ready to upload.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc2Inst">6 monthly payments of $391</span>
-                        <!-- svc2: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
-                        <a href="services.html#svc2" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc3Name">Storefront Build</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc3Desc">Your own online store and catalogue with Stripe checkout — the same machinery as this store.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc3Inst">6 monthly payments of $267</span>
-                        <!-- svc3: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
-                        <a href="services.html#svc3" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc4Desc">A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc4Inst">6 monthly payments of $26</span>
-                        <!-- svc4: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
-                        <a href="services.html#svc4" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc5Desc">We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc5Inst">6 monthly payments of $53</span>
-                        <!-- svc5: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
-                        <a href="services.html#svc5" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
-                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc18Desc">A digital catalogue or menu for your shop, café or studio — designed once, delivered as a web page and a print-ready PDF.</p>
-                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
-                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc18Inst">6 monthly payments of $79</span>
-                        <!-- svc18 (band card 6, added Nov 25 on Dmitri's order — six offers so the band sits even): band leads with the 6-payment figure only; the button opens the service's own page (services-manifest.md) -->
-                        <a href="services-catalogue-menu-build.html" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
-                    </div>
-                </article>
-            </div>
-            <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center">
-                <p class="text-sm font-semibold text-slate-600" data-i18n="svcPromo">Sell here too — promote your work: Featured CAD $5 · Spotlight CAD $9 · Top CAD $15</p>
-                <a href="promote.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPromoBtn">Promote your work →</a>
-            </div>
-            <div class="mt-3 bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center gap-3 hover:border-brandBlue hover:shadow transition">
-                <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
-                <p class="text-sm text-slate-600 flex-grow" data-i18n="rentStripText">Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.</p>
-                <a href="https://elchrent.com" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap" data-i18n="rentStripBtn">Visit ElchRent</a>
-            </div>
-        </div>
-    </section>
-
     <!-- HERO BANNER -->
     <section class="bg-gradient-to-b from-brandDarkBlue to-brandBlue text-white py-4 px-4 sm:px-6 shadow-inner border-b-2 border-brandYellow">
         <div class="max-w-4xl mx-auto text-center space-y-2">
@@ -541,254 +463,6 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         (function () { try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { var v = document.getElementById('bwXmasHeroVideo'); if (v) { v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls', ''); } } } catch (e) { /* ignore */ } })();
     </script>
     <!-- /CHRISTMAS HERO -->
-    <!-- ONE STORE SHELVES + PUBLISH DOOR — the One Store build (Dec 6, 2026):
-         the catalogue's shelves stand here as sections of the one store,
-         under the one name — Blacksmith & Witches. Each shelf opens its
-         section page; every item page carries all of the item's buy doors.
-         The Publish door opens the self-publishing design (publish.html). -->
-    <section id="bwShelves" class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue">One store, every shelf</h2>
-                <p class="text-sm text-slate-500 max-w-2xl mx-auto">The catalogue lives here now — the same books and goods, in sections, under one name: Blacksmith &amp; Witches. The catalogue address stays live as a door into this store.</p>
-                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 max-w-[1140px] mx-auto" id="bwShelfGrid"></div>
-        </div>
-    </section>
-    <script>
-    (function () {
-        var defs = [
-            ['Classics', 'The annotated Classics, volume by volume'],
-            ['Horror', 'Dracula, Frankenstein and their shelf-mates'],
-            ['Science Fiction', 'Teraura and the scientific romances'],
-            ['Classic Fiction', 'The great novels, annotated'],
-            ["Children's", 'Books for young readers'],
-            ['Adventure', 'Voyages, quests and the open sea'],
-            ['Poetry', 'Poems, whole and annotated'],
-            ['Art', 'Prints and the cover paintings'],
-            ['Services', 'The house at work for authors'],
-            ['Video', 'Films and episodes to watch'],
-            ['Gifts', 'Calendars and gift sets']
-        ];
-        fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
-            var counts = {};
-            items.forEach(function (x) { counts[x.section] = (counts[x.section] || 0) + 1; });
-            var grid = document.getElementById('bwShelfGrid');
-            if (!grid) return;
-            grid.innerHTML = defs.filter(function (d) { return counts[d[0]]; }).map(function (d) {
-                return '<a href="shelf.html?section=' + encodeURIComponent(d[0]) + '" class="block bg-white border border-slate-200 rounded-2xl p-4 hover:border-brandBlue hover:shadow transition">' +
-                    '<span class="block text-base font-black text-brandDarkBlue">' + d[0] + '</span>' +
-                    '<span class="block text-xs text-slate-500 mt-1">' + d[1] + '</span>' +
-                    '<span class="block text-xs font-bold text-brandBlue mt-2">' + counts[d[0]] + ' items →</span></a>';
-            }).join('');
-        }).catch(function () { /* shelves are an addition; the store below stands without them */ });
-    })();
-    </script>
-    <section id="bwPublishDoor" class="bg-white border-b-4 border-brandYellow">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-4">
-            <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
-                <span class="block text-4xl" aria-hidden="true">📖</span>
-                <span class="block text-xl font-black text-brandDarkBlue mt-2">Publish a book</span>
-                <span class="block text-sm text-slate-600 mt-1">Big icons, one step per screen, every cost before the till.</span>
-            </a>
-            <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
-                <span class="block text-4xl" aria-hidden="true">🎙️</span>
-                <span class="block text-xl font-black text-brandDarkBlue mt-2">Record &amp; produce</span>
-                <span class="block text-sm text-slate-600 mt-1">From an idea or a track to a release listeners can buy.</span>
-            </a>
-        </div>
-        <p class="text-center text-xs text-slate-500 pb-6 px-4">The house checks everything by hand before anything goes public — the Publish door replaces the email-and-forms road, not the checking.</p>
-    </section>
-    <!-- /ONE STORE SHELVES + PUBLISH DOOR -->
-
-
-    <!-- PAPERBACK PRINTING AD — hand-built (Dmitri's order, Dec 2, 2026:
-         "advertise it on our website"). The new service, advertised on the
-         store front: Paperback Printing — Printed in Ontario. Hand-built
-         section; the data regen splices only the products fallback, so this
-         carries through. Fee is quoted per job (Dmitri's ruling) — no number. -->
-    <style>
-        #bwPrintAd .bw-print-covers { display: flex; align-items: flex-end; justify-content: center; gap: 0; }
-        #bwPrintAd .bw-print-covers img { width: 31%; border-radius: 10px; box-shadow: 0 12px 28px rgba(17,24,39,.22); border: 1px solid #E5E7EB; background: #fff; }
-        #bwPrintAd .bw-print-covers img.bw-print-mid { width: 36%; margin: 0 -4%; z-index: 2; }
-    </style>
-    <section id="bwPrintAd" class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="space-y-4">
-                <p class="text-xs sm:text-sm font-black uppercase tracking-widest text-brandDarkBlue">New service — for authors</p>
-                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue">Bring us the manuscript. Leave with printed books.</h2>
-                <p class="text-base sm:text-lg text-slate-700">Your finished book, printed as real paperbacks here in Ontario. We prepare the files to press standard, one printed proof goes into your hands before the run, and the house coordinates everything from files to delivery — you talk to us, never to a press. The fee is quoted per job, in writing, before anything prints.</p>
-                <div class="pt-1">
-                    <a href="services-paperback-printing.html" class="inline-block bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-5 py-2.5 rounded-xl text-sm sm:text-base transition shadow">See paperback printing →</a>
-                </div>
-                <p class="text-xs text-slate-500">Made for launch stock, event copies and review copies — books you hand to people.</p>
-            </div>
-            <figure class="m-0">
-                <div class="bw-print-covers" aria-hidden="true">
-                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="" loading="lazy">
-                    <img class="bw-print-mid" src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="" loading="lazy">
-                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="" loading="lazy">
-                </div>
-                <figcaption class="text-center text-xs text-slate-500 pt-3">Printed by the house — Jane Eyre, Dorian Gray and Wuthering Heights already live as paperbacks.</figcaption>
-            </figure>
-        </div>
-    </section>
-    <!-- /PAPERBACK PRINTING AD -->
-
-    <!-- WEEKLY SALES FLIER — hand-built section (Dmitri's order, Dec 2, 2026:
-         "do like weekly flier of sales — usual cycle stores have"). One flier
-         at a time: this block replaces the previous week's flier. Marked
-         #bwWeeklyFlier; the data regen splices only the products fallback,
-         so the daily rotation preserves this section. Standing prices only,
-         from the live approved products snapshot of Dec 4, 2026. Week of
-         Friday Dec 4 to Thursday Dec 10, 2026. Pattern mirrored (house words
-         only): the Barnes &amp; Noble / Indigo December gift-collection frame
-         — a named seasonal collection with a clear end date — plus the
-         FriesenPress bundle framing for the Author's Start. -->
-    <section id="bwWeeklyFlier" class="bg-white border-b-4 border-brandYellow">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>This Week's Flier</span></h2>
-                <p class="text-sm text-slate-500 max-w-2xl mx-auto">December gift picks for the week ahead — Friday, December 4 to Thursday, December 10, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
-                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3 max-w-[1140px] mx-auto">
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Jane Eyre (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Charlotte Brontë</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Picture of Dorian Gray (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Oscar Wilde</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="Frankenstein (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Frankenstein (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Mary Shelley</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span>
-                        <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/crime-and-punishment.jpg" alt="Crime and Punishment (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Crime and Punishment (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Fyodor Dostoevsky</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/great-gatsby.jpg" alt="The Great Gatsby (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Great Gatsby (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">F. Scott Fitzgerald</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://bw-files.vercel.app/advent-cover-32ca4a1abbfe0384.jpg" alt="A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">24 days of reading</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="block">
-                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">Publish-Ready Package</span></span>
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Publish-Ready Package</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Services lead — one book, ready to upload</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$2,195</span>
-                        <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="offers.html" class="block">
-                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">The Author's Start</span></span>
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Author's Start — December Bundle</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Author Website + Google Business Profile + Catalogue &amp; Store Audit — until Dec 31, 2026 (regular $1,035)</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$945</span>
-                        <a href="offers.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://bw-files.vercel.app/art-vol38-17653afa777b498c.jpg" alt="The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Art — twelve paintings, print-ready</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$10.45</span>
-                        <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://bw-files.vercel.app/gift-cover-288cdcbe03d78474.jpg" alt="Blacksmith &amp; Witches Gift Certificate — CAD $25.45 — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Blacksmith &amp; Witches Gift Certificate — CAD $25.45</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Gifts — delivered by email</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$25.45</span>
-                        <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            </div>
-        </div>
-    </section>
-    <!-- /WEEKLY SALES FLIER -->
-
     <!-- SEARCH — high on the page, directly under the blue hero (owner’s order, Nov 20, 2026) -->
     <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
@@ -947,7 +621,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </section>
 
         <!-- PRODUCTS GRID -->
-        <div id="productGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+        <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-4 gap-4 sm:gap-6"></div>
 
         <!-- Empty State -->
         <div id="emptyState" class="hidden text-center py-16 space-y-3">
@@ -961,7 +635,333 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <!-- PAGINATION -->
         <nav id="paginationBar" class="flex flex-wrap items-center justify-center gap-2 pt-2" aria-label="Product pages"></nav>
 
-<!-- PROMOTE YOUR WORK -->
+<!-- SERVICES BAND — house services for sale, directly under the header (owner's order, Nov 23, 2026).
+         Slim by design: the books-first layout below is untouched. The four Order buttons take the
+         minted Stripe payment links — slots marked data-svc-link; see
+         ~/workspace/store-work/upgrade/services-manifest.md for the link state. -->
+    <section id="servicesBand" class="bg-white border-b-4 border-brandYellow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <div class="text-center space-y-1 mb-5">
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue" data-i18n="svcTitle">Services — we build it for you</h2>
+                <p class="text-sm text-slate-500 max-w-2xl mx-auto" data-i18n="svcSub">Fixed prices, no hourly meter. Built by the house behind this store — AI-assisted, disclosed plainly, delivered by email.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-3">
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc1Name">Author Website</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc1Desc">A complete author website — home, books, about and contact — built like our own house sites.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc1Inst">6 monthly payments of $106</span>
+                        <!-- svc1: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
+                        <a href="services.html#svc1" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc2Desc">Cover design, EPUB + print formatting, and publishing setup for one book — ready to upload.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc2Inst">6 monthly payments of $391</span>
+                        <!-- svc2: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
+                        <a href="services.html#svc2" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc3Name">Storefront Build</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc3Desc">Your own online store and catalogue with Stripe checkout — the same machinery as this store.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc3Inst">6 monthly payments of $267</span>
+                        <!-- svc3: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
+                        <a href="services.html#svc3" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc4Desc">A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc4Inst">6 monthly payments of $26</span>
+                        <!-- svc4: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
+                        <a href="services.html#svc4" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc5Desc">We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc5Inst">6 monthly payments of $53</span>
+                        <!-- svc5: band leads with the 6-payment figure only; the button opens the Services page section (services-manifest.md) -->
+                        <a href="services.html#svc5" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+                <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
+                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
+                    <p class="text-sm text-slate-600 flex-grow" data-i18n="svc18Desc">A digital catalogue or menu for your shop, café or studio — designed once, delivered as a web page and a print-ready PDF.</p>
+                    <div class="mt-auto pt-2 flex items-center justify-between gap-3">
+                        <span class="text-base font-black text-brandDarkBlue" data-i18n="svc18Inst">6 monthly payments of $79</span>
+                        <!-- svc18 (band card 6, added Nov 25 on Dmitri's order — six offers so the band sits even): band leads with the 6-payment figure only; the button opens the service's own page (services-manifest.md) -->
+                        <a href="services-catalogue-menu-build.html" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPageBtn">Services page</a>
+                    </div>
+                </article>
+            </div>
+            <div class="mt-5 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3 text-center">
+                <p class="text-sm font-semibold text-slate-600" data-i18n="svcPromo">Sell here too — promote your work: Featured CAD $5 · Spotlight CAD $9 · Top CAD $15</p>
+                <a href="promote.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPromoBtn">Promote your work →</a>
+            </div>
+            <div class="mt-3 bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center gap-3 hover:border-brandBlue hover:shadow transition">
+                <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
+                <p class="text-sm text-slate-600 flex-grow" data-i18n="rentStripText">Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.</p>
+                <a href="https://elchrent.com" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap" data-i18n="rentStripBtn">Visit ElchRent</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ONE STORE SHELVES + PUBLISH DOOR — the One Store build (Dec 6, 2026):
+         the catalogue's shelves stand here as sections of the one store,
+         under the one name — Blacksmith & Witches. Each shelf opens its
+         section page; every item page carries all of the item's buy doors.
+         The Publish door opens the self-publishing design (publish.html). -->
+    <section id="bwShelves" class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center space-y-1 mb-5">
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue">One store, every shelf</h2>
+                <p class="text-sm text-slate-500 max-w-2xl mx-auto">The catalogue lives here now — the same books and goods, in sections, under one name: Blacksmith &amp; Witches. The catalogue address stays live as a door into this store.</p>
+                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 max-w-[1140px] mx-auto" id="bwShelfGrid"></div>
+        </div>
+    </section>
+    <script>
+    (function () {
+        var defs = [
+            ['Classics', 'The annotated Classics, volume by volume'],
+            ['Horror', 'Dracula, Frankenstein and their shelf-mates'],
+            ['Science Fiction', 'Teraura and the scientific romances'],
+            ['Classic Fiction', 'The great novels, annotated'],
+            ["Children's", 'Books for young readers'],
+            ['Adventure', 'Voyages, quests and the open sea'],
+            ['Poetry', 'Poems, whole and annotated'],
+            ['Art', 'Prints and the cover paintings'],
+            ['Services', 'The house at work for authors'],
+            ['Video', 'Films and episodes to watch'],
+            ['Gifts', 'Calendars and gift sets']
+        ];
+        fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
+            var counts = {};
+            items.forEach(function (x) { counts[x.section] = (counts[x.section] || 0) + 1; });
+            var grid = document.getElementById('bwShelfGrid');
+            if (!grid) return;
+            grid.innerHTML = defs.filter(function (d) { return counts[d[0]]; }).map(function (d) {
+                return '<a href="shelf.html?section=' + encodeURIComponent(d[0]) + '" class="block bg-white border border-slate-200 rounded-2xl p-4 hover:border-brandBlue hover:shadow transition">' +
+                    '<span class="block text-base font-black text-brandDarkBlue">' + d[0] + '</span>' +
+                    '<span class="block text-xs text-slate-500 mt-1">' + d[1] + '</span>' +
+                    '<span class="block text-xs font-bold text-brandBlue mt-2">' + counts[d[0]] + ' items →</span></a>';
+            }).join('');
+        }).catch(function () { /* shelves are an addition; the store below stands without them */ });
+    })();
+    </script>
+    <section id="bwPublishDoor" class="bg-white border-b-4 border-brandYellow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-4">
+            <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
+                <span class="block text-4xl" aria-hidden="true">📖</span>
+                <span class="block text-xl font-black text-brandDarkBlue mt-2">Publish a book</span>
+                <span class="block text-sm text-slate-600 mt-1">Big icons, one step per screen, every cost before the till.</span>
+            </a>
+            <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
+                <span class="block text-4xl" aria-hidden="true">🎙️</span>
+                <span class="block text-xl font-black text-brandDarkBlue mt-2">Record &amp; produce</span>
+                <span class="block text-sm text-slate-600 mt-1">From an idea or a track to a release listeners can buy.</span>
+            </a>
+        </div>
+        <p class="text-center text-xs text-slate-500 pb-6 px-4">The house checks everything by hand before anything goes public — the Publish door replaces the email-and-forms road, not the checking.</p>
+    </section>
+    <!-- /ONE STORE SHELVES + PUBLISH DOOR -->
+
+
+    <!-- WEEKLY SALES FLIER — hand-built section (Dmitri's order, Dec 2, 2026:
+         "do like weekly flier of sales — usual cycle stores have"). One flier
+         at a time: this block replaces the previous week's flier. Marked
+         #bwWeeklyFlier; the data regen splices only the products fallback,
+         so the daily rotation preserves this section. Standing prices only,
+         from the live approved products snapshot of Dec 4, 2026. Week of
+         Friday Dec 4 to Thursday Dec 10, 2026. Pattern mirrored (house words
+         only): the Barnes &amp; Noble / Indigo December gift-collection frame
+         — a named seasonal collection with a clear end date — plus the
+         FriesenPress bundle framing for the Author's Start. -->
+    <section id="bwWeeklyFlier" class="bg-white border-b-4 border-brandYellow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center space-y-1 mb-5">
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>This Week's Flier</span></h2>
+                <p class="text-sm text-slate-500 max-w-2xl mx-auto">December gift picks for the week ahead — Friday, December 4 to Thursday, December 10, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
+                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3 max-w-[1140px] mx-auto">
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Jane Eyre (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Charlotte Brontë</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Picture of Dorian Gray (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Oscar Wilde</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="Frankenstein (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Frankenstein (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Mary Shelley</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span>
+                        <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/crime-and-punishment.jpg" alt="Crime and Punishment (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Crime and Punishment (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Fyodor Dostoevsky</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/great-gatsby.jpg" alt="The Great Gatsby (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Great Gatsby (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">F. Scott Fitzgerald</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://bw-files.vercel.app/advent-cover-32ca4a1abbfe0384.jpg" alt="A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">24 days of reading</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="block">
+                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">Publish-Ready Package</span></span>
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Publish-Ready Package</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Services lead — one book, ready to upload</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$2,195</span>
+                        <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="offers.html" class="block">
+                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">The Author's Start</span></span>
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Author's Start — December Bundle</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Author Website + Google Business Profile + Catalogue &amp; Store Audit — until Dec 31, 2026 (regular $1,035)</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$945</span>
+                        <a href="offers.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://bw-files.vercel.app/art-vol38-17653afa777b498c.jpg" alt="The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Art — twelve paintings, print-ready</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$10.45</span>
+                        <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="block">
+                    <img src="https://bw-files.vercel.app/gift-cover-288cdcbe03d78474.jpg" alt="Blacksmith &amp; Witches Gift Certificate — CAD $25.45 — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Blacksmith &amp; Witches Gift Certificate — CAD $25.45</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Gifts — delivered by email</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$25.45</span>
+                        <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </div>
+    </section>
+    <!-- /WEEKLY SALES FLIER -->
+
+    <!-- PAPERBACK PRINTING AD — hand-built (Dmitri's order, Dec 2, 2026:
+         "advertise it on our website"). The new service, advertised on the
+         store front: Paperback Printing — Printed in Ontario. Hand-built
+         section; the data regen splices only the products fallback, so this
+         carries through. Fee is quoted per job (Dmitri's ruling) — no number. -->
+    <style>
+        #bwPrintAd .bw-print-covers { display: flex; align-items: flex-end; justify-content: center; gap: 0; }
+        #bwPrintAd .bw-print-covers img { width: 31%; border-radius: 10px; box-shadow: 0 12px 28px rgba(17,24,39,.22); border: 1px solid #E5E7EB; background: #fff; }
+        #bwPrintAd .bw-print-covers img.bw-print-mid { width: 36%; margin: 0 -4%; z-index: 2; }
+    </style>
+    <section id="bwPrintAd" class="bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-4">
+                <p class="text-xs sm:text-sm font-black uppercase tracking-widest text-brandDarkBlue">New service — for authors</p>
+                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue">Bring us the manuscript. Leave with printed books.</h2>
+                <p class="text-base sm:text-lg text-slate-700">Your finished book, printed as real paperbacks here in Ontario. We prepare the files to press standard, one printed proof goes into your hands before the run, and the house coordinates everything from files to delivery — you talk to us, never to a press. The fee is quoted per job, in writing, before anything prints.</p>
+                <div class="pt-1">
+                    <a href="services-paperback-printing.html" class="inline-block bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-5 py-2.5 rounded-xl text-sm sm:text-base transition shadow">See paperback printing →</a>
+                </div>
+                <p class="text-xs text-slate-500">Made for launch stock, event copies and review copies — books you hand to people.</p>
+            </div>
+            <figure class="m-0">
+                <div class="bw-print-covers" aria-hidden="true">
+                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="" loading="lazy">
+                    <img class="bw-print-mid" src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="" loading="lazy">
+                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="" loading="lazy">
+                </div>
+                <figcaption class="text-center text-xs text-slate-500 pt-3">Printed by the house — Jane Eyre, Dorian Gray and Wuthering Heights already live as paperbacks.</figcaption>
+            </figure>
+        </div>
+    </section>
+    <!-- /PAPERBACK PRINTING AD -->
+
+    <!-- PROMOTE YOUR WORK -->
         <section id="promote" class="bg-white border-2 border-brandYellow rounded-2xl shadow-sm p-6 sm:p-8 space-y-6">
             <div class="flex items-center space-x-3">
                 <span class="w-10 h-10 rounded-xl bg-brandYellow text-brandDarkBlue flex items-center justify-center">
@@ -5735,39 +5735,35 @@ ${basketBarHtml}
                 const isOwner = currentUser && p.user_id === currentUser.id;
                 // Cover thumbnail at the B&N grid measure (152x228, 2:3; size alignment Dec 4, 2026) — only when the listing actually carries one; no placeholder otherwise.
                 const coverUrl = (p.cover_url || '').trim();
-                const coverHtml = coverUrl
-                    ? `<img src="${coverUrl.replace(/"/g, '%22')}" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="w-[152px] h-[228px] shrink-0 object-cover rounded-lg border border-slate-200 shadow-sm cursor-pointer">`
-                    : '';
+                const coverHtml = p.category === 'services'
+                    ? `<div onclick="openProduct('${p.id}')" class="w-full aspect-[2/3] bg-brandDarkBlue flex flex-col items-center justify-center gap-2 cursor-pointer"><i data-lucide="wrench" class="w-8 h-8 text-brandYellow"></i><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span></div>`
+                    : (coverUrl
+                    ? `<img src="${coverUrl.replace(/"/g, '%22')}" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="w-full aspect-[2/3] object-cover cursor-pointer">`
+                    : '');
 
+                const svcPlan = svcPlanFor(p.id);
+                const oneBtnHtml = svcPlan
+                    ? `<a href="${SVC_PAGES[Number(p.id)] ? 'services-' + SVC_PAGES[Number(p.id)] + '.html' : 'services.html#svc' + svcPlan.slot}" class="block w-full text-center bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">${t('svcPageBtn')}</a>`
+                    : (!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0
+                        ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="w-full bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">Add to Cart</button>`
+                        : `<a href="${p.download_url || '#'}" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">${actionLabel}</a>`);
                 card.innerHTML = `
-                    <div class="p-6 flex-grow flex gap-4">
-                        ${coverHtml}
-                        <div class="space-y-3 min-w-0">
+                    ${coverHtml}
+                    <div class="p-4 flex flex-col gap-1.5 flex-grow">
                         <div class="flex justify-between items-start gap-2">
-                            <span class="text-xs font-bold uppercase tracking-wider text-brandBlue bg-blue-50 px-2.5 py-1 rounded-lg">${catLabel(p.category)}</span>
+                            <span class="text-[11px] font-bold uppercase tracking-wider text-brandBlue bg-blue-50 px-2 py-0.5 rounded-lg">${catLabel(p.category)}</span>
                             ${statusBadge}
                         </div>
-                        <h3 class="text-lg font-bold text-brandDarkBlue cursor-pointer hover:underline" onclick="openProduct('${p.id}')">${svcIconFor(p.id)}${p.title}</h3>
+                        <h3 class="text-base font-bold text-brandDarkBlue leading-snug cursor-pointer hover:underline line-clamp-2" onclick="openProduct('${p.id}')">${p.title}</h3>
                         <p class="text-xs text-slate-500">${t('byWord')} ${p.creator}</p>
-                        <p class="text-sm text-slate-600 line-clamp-2">${p.excerpt || p.description}</p>
-                        <div class="text-xs text-slate-400 font-medium pt-2">${t('fFormats')}: ${formatsStr}</div>
+                        <div class="mt-auto pt-2 flex items-center justify-between gap-2">
+                            <span class="text-lg font-black text-brandDarkBlue">${priceDisplay}</span>
+                            <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-lg leading-none px-1.5 py-1 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
                         </div>
                     </div>
-                    <div class="bg-slate-50 px-6 py-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
-                        <span class="text-lg font-black text-brandDarkBlue">${priceDisplay}</span>
-                        <div class="flex flex-wrap items-center gap-2">
-                            <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-lg leading-none px-1.5 py-1 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
-                            <button type="button" onclick="openProduct('${p.id}')" class="bg-white border border-slate-300 text-brandDarkBlue hover:border-brandBlue font-bold px-3 py-2 rounded-xl text-xs transition">${t('detailsBtn')}</button>
-                            ${!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0 ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-xs transition shadow">Add to Cart</button>` : ''}
-                            ${isOwner ? `<button onclick="deleteProduct('${p.id}')" class="text-xs text-red-500 hover:text-red-700 font-semibold px-2 py-1.5">${t('deleteBtn')}</button>` : ''}
-                            ${!isFree && !svcPlanFor(p.id) ? `<button onclick="startCheckout('${p.title.replace(/'/g, "\\'")}', ${Number(p.price)})" class="bg-white border-2 border-brandYellow text-brandDarkBlue hover:bg-brandYellow font-bold px-3 py-2 rounded-xl text-xs transition shadow inline-flex items-center space-x-1" title="${t('stripeTestTitle')}">
-                                <span>${t('stripeTest')}</span>
-                            </button>` : ''}
-                            ${svcPlanFor(p.id) ? `<a href="${SVC_PAGES[Number(p.id)] ? 'services-' + SVC_PAGES[Number(p.id)] + '.html' : 'services.html#svc' + svcPlanFor(p.id).slot}" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-xs transition shadow inline-flex items-center space-x-1"><span>${t('svcPageBtn')}</span></a>` : `<a href="${p.download_url || '#'}" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-xs transition shadow inline-flex items-center space-x-1">
-                                <span>${actionLabel}</span>
-                                <i data-lucide="external-link" class="w-3 h-3"></i>
-                            </a>`}
-                        </div>
+                    <div class="px-4 pb-4">
+                        ${oneBtnHtml}
+                        ${isOwner ? `<button onclick="deleteProduct('${p.id}')" class="block mx-auto mt-1.5 text-xs text-red-500 hover:text-red-700 font-semibold px-2 py-1">${t('deleteBtn')}</button>` : ''}
                     </div>
                 `;
                 grid.appendChild(card);
