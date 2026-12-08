@@ -5536,6 +5536,31 @@
   ]
  },
  {
+  "id": 198,
+  "slug": "madame-bovary-annotated",
+  "title": "Madame Bovary (Annotated)",
+  "creator": "Gustave Flaubert",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 108",
+  "cover": "https://keplers-catalogue.vercel.app/covers/madame-bovary.jpg",
+  "description": "Gustave Flaubert, Madame Bovary (Annotated) — Blacksmith & Witches Classics, Volume 108. Genre: Fiction · Classics. Flaubert's masterpiece complete in all three parts (35 chapters, 115,475 words) in Eleanor Marx-Aveling's classic translation, with Flaubert's own dedication: Emma Bovary, Charles, Rodolphe and Léon, Homais, Lheureux's bills, the agricultural show, and the devastating close. With an original introduction, a note on the texts, chapter notes covering the whole novel, a short life of the author with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNi5kD6x12l75Uu4lz3VD0t"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
