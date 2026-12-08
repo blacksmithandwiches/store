@@ -61,14 +61,12 @@ html, body { overflow-x: clip; }
   .bw-topnav * { max-width: 100%; box-sizing: border-box; }
   .bw-topnav img, .bw-topnav svg { flex: none; }
   .bw-topnav > a { width: 100%; }
-  #authLoggedOut { width: 100%; flex-direction: column; align-items: stretch; gap: 10px; }
-  #authLoggedOut > * { width: 100%; text-align: left; }
   .bw-topnav > div:not(#authLoggedOut):not(#authLoggedIn) { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; background: transparent; border: none; border-radius: 0; padding: 0; }
   .bw-topnav > div:not(#authLoggedOut):not(#authLoggedIn) > button { width: 100%; text-align: center; }
   .bw-topnav.bw-open { transform: translateX(0); }
   .bw-topnav > * { margin-left: 0 !important; }
   .bw-topnav > div { flex-wrap: wrap; }
-  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+  #bwNavShade { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
   #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
 }
 </style>
@@ -259,12 +257,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <button type="button" onclick="runStoreSearch()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
                 <a href="search.html" class="hidden sm:block text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition shrink-0" data-i18n="navAdvanced">Advanced</a>
             </div>
-            <div class="flex items-center gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] max-[640px]:basis-full text-xs">
-                    <div id="authLoggedOut" class="flex items-center gap-3">
+            <div class="flex items-center gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] ml-auto text-xs">
+                    <div id="authLoggedOut" class="flex items-center gap-3 max-[767px]:hidden">
                         <button onclick="openAuthModal()" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</button>
                         <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
                     </div>
-                    <div id="authLoggedIn" class="hidden flex items-center gap-3">
+                    <div id="authLoggedIn" class="hidden flex items-center gap-3 max-[767px]:hidden">
                         <span id="headerUserEmail" class="hidden lg:block text-blue-200 max-w-[190px] truncate"></span>
                         <a href="account.html" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
                             <i data-lucide="user" class="w-3.5 h-3.5 text-brandYellow"></i>
@@ -325,6 +323,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
         <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
+            <button type="button" id="bwNavClose" class="hidden max-[767px]:flex items-center justify-center w-9 h-9 self-end rounded-lg text-brandYellow text-2xl font-black shrink-0" aria-label="Close menu">&times;</button>
             <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
             <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
             <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
@@ -340,6 +339,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
                 <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
             </div>
+            <button type="button" onclick="openAuthModal()" class="hidden max-[767px]:block text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap text-left w-full" data-i18n="signInBtn">Creator Sign In</button>
+            <a href="account.html" class="hidden max-[767px]:block text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="loginBtn">Account page</a>
         </nav>
         <script>
         /* Apps grid (Dec 4, 2026) — the nine-dot door chooser in the band.
@@ -6026,6 +6027,9 @@ if ('serviceWorker' in navigator) {
   }
   b.addEventListener('click', function () { setOpen(!n.classList.contains('bw-open')); });
   shade.addEventListener('click', function () { setOpen(false); });
+  var bwCloseBtn = document.getElementById('bwNavClose');
+  if (bwCloseBtn) bwCloseBtn.addEventListener('click', function () { setOpen(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && n.classList.contains('bw-open')) setOpen(false); });
   n.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('a')) setOpen(false); });
 })();
 </script>
