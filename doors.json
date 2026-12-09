@@ -5776,6 +5776,31 @@
   ]
  },
  {
+  "id": 211,
+  "slug": "beowulf-annotated",
+  "title": "Beowulf (Annotated)",
+  "creator": "Anonymous",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 120",
+  "cover": "https://keplers-catalogue.vercel.app/covers/beowulf.jpg",
+  "description": "Epic Poetry · Classics\n\nThe oldest English epic, complete: the Prelude and the forty-one cantos — Heorot built and Grendel's twelve winters, the fight in the hall and the descent to the mere, and, fifty years on, the old king's last battle with the dragon — in Francis B. Gummere's translation, the one version that keeps the original's alliterative music, with Gummere's 123 notes printed entire. With an original introduction, a note on the texts, a note on the Prelude and every canto, a short history of the poem and its translator, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 120.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVqdR95sXaRD3Mm6tH3VD0G"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
