@@ -5676,6 +5676,31 @@
   ]
  },
  {
+  "id": 207,
+  "slug": "middlemarch-annotated",
+  "title": "Middlemarch (Annotated)",
+  "creator": "George Eliot",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 117",
+  "cover": "https://keplers-catalogue.vercel.app/covers/middlemarch.jpg",
+  "description": "George Eliot, Middlemarch (Annotated) — Blacksmith & Witches Classics, Volume 117. Genre: Fiction · Classics. The great Victorian novel complete and unabridged (PG #145, verified in-file): the Prelude, all eighty-six chapters in their eight Books, and the Finale, 315,925 words — Dorothea Brooke and Casaubon, Lydgate and Rosamond Vincy, Fred Vincy and Mary Garth, Bulstrode and Raffles, Will Ladislaw and the codicil. With an original introduction, a note on the texts, editor's notes covering all eighty-six chapters, a short life of Eliot with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/aFa7sL08DgbX82C7xL3VD0C"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
