@@ -5626,6 +5626,31 @@
   ]
  },
  {
+  "id": 205,
+  "slug": "sunshine-sketches-of-a-little-town-annotated",
+  "title": "Sunshine Sketches of a Little Town (Annotated)",
+  "creator": "Stephen Leacock",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 115",
+  "cover": "https://keplers-catalogue.vercel.app/covers/sunshine-sketches.jpg",
+  "description": "Stephen Leacock, Sunshine Sketches of a Little Town (Annotated) — Blacksmith & Witches Classics, Volume 115. Genre: Fiction · Classics. The Canadian humour classic complete: Leacock's own Preface and all twelve sketches of Mariposa (59,981 words) — Josh Smith's hostelry, Jefferson Thorpe's speculations, the Marine Excursion of the Knights of Pythias, the Rev. Mr. Drone, the Whirlwind Campaign, the Beacon on the Hill, Mr. Pupkin's entanglement and fore-ordained attachment, the Mariposa Bank Mystery, the Great Election in Missinaba County, the Candidacy of Mr. Smith, and L'Envoi, the train to Mariposa. With an original introduction, a note on the texts, notes at the Preface and every sketch, a short life of Leacock with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w5kD4oT6BnaaKaJX3VD0A"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
