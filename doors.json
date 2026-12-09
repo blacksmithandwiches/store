@@ -5701,6 +5701,31 @@
   ]
  },
  {
+  "id": 208,
+  "slug": "three-great-novels-christmas-bundle-annotated",
+  "title": "Three Great Novels — Christmas Bundle (Annotated)",
+  "creator": "Bram Stoker · Fyodor Dostoevsky · Charlotte Brontë",
+  "category": "books",
+  "section": "Classic Fiction",
+  "price": 12.95,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches — Christmas Bundle",
+  "cover": "https://keplers-catalogue.vercel.app/covers/christmas-bundle-2026.jpg",
+  "description": "Three of the greatest novels ever written, complete and unabridged, in the Blacksmith & Witches annotated editions — one Christmas bundle, one download.\n\nDracula (Annotated) by Bram Stoker — the 1897 Gothic masterpiece, told in letters, diaries and newspaper cuttings. Sold separately at $7.45.\n\nCrime and Punishment (Annotated) by Fyodor Dostoevsky — Raskolnikov's crime and the conscience that hunts him through St. Petersburg. Sold separately at $5.45.\n\nJane Eyre (Annotated) by Charlotte Brontë — the orphan governess who would not be diminished, and the house that kept its secret in the attic. Sold separately at $5.45.\n\nBought separately the three cost $18.35. The bundle carries all three EPUBs in one ZIP for $12.95. Each edition stands complete with its own original notes and apparatus. Edited by Dima Grossman. Enter WINTER20 at checkout for a further 20% off until December 25.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU6oH3kPgbX1EebO13VD0D"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
