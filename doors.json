@@ -5651,6 +5651,31 @@
   ]
  },
  {
+  "id": 206,
+  "slug": "anne-of-green-gables-annotated",
+  "title": "Anne of Green Gables (Annotated)",
+  "creator": "L. M. Montgomery",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 116",
+  "cover": "https://keplers-catalogue.vercel.app/covers/anne-of-green-gables.jpg",
+  "description": "L. M. Montgomery, Anne of Green Gables (Annotated) — Blacksmith & Witches Classics, Volume 116. Genre: Fiction · Classics. The beloved Canadian classic complete and unabridged (PG #45, verified in-file): all thirty-eight chapters, 101,964 words — Anne Shirley's arrival at Bright River, Mrs. Rachel Lynde, the apology and the amethyst brooch, Diana Barry, the currant wine, Gilbert Blythe and the slate, the Haunted Wood, Matthew and the puffed sleeves, the Story Club, the Lily Maid, Miss Stacy and the Queen's class, the pass list, the hotel concert, the winter at Queen's, Matthew's death, and the bend in the road. With an original introduction, a note on the texts (carrying the declared PG #45/#47 correction), notes at all thirty-eight chapters, a short life of Montgomery with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E00j9JdgbX4QqbO13VD0B"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
