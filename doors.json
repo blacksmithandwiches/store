@@ -5801,6 +5801,31 @@
   ]
  },
  {
+  "id": 212,
+  "slug": "sense-and-sensibility-annotated",
+  "title": "Sense and Sensibility (Annotated)",
+  "creator": "Jane Austen",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 121",
+  "cover": "https://keplers-catalogue.vercel.app/covers/sense-and-sensibility.jpg",
+  "description": "Jane Austen, Sense and Sensibility (Annotated) — Blacksmith & Witches Classics, Volume 121. Genre: Fiction · Classics. Austen's first published novel complete and unabridged (PG #161, verified in-file): all fifty chapters, 118,651 words — Elinor and Marianne Dashwood, Edward Ferrars and Willoughby, Colonel Brandon, Lucy Steele and Mrs. Jennings. With an original introduction, a note on the texts, editor's notes covering all fifty chapters, a short life of Austen with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w28r9Jd3pbciS6tH3VD0H"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
