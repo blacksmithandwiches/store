@@ -4799,7 +4799,32 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             detailProductId = null;
             const modal = document.getElementById('productModal');
             if (modal) { modal.classList.add('hidden'); modal.classList.remove('flex'); }
+            if (window.location.hash.indexOf('#product-') === 0) {
+                window.history.replaceState({}, document.title, window.location.pathname + window.location.search);
+                hashOpenedFor = null;
+            }
         }
+        // Deep link (Dec 9, 2026): index.html#product-<id> opens that
+        // product's view. Links of this shape are handed out by search
+        // results and the house's own pages; until now nothing read the
+        // hash, so the link landed on the plain front page and the
+        // product never opened (Dmitri, Dec 9, 2026). Runs once per
+        // hash per page load, after the products render; the promote
+        // view's flash links use the same hash shape and are guarded
+        // out via flashProduct's timestamp.
+        let hashOpenedFor = null;
+        function openProductFromHash() {
+            const m = window.location.hash.match(/^#product-(\d+)$/);
+            if (!m || hashOpenedFor === m[0]) return;
+            const p = products.find(x => String(x.id) === m[1]);
+            if (!p || !isPublicVisible(p)) return;
+            hashOpenedFor = m[0];
+            openProduct(p.id);
+        }
+        window.addEventListener('hashchange', function () {
+            if (Date.now() - (window.__bwFlashAt || 0) < 1500) return;
+            openProductFromHash();
+        });
         function renderProductModal() {
             const p = products.find(x => String(x.id) === String(detailProductId));
             const box = document.getElementById('productModalContent');
@@ -5020,6 +5045,7 @@ ${basketBarHtml}
             return bestScore >= 4 ? best : null;
         }
         function flashProduct(id) {
+            window.__bwFlashAt = Date.now();
             const el = document.getElementById('product-' + id);
             if (!el) return;
             el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -5733,6 +5759,7 @@ ${basketBarHtml}
           return false;
         }
         function renderProducts() {
+            openProductFromHash();
             const grid = document.getElementById('productGrid');
             const empty = document.getElementById('emptyState');
             grid.innerHTML = '';
