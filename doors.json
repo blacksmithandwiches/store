@@ -5751,6 +5751,31 @@
   ]
  },
  {
+  "id": 210,
+  "slug": "the-souls-of-black-folk-annotated",
+  "title": "The Souls of Black Folk (Annotated)",
+  "creator": "W. E. B. Du Bois",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 119",
+  "cover": "https://keplers-catalogue.vercel.app/covers/dubois-souls-of-black-folk.jpg",
+  "description": "W. E. B. Du Bois, The Souls of Black Folk (Annotated) — Blacksmith & Witches Classics, Volume 119. Genre: Essays · Classics. The book complete and unabridged, 68,402 words: the Forethought, the fourteen essays and sketches, and the Afterthought (PG #408, verified in-file) — the Veil and double-consciousness, the dawn of freedom, the answer to Booker T. Washington, the Black Belt and the quest of the golden fleece, the passing of the first-born, the coming of John, and the sorrow songs. With an original introduction, a note on the texts, a note on each chapter, a short life of Du Bois with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNi28raNh1h31Ee19n3VD0F"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
