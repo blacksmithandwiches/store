@@ -34,7 +34,14 @@
    dictionary's doorBookstore/doorCatalogue values to "Store" in
    all 30 languages — bump per the v2 rule so returning visitors
    fetch the fresh dictionary and shell. */
-const CACHE = 'bw-shell-v13';
+/* v14 (Dec 9, 2026): the cart machinery (basket.js, basket.html) and
+   the data files that change with every new book (doors.json,
+   search-catalogue.json) are now NETWORK-FIRST below — under the old
+   cache-first rule a returning browser could keep serving a saved
+   copy of them indefinitely, and a stale copy of the buying path is
+   the one failure the store must never have. The bump also drops
+   every v13 cache on activate, as usual. */
+const CACHE = 'bw-shell-v14';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
@@ -57,6 +64,22 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => caches.match(event.request).then((hit) => hit || caches.match('/')))
+    );
+    return;
+  }
+  /* Network-first for the cart machinery and the live data files
+     (v14): a stale copy of any of these breaks buying, which is the
+     one thing the store must never do. The cache answers only when
+     the network itself is down. */
+  if (/\/(basket\.js|basket\.html|doors\.json|search-catalogue\.json)$/.test(url.pathname)) {
+    event.respondWith(
+      fetch(event.request)
+        .then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE).then((cache) => cache.put(event.request, copy));
+          return res;
+        })
+        .catch(() => caches.match(event.request))
     );
     return;
   }
