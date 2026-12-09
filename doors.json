@@ -5686,6 +5686,31 @@
   ]
  },
  {
+  "id": 204,
+  "slug": "a-doll-s-house-and-the-importance-of-being-earnest-annotated",
+  "title": "A Doll's House and The Importance of Being Earnest (Annotated)",
+  "creator": "Henrik Ibsen and Oscar Wilde",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 114",
+  "cover": "https://keplers-catalogue.vercel.app/covers/dolls-house-earnest.jpg",
+  "description": "Henrik Ibsen and Oscar Wilde, A Doll's House and The Importance of Being Earnest (Annotated) — Blacksmith & Witches Classics, Volume 114. Genre: Drama · Classics. Two plays that remade the modern theatre in one classroom volume: Ibsen's A Doll's House complete in R. Farquharson Sharp's translation (24,968 words) — Nora, the forgery, the letterbox, the tarantella, and the door that shut on 1879 — and Wilde's The Importance of Being Earnest complete (19,612 words) — Bunbury, the handbag at Victoria Station, and the vital importance of a name. With an original introduction, a note on the texts, notes to all six acts, short lives of both authors with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2bJ1dZtf7Tfv48BP3VD0z"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
