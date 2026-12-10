@@ -5926,6 +5926,31 @@
   ]
  },
  {
+  "id": 217,
+  "slug": "the-art-of-war-annotated",
+  "title": "The Art of War (Annotated)",
+  "creator": "Sun Tzu",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 126",
+  "cover": "https://keplers-catalogue.vercel.app/covers/art-of-war.jpg",
+  "description": "Sun Tzu, The Art of War (Annotated) — Blacksmith & Witches Classics, Volume 126. Genre: History · Classics. The oldest military treatise in the world complete and unabridged (PG #132, verified in-file): all thirteen chapters, 10,783 words, in Lionel Giles's translation of 1910, the first complete English version. With an original introduction, a note on the texts, editor's notes covering all thirteen chapters, a short life of Sun Tzu and Giles with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2aEX6x12l7ciS19n3VD0M"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
