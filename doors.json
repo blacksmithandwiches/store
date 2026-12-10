@@ -5876,6 +5876,31 @@
   ]
  },
  {
+  "id": 215,
+  "slug": "a-tale-of-two-cities-annotated",
+  "title": "A Tale of Two Cities (Annotated)",
+  "creator": "Charles Dickens",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 124",
+  "cover": "https://keplers-catalogue.vercel.app/covers/tale-of-two-cities.jpg",
+  "description": "Charles Dickens, A Tale of Two Cities (Annotated) — Blacksmith & Witches Classics, Volume 124. Genre: Fiction · Classics. Dickens's novel of London and Paris in the French Revolution complete and unabridged (PG #98, verified in-file): all three Books — Recalled to Life, The Golden Thread, The Track of a Storm — all forty-five chapters, 135,422 words. With an original introduction, a note on the texts, editor's notes covering all forty-five chapters, a short life of Dickens with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu7sLdZt6Bn82C5pD3VD0K"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
