@@ -5826,6 +5826,31 @@
   ]
  },
  {
+  "id": 213,
+  "slug": "the-turn-of-the-screw-annotated",
+  "title": "The Turn of the Screw (Annotated)",
+  "creator": "Henry James",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 122",
+  "cover": "https://keplers-catalogue.vercel.app/covers/turn-of-the-screw.jpg",
+  "description": "Henry James, The Turn of the Screw (Annotated) — Blacksmith & Witches Classics, Volume 122. Genre: Fiction · Classics. James's famous ghost story complete and unabridged (PG #209, verified in-file): the Prologue and all twenty-four chapters, 42,210 words — the governess, Miles and Flora, Mrs. Grose, Peter Quint and Miss Jessel at Bly. With an original introduction, a note on the texts, editor's notes covering the Prologue and all twenty-four chapters, a short life of James with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ7sLdZt4tf1Ee7xL3VD0I"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
