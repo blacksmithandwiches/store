@@ -5851,6 +5851,31 @@
   ]
  },
  {
+  "id": 214,
+  "slug": "gulliver-s-travels-annotated",
+  "title": "Gulliver's Travels (Annotated)",
+  "creator": "Jonathan Swift",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 123",
+  "cover": "https://keplers-catalogue.vercel.app/covers/gullivers-travels.jpg",
+  "description": "Jonathan Swift, Gulliver's Travels (Annotated) — Blacksmith & Witches Classics, Volume 123. Genre: Fiction · Classics. Swift's masterpiece complete and unabridged (PG #829, verified in-file): Swift's front matter and all four voyages — Lilliput, Brobdingnag, Laputa and the country of the Houyhnhnms — all thirty-nine chapters, 104,777 words. With an original introduction, a note on the texts, editor's notes covering the front matter and all thirty-nine chapters, a short life of Swift with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM5kD6x12l70Aa5pD3VD0J"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
