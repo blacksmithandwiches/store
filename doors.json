@@ -5901,6 +5901,31 @@
   ]
  },
  {
+  "id": 216,
+  "slug": "alice-s-adventures-in-wonderland-annotated",
+  "title": "Alice's Adventures in Wonderland (Annotated)",
+  "creator": "Lewis Carroll",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 125",
+  "cover": "https://keplers-catalogue.vercel.app/covers/alice-in-wonderland.jpg",
+  "description": "Lewis Carroll, Alice's Adventures in Wonderland (Annotated) — Blacksmith & Witches Classics, Volume 125. Genre: Fiction · Classics. Carroll's book of 1865 complete and unabridged (PG #11, verified in-file): all twelve chapters, 26,309 words, with its poems and songs printed as verse, line for line. With an original introduction, a note on the texts, editor's notes covering all twelve chapters, a short life of Carroll with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2eVdbRl0cZaaK5pD3VD0L"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
