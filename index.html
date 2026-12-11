@@ -728,104 +728,107 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- /PUBLISH DOOR -->
 
 
+
     <!-- WEEKLY SALES FLIER — hand-built section (Dmitri's order, Dec 2, 2026:
          "do like weekly flier of sales — usual cycle stores have"). One flier
          at a time: this block replaces the previous week's flier. Marked
          #bwWeeklyFlier; the data regen splices only the products fallback,
          so the daily rotation preserves this section. Standing prices only,
-         from the live approved products snapshot of Dec 4, 2026. Week of
-         Friday Dec 4 to Thursday Dec 10, 2026. Pattern mirrored (house words
-         only): the Barnes &amp; Noble / Indigo December gift-collection frame
-         — a named seasonal collection with a clear end date — plus the
-         FriesenPress bundle framing for the Author's Start. -->
+         from the live approved products snapshot of Dec 10, 2026 (211
+         approved, Vol. 127). Week of Friday Dec 11 to Thursday Dec 17,
+         2026. Pattern mirrored (house words only): the December bundle and
+         gift-collection frame Barnes &amp; Noble ("Treat Your Shelf") and
+         Kobo (Best of 2026 bundle) run Dec 1–31 — a named seasonal bundle
+         and gift picks with clear end dates — plus the FriesenPress bundle
+         framing for the Author's Start. -->
     <section id="bwWeeklyFlier" class="bg-white border-b-4 border-brandYellow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div class="text-center space-y-1 mb-5">
                 <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>This Week's Flier</span></h2>
-                <p class="text-sm text-slate-500 max-w-2xl mx-auto">December gift picks for the week ahead — Friday, December 4 to Thursday, December 10, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
+                <p class="text-sm text-slate-500 max-w-2xl mx-auto">New Classics and December gift picks for the week ahead — Friday, December 11 to Thursday, December 17, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
                 <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
             </div>
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2 md:gap-3 max-w-[1140px] mx-auto">
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                <a href="item.html?id=218" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/beyond-good-and-evil.jpg" alt="Beyond Good and Evil (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Jane Eyre (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Charlotte Brontë</p>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Beyond Good and Evil (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Friedrich Nietzsche</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('218', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                <a href="item.html?id=217" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/art-of-war.jpg" alt="The Art of War (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Picture of Dorian Gray (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Oscar Wilde</p>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Art of War (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Sun Tzu</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('217', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="Frankenstein (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                <a href="item.html?id=216" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/alice-in-wonderland.jpg" alt="Alice&#x27;s Adventures in Wonderland (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Frankenstein (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Mary Shelley</p>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Alice&#x27;s Adventures in Wonderland (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Lewis Carroll</p>
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <button type="button" onclick="bwBasketAdd('216', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="item.html?id=211" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/beowulf.jpg" alt="Beowulf (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Beowulf (Annotated)</h3>
+                    
+                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <button type="button" onclick="bwBasketAdd('211', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
+                    </div>
+                </div>
+            </article>
+            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
+                <a href="item.html?id=78" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/wells-war-of-the-worlds.jpg" alt="The War of the Worlds (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                </a>
+                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The War of the Worlds (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">H. G. Wells</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span>
-                        <a href="https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('78', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/crime-and-punishment.jpg" alt="Crime and Punishment (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
+                <a href="item.html?id=208" class="block">
+                    <img src="https://keplers-catalogue.vercel.app/covers/christmas-bundle-2026.jpg" alt="Three Great Novels — Christmas Bundle (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Crime and Punishment (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Fyodor Dostoevsky</p>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Three Great Novels — Christmas Bundle (Annotated)</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Dracula + Crime and Punishment + Jane Eyre — singly $18.35</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$12.95</span>
+                        <button type="button" onclick="bwBasketAdd('208', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/great-gatsby.jpg" alt="The Great Gatsby (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Great Gatsby (Annotated)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">F. Scott Fitzgerald</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/8x29AT08Df7T96G8BP3VC35" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="block">
-                    <img src="https://bw-files.vercel.app/advent-cover-32ca4a1abbfe0384.jpg" alt="A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
-                </a>
-                <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">A Classic a Day — The Blacksmith &amp; Witches Advent Calendar 2026 (24 Days of Reading)</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">24 days of reading</p>
-                    <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
-                        <a href="https://buy.stripe.com/14AfZh4oT2l782C9FT3VC1x" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
-                    </div>
-                </div>
-            </article>
-            <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="block">
+                <a href="item.html?id=126" class="block">
                     <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">Publish-Ready Package</span></span>
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
@@ -833,25 +836,25 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <p class="text-[11px] text-slate-500 leading-snug">Services lead — one book, ready to upload</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$2,195</span>
-                        <a href="https://buy.stripe.com/28E9ATg7B1h3dmWf0d3VC1Q" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('126', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="offers.html" class="block">
-                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">The Author's Start</span></span>
+                <a href="item.html?id=180" class="block">
+                    <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">The Author&#x27;s Start — December Bundle</span></span>
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Author's Start — December Bundle</h3>
-                    <p class="text-[11px] text-slate-500 leading-snug">Author Website + Google Business Profile + Catalogue &amp; Store Audit — until Dec 31, 2026 (regular $1,035)</p>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Author&#x27;s Start — December Bundle</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">December Bundle — Author Website + Google Business Profile + Catalogue &amp; Store Audit — until Dec 31, 2026 (regular $1,035)</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$945</span>
-                        <a href="offers.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('180', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="block">
+                <a href="item.html?id=131" class="block">
                     <img src="https://bw-files.vercel.app/art-vol38-17653afa777b498c.jpg" alt="The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
@@ -859,12 +862,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <p class="text-[11px] text-slate-500 leading-snug">Art — twelve paintings, print-ready</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$10.45</span>
-                        <a href="https://buy.stripe.com/7sYeVd5sXe3PdmW19n3VC1y" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('131', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
             <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col">
-                <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="block">
+                <a href="item.html?id=133" class="block">
                     <img src="https://bw-files.vercel.app/gift-cover-288cdcbe03d78474.jpg" alt="Blacksmith &amp; Witches Gift Certificate — CAD $25.45 — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
@@ -872,7 +875,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <p class="text-[11px] text-slate-500 leading-snug">Gifts — delivered by email</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$25.45</span>
-                        <a href="https://buy.stripe.com/bJebJ14oT4tfer02dr3VC1A" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">View product</a>
+                        <button type="button" onclick="bwBasketAdd('133', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
             </article>
