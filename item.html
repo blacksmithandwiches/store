@@ -72,7 +72,9 @@
     // The house Stripe door leads; the basket covers it too.
     doors.sort(function (a, b) { return (a.kind === 'stripe' ? 0 : 1) - (b.kind === 'stripe' ? 0 : 1); });
     var doorHtml = doors.map(function (d, i) {
-      var label = d.kind === 'stripe' ? 'Buy the ebook here — $' + Number(p.price).toFixed(2) : (LABELS[d.kind] || d.label || 'Open');
+      var fmts = Array.isArray(p.formats) ? p.formats.join(' ') : String(p.formats || '');
+      var noun = fmts.indexOf('Service') !== -1 ? 'this service' : fmts.indexOf('MP3') !== -1 ? 'the audiobook' : fmts.indexOf('Video') !== -1 ? 'this video' : fmts.indexOf('JPG') !== -1 ? 'this artwork' : 'the ebook';
+      var label = d.kind === 'stripe' ? 'Buy ' + noun + ' here — $' + Number(p.price).toFixed(2) : (LABELS[d.kind] || d.label || 'Open');
       return '<a class="door' + (i === 0 && d.kind === 'stripe' ? ' primary' : '') + '" href="' + d.url + '" target="_blank" rel="noopener">' + label + '</a>';
     }).join('');
     box.className = '';
