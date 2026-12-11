@@ -5976,6 +5976,31 @@
   ]
  },
  {
+  "id": 219,
+  "slug": "we-annotated",
+  "title": "We (Annotated)",
+  "creator": "Yevgeny Zamyatin",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 128",
+  "cover": "https://keplers-catalogue.vercel.app/covers/we-zamyatin.jpg",
+  "description": "Yevgeny Zamyatin, We (Annotated) — Blacksmith & Witches Classics, Volume 128. Genre: Science Fiction · Classics. The first great dystopia of the twentieth century complete and unabridged (PG #61963, verified in-file): all forty Records of D-503's journal, each with its printed synopsis, in Gregory Zilboorg's translation — the novel's first publication in any language (E. P. Dutton, New York, 1924). With an original introduction, a note on the texts, editor's notes covering all forty Records, a short life of Zamyatin and Zilboorg with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNicN52gL3pbciS19n3VD0O"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
