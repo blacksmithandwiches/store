@@ -705,50 +705,11 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </div>
     </section>
 
-    <!-- ONE STORE SHELVES + PUBLISH DOOR — the One Store build (Dec 6, 2026):
-         the catalogue's shelves stand here as sections of the one store,
-         under the one name — Blacksmith & Witches. Each shelf opens its
-         section page; every item page carries all of the item's buy doors.
-         The Publish door opens the self-publishing design (publish.html). -->
-    <section id="bwShelves" class="bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-            <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue">One store, every shelf</h2>
-                <p class="text-sm text-slate-500 max-w-2xl mx-auto">The catalogue lives here now — the same books and goods, in sections, under one name: Blacksmith &amp; Witches. The catalogue address stays live as a door into this store.</p>
-                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 max-w-[1140px] mx-auto" id="bwShelfGrid"></div>
-        </div>
-    </section>
-    <script>
-    (function () {
-        var defs = [
-            ['Classics', 'The annotated Classics, volume by volume'],
-            ['Horror', 'Dracula, Frankenstein and their shelf-mates'],
-            ['Science Fiction', 'Teraura and the scientific romances'],
-            ['Classic Fiction', 'The great novels, annotated'],
-            ["Children's", 'Books for young readers'],
-            ['Adventure', 'Voyages, quests and the open sea'],
-            ['Poetry', 'Poems, whole and annotated'],
-            ['Art', 'Prints and the cover paintings'],
-            ['Services', 'The house at work for authors'],
-            ['Video', 'Films and episodes to watch'],
-            ['Gifts', 'Calendars and gift sets']
-        ];
-        fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
-            var counts = {};
-            items.forEach(function (x) { counts[x.section] = (counts[x.section] || 0) + 1; });
-            var grid = document.getElementById('bwShelfGrid');
-            if (!grid) return;
-            grid.innerHTML = defs.filter(function (d) { return counts[d[0]]; }).map(function (d) {
-                return '<a href="shelf.html?section=' + encodeURIComponent(d[0]) + '" class="block bg-white border border-slate-200 rounded-2xl p-4 hover:border-brandBlue hover:shadow transition">' +
-                    '<span class="block text-base font-black text-brandDarkBlue">' + d[0] + '</span>' +
-                    '<span class="block text-xs text-slate-500 mt-1">' + d[1] + '</span>' +
-                    '<span class="block text-xs font-bold text-brandBlue mt-2">' + counts[d[0]] + ' items →</span></a>';
-            }).join('');
-        }).catch(function () { /* shelves are an addition; the store below stands without them */ });
-    })();
-    </script>
+    <!-- PUBLISH DOOR — the One Store build (Dec 6, 2026). The Publish door opens the
+         self-publishing design (publish.html). The "One store, every shelf" shelves
+         section that stood above it was REMOVED Dec 10, 2026 on Dmitri's order
+         ("for now its not very impressive numbers so remove it from main page for now") —
+         the shelf counts were small; the section returns when the numbers earn it. -->
     <section id="bwPublishDoor" class="bg-white border-b-4 border-brandYellow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-4">
             <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
@@ -764,7 +725,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </div>
         <p class="text-center text-xs text-slate-500 pb-6 px-4">The house checks everything by hand before anything goes public — the Publish door replaces the email-and-forms road, not the checking.</p>
     </section>
-    <!-- /ONE STORE SHELVES + PUBLISH DOOR -->
+    <!-- /PUBLISH DOOR -->
 
 
     <!-- WEEKLY SALES FLIER — hand-built section (Dmitri's order, Dec 2, 2026:
