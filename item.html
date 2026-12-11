@@ -61,6 +61,7 @@
   if (!wantSlug && window.location.pathname.indexOf('/item/') !== -1) {
     wantSlug = window.location.pathname.split('/item/')[1].replace(/\/$/, '');
   }
+  var SVC_PAGES = {125:'services-author-website.html',126:'services-publish-ready.html',127:'services-storefront-build.html',128:'services-audit.html',135:'services-gbp-setup.html',136:'services-copy-editing.html',137:'services-substantive-editing.html',138:'services-proofreading.html',139:'services-cover-design.html',140:'services-back-cover-copy.html',141:'services-ebook-distribution.html',142:'services-kdp-setup.html',143:'services-promotion-plan.html',144:'services-marketing-strategy.html',145:'services-social-starter.html',146:'services-social-content.html',147:'services-website-updates.html',148:'services-catalogue-menu-build.html',149:'services-gbp-management.html',154:'services-rental-listing-launch.html',155:'services-book-direct-website.html',163:'services-diy-template.html',164:'services-book-launch.html',177:'services-name-check.html',178:'services-name-domain-setup.html',179:'services-registration-prep.html',180:'services-authors-start.html'};
   var LABELS = { stripe: 'Buy the ebook here', lulu: 'Buy on Lulu', kobo: 'Buy on Kobo', amazon: 'Buy the paperback on Amazon', youtube: 'Watch on YouTube', watch: 'Watch here', 'reading-room': 'Read free in the Reading Room', booknet: 'Buy via BookNet', link: 'Open' };
   fetch('/doors.json').then(function (r) { return r.json(); }).then(function (items) {
     var p = null;
@@ -77,6 +78,8 @@
       var label = d.kind === 'stripe' ? 'Buy ' + noun + ' here — $' + Number(p.price).toFixed(2) : (LABELS[d.kind] || d.label || 'Open');
       return '<a class="door' + (i === 0 && d.kind === 'stripe' ? ' primary' : '') + '" href="' + d.url + '" target="_blank" rel="noopener">' + label + '</a>';
     }).join('');
+    var fmtsAll = Array.isArray(p.formats) ? p.formats.join(' ') : String(p.formats || '');
+    var detailsHtml = (fmtsAll.indexOf('Service') !== -1 && SVC_PAGES[p.id]) ? '<a class="door" href="' + SVC_PAGES[p.id] + '">Full details of this service</a>' : '';
     box.className = '';
     box.innerHTML =
       '<div class="crumb"><a href="/index.html">Store</a> › <a href="shelf.html?section=' + encodeURIComponent(p.section) + '">' + p.section + '</a> › ' + p.title.replace(/</g, '&lt;') + '</div>' +
@@ -88,7 +91,7 @@
       '<div class="price">$' + Number(p.price).toFixed(2) + ' CAD</div>' +
       '<div class="fmt">Formats: ' + (Array.isArray(p.formats) ? p.formats.join(' • ') : p.formats) + (p.status !== 'approved' ? ' · ' + p.status : '') + '</div>' +
       '<div class="desc"></div>' +
-      '<div class="doors">' + doorHtml + '</div>' +
+      '<div class="doors">' + detailsHtml + doorHtml + '</div>' +
       '<div class="doors" id="basketDoor"></div>' +
       '</div></div>';
     box.querySelector('h1').textContent = p.title;

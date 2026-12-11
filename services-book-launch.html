@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Launch Package — Blacksmith &amp; Witches</title>
+<meta name="robots" content="index,follow">
+<meta name="author" content="Dima Grossman">
+<link rel="canonical" href="https://store.blacksmithandwitches.com/services-book-launch.html">
+<meta name="description" content="Done for you: a launch built for up to 6 of your books — a sales page for each book with cover, description and price set, buy doors wired to your own payment links, and one page that carries them all. $650.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { brandBlue: '#0F3D91', brandDarkBlue: '#0A2458', brandYellow: '#FFD000', brandYellowHover: '#E5BA00', brandBg: '#F4F8FF', brandCard: '#FFFFFF', brandText: '#1E293B', brandMuted: '#64748B' } } } }
+    </script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#005BBB">
+<style id="bw-mobile-nav">
+html, body { overflow-x: clip; }
+@media (max-width: 767px) {
+  header .max-w-7xl { flex-wrap: wrap; height: auto; min-height: 4rem; padding-top: 8px; padding-bottom: 8px; }
+  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #0A2458; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
+  .bw-topnav * { max-width: 100%; box-sizing: border-box; }
+  .bw-topnav > a { width: 100%; }
+  .bw-topnav.bw-open { transform: translateX(0); }
+  #bwNavShade { position: fixed; inset: 0; z-index: 40; background: rgba(2,10,40,.45); opacity: 0; pointer-events: none; transition: opacity .25s ease; }
+  #bwNavShade.bw-on { opacity: 1; pointer-events: auto; }
+}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPZT7J2M41"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZPZT7J2M41');
+</script>
+    <script src="bw-i18n.js"></script>
+<link rel="stylesheet" href="bw-site-style.css">
+<script>/* Site style — early apply; the panel itself is bw-site-style.js */
+window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
+(function(){try{var s=JSON.parse(localStorage.getItem("bw-style-store")||"{}");var d=document.documentElement;
+if(s.ground&&s.ground!=="default")d.setAttribute("data-bws-ground",s.ground);
+if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("zoom"==="rem")d.style.fontSize=s.scale+"%";}
+}catch(e){}})();
+</script>
+</head>
+<body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
+        <!-- TOP BAR NAVIGATION — Amazon / Barnes & Noble pattern (Dmitri's ruling,
+         Dec 4, 2026): ONE slim band — wordmark + sunflower at the left (the
+         wordmark takes the visitor to the main page), the big search in the
+         middle, and at the right the account/wishlist doors written plainly,
+         the apps grid (nine-dot door chooser) and the language + Style gears —
+         over ONE written departments row. The old utility strip, the
+         Shop-by-category dropdown (its categories live on in the search
+         select, same bwPickCategory) and the icon-pill row are gone; every
+         door they carried stands in the band, the departments row or the
+         apps grid. NO flags — the language door is the gear. Sub-page
+         variant (Dec 4, 2026): the search is the GET form to search.html
+         (its category select keeps bwSubPickCategory), the sign-in and
+         account doors are plain links to account.html and Wishlist rides
+         bwGoWishlist() — the same doors the old sub-page header carried. -->
+    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+        <!-- BAND -->
+        <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-4 gap-y-3">
+            <div class="flex items-center space-x-3 shrink-0">
+                <div class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">
+                    b&w
+                </div>
+                <div>
+                    <a href="https://blacksmithandwitches.com/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:clamp(1.05rem,6.4vw,1.7rem);font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & Witches</a>
+                    <span class="text-xs block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
+                </div>
+            </div>
+            <form action="search.html" method="get" role="search" class="flex items-center gap-2 flex-1 min-w-[300px] max-[900px]:order-3 max-[900px]:basis-full">
+                <label for="bwSubSearchInput" class="sr-only" data-i18n="searchLabel">Search</label>
+                <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
+                    <div class="relative flex-1">
+                        <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
+                        <input type="text" id="bwSubSearchInput" name="q" placeholder="Search title, creator..." data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2.5 text-sm text-slate-800 focus:outline-none">
+                    </div>
+                    <select onchange="if(this.value){bwSubPickCategory(this.value);}" class="hidden md:block border-l border-slate-200 bg-slate-50 text-slate-600 text-xs font-semibold px-2 focus:outline-none max-w-[104px] flex-none" aria-label="Category">
+                        <option value="" data-i18n="catAll">All Releases</option>
+                        <option value="books" data-i18n="cat_books">Books &amp; Zines</option>
+                        <option value="kids" data-i18n="cat_kids">Kids' Books</option>
+                        <option value="music" data-i18n="cat_music">Music &amp; Audio</option>
+                        <option value="games" data-i18n="cat_games">Games</option>
+                        <option value="apps" data-i18n="cat_apps">Apps &amp; Tools</option>
+                        <option value="video" data-i18n="cat_video">Video</option>
+                        <option value="art" data-i18n="cat_art">Art &amp; Prints</option>
+                        <option value="services" data-i18n="cat_services">Services</option>
+                        <option value="gifts" data-i18n="cat_gifts">Gifts</option>
+                    </select>
+                </div>
+                <button type="submit" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <a href="search.html" class="hidden sm:block text-[11px] font-semibold text-blue-200 hover:text-brandYellow transition shrink-0" data-i18n="navAdvanced">Advanced</a>
+            </form>
+            <div class="flex items-center gap-x-4 gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] max-[640px]:basis-full text-xs">
+                    <a href="account.html" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</a>
+                    <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                    <button type="button" onclick="bwGoWishlist()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span>
+                        <span data-i18n="wishlist">Wishlist</span>
+                    </button>
+                    <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
+                         dormant on purpose: display:none until the One Store
+                         build (Sun Dec 6, 2026) lands the basket itself and
+                         switches this door on by removing the inline style and
+                         setting the real basket href. No header rework then. -->
+                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5">
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-brandYellow"></i>
+                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
+                    </a>
+                    <div id="bwAppsWrap" class="relative shrink-0">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-blue-100 hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
+                        </button>
+                        <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#004794] border border-white/20 rounded-2xl shadow-2xl p-3">
+                            <div class="grid grid-cols-3 gap-1">
+                    <a href="https://blacksmithandwitches.com/" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="store" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorStore">Store</span></a>
+                    <a href="reading-room.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="glasses" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorReading">Reading Room</span></a>
+                    <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="pen-line" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navPublishing">Publishing</span></a>
+                    <a href="services.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="wrench" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navServices">Services</span></a>
+                    <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="newspaper" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navNews">News</span></a>
+                    <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="monitor-play" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navWatch">Watch</span></a>
+                    <a href="https://elchrent.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="key" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navRent">Rent</span></a>
+                    <!-- BASKET SLOT (apps grid) — dormant like the band slot:
+                         Sunday's One Store build removes style="display:none"
+                         and sets the real basket href. -->
+                    <a href="basket.html" data-bw-basket-slot="apps" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-cart" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[11px] font-black text-brandYellow"></span></a>
+                    <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="music" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navMusic">Music</span></a>
+                    <a href="help.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="life-buoy" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navHelp">Help and Support</span></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="bwLangMount" class="bw-lang-mount"></div>
+                    <div id="bwStyleMount" class="shrink-0"></div>
+                    <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
+            </div>
+        </div>
+        <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
+            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
+            <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
+            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
+            <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navRent">Rent</a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navFilms">Films</a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navMusic">Music</a>
+            <div class="flex items-center gap-x-4 ml-auto shrink-0">
+                <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
+                <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
+            </div>
+        </nav>
+        <script>
+        /* Apps grid (Dec 4, 2026) — the nine-dot door chooser in the band.
+           Self-contained IIFE, no globals; the panel's critical geometry is
+           inline on the panel itself, so no stylesheet can strand it
+           (the Dec 4 dropdown lesson). */
+        (function () {
+            'use strict';
+            var bwAppsBtn = document.getElementById('bwAppsBtn');
+            var bwAppsPanel = document.getElementById('bwAppsPanel');
+            var bwAppsWrap = document.getElementById('bwAppsWrap');
+            if (!bwAppsBtn || !bwAppsPanel || !bwAppsWrap) return;
+            function bwAppsClose() { bwAppsPanel.style.display = 'none'; bwAppsBtn.setAttribute('aria-expanded', 'false'); }
+            function bwAppsOpen() {
+                bwAppsPanel.style.display = 'block';
+                /* Keep the panel fully inside the viewport at any width:
+                   sit it under the button, clamped to the viewport's
+                   edges (Dec 4, 2026 — the dropdown lesson). */
+                var bwWrapR = bwAppsWrap.getBoundingClientRect();
+                var bwPw = bwAppsPanel.offsetWidth;
+                var bwX = Math.max(8, Math.min(bwWrapR.right - bwPw, window.innerWidth - bwPw - 8));
+                bwAppsPanel.style.left = (bwX - bwWrapR.left) + 'px';
+                bwAppsPanel.style.right = 'auto';
+                bwAppsBtn.setAttribute('aria-expanded', 'true');
+            }
+            bwAppsBtn.addEventListener('click', function () {
+                if (bwAppsPanel.style.display !== 'none') { bwAppsClose(); }
+                else { bwAppsOpen(); }
+            });
+            document.addEventListener('click', function (e) { if (!bwAppsWrap.contains(e.target)) bwAppsClose(); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') bwAppsClose(); });
+        })();
+        </script>
+    </header>
+    <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-6">
+
+        <div class="space-y-2">
+            <h1 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue flex items-center gap-3"><img src="https://bw-files.vercel.app/svc-img/goddess-launch.jpg" alt="Book Launch Package" width="64" height="64" class="shrink-0" style="border-radius:22%;object-fit:cover"><span>Book Launch Package</span></h1>
+            <p class="text-sm sm:text-base text-slate-500">Done for you: we build the launch for up to 6 of your books — a sales page for each book, and one page that carries them all.</p>
+        </div>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3">
+            <h2 class="text-base font-black uppercase tracking-wider text-slate-500">The service in full</h2>
+            <p class="text-sm text-slate-600">The Book Launch Package builds the launch for up to 6 of your books, done for you by Blacksmith &amp; Witches, the house behind this store. Each book gets a sales page of its own — its cover, description and price set, the buy doors wired to your own payment links — and one page carries them all, so the whole launch stands at one address, ready to share.</p>
+            <p class="text-sm text-slate-600">You send the books and the covers; we hand back pages ready to share. The scope is fixed and stated before you pay: up to 6 books, one sales page per book plus the carrying page, and 1 revision round. Your payment links stay yours — the buy doors point at your own checkout, so your sales run through your own accounts.</p>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 grid sm:grid-cols-2 gap-6">
+            <div>
+                <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2">What's included</h2>
+                <ul class="space-y-1.5">
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>A sales page for each of up to 6 of your books</span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>Cover, description and price set on every page</span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>Buy doors wired to your own payment links</span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>One carrying page that holds the whole launch</span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>1 revision round</span></li>
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-brandBlue font-black">✓</span><span>Pages ready to share, handed back to you</span></li>
+                </ul>
+            </div>
+            <div>
+                <h2 class="text-base font-black uppercase tracking-wider text-slate-500 pb-2">What is not included</h2>
+                <ul class="space-y-1.5">
+                <li class="flex gap-2 text-sm text-slate-600"><span class="text-slate-300 font-black">—</span><span>The package covers up to 6 books — one sales page per book, plus the carrying page. A larger launch is a second package.</span></li>
+                </ul>
+            </div>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-4">
+            <h2 class="text-base font-black uppercase tracking-wider text-slate-500">How it will be done</h2>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <div class="space-y-1.5">
+                    <div class="w-8 h-8 rounded-full bg-brandDarkBlue text-brandYellow font-black flex items-center justify-center text-sm">1</div>
+                    <h3 class="text-sm font-bold text-brandDarkBlue">Start with a talk, or start now</h3>
+                    <p class="text-sm text-slate-600">Book the free consultation — twenty minutes by email, no charge and no obligation — or order the service outright. Every price is printed on this page; there is no quote to wait for.</p>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-8 h-8 rounded-full bg-brandDarkBlue text-brandYellow font-black flex items-center justify-center text-sm">2</div>
+                    <h3 class="text-sm font-bold text-brandDarkBlue">Pay in full</h3>
+                    <p class="text-sm text-slate-600">Checkout runs through Stripe: $650 in full. Work begins on payment, and we write to you at your checkout email to collect your books and covers.</p>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-8 h-8 rounded-full bg-brandDarkBlue text-brandYellow font-black flex items-center justify-center text-sm">3</div>
+                    <h3 class="text-sm font-bold text-brandDarkBlue">Send the books and the covers</h3>
+                    <p class="text-sm text-slate-600">We write first and tell you exactly what we need — your books, their covers, and your own payment links for the buy doors — and you send it over by email.</p>
+                </div>
+                <div class="space-y-1.5">
+                    <div class="w-8 h-8 rounded-full bg-brandDarkBlue text-brandYellow font-black flex items-center justify-center text-sm">4</div>
+                    <h3 class="text-sm font-bold text-brandDarkBlue">The launch is handed back</h3>
+                    <p class="text-sm text-slate-600">We build a sales page for each book, wire the buy doors to your payment links, and set them all on the carrying page — with 1 revision round — and hand back pages ready to share.</p>
+                </div>
+            </div>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3">
+            <h2 class="text-base font-black uppercase tracking-wider text-slate-500">How we communicate</h2>
+            <p class="text-sm text-slate-600">Everything runs by email, at the address you used at checkout. As soon as your payment lands we write to you there, to collect your books and covers. Work begins on payment.</p>
+            <p class="text-sm text-slate-600">If anything is missing or unclear, we write and ask — the conversation stays in that one email thread, and questions at any point are answered by email. When the pages are built, they are handed back to you ready to share: your books, your links, your launch.</p>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-2">
+            <p class="text-sm text-slate-600">Production is AI-assisted and human-directed, disclosed plainly.</p>
+        </section>
+        <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 space-y-3">
+            <h2 class="text-base font-black uppercase tracking-wider text-slate-500">Ways to pay</h2>
+            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <span class="text-2xl font-black text-brandDarkBlue">$650 <span class="text-sm">total</span></span>
+            </div>
+            <div class="flex flex-wrap items-center gap-2">
+                <a href="https://buy.stripe.com/9B6eVd6x18Jv0AadW93VC2Z" target="_blank" rel="noopener noreferrer" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow">Pay in full · $650</a>
+                <button type="button" onclick="bwBasketAdd('164', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-full text-sm transition shadow">Add to Cart</button>
+                </div>
+            <p class="text-xs font-semibold text-slate-500">No tax added — the total you see is the total you pay.</p>
+        </section>
+    </main>
+    <section class="max-w-4xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-10">
+        <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-6 text-center">
+            <a href="https://aeb48fe4.sibforms.com/v2/serve/MUIFABkDntGzlxokSiaxJsoQ5hZ8ONHWnp8-Lk_FDeNZEp0yHtkPLsJbqTpo9rOYBDgppWRiuW_m_lVzisIW0zutO-Tth857KPh_GTtr8A1qsb0gluDa1H2zeBRcUa8BWoMUDWUPnnFeKo97CitVzXmZ50R0_GgxLgc9S7yGzp3ncYUKChhKuNqaKN0w117ujzCasy2CiN6ntI-mLQ==" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-6 py-3 rounded-xl text-sm shadow transition inline-block" data-i18n="captureBtn">Join the reader list</a>
+        </div>
+    </section>
+    <footer class="mt-auto bg-brandDarkBlue text-blue-200 border-t border-blue-900 py-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <div class="flex items-center space-x-3">
+                <img src="https://home.blacksmithandwitches.com/images/bw-monogram.png" alt="Blacksmith &amp; Witches monogram" class="w-8 h-8 rounded">
+                <span class="text-sm font-medium" data-i18n="footerRights">© 2026 Blacksmith &amp; Witches House Platform. Powered by Supabase.</span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm">
+                <a href="https://blacksmithandwitches.com/account.html" class="hover:text-brandYellow transition" data-i18n="footerUpload">Upload your work</a>
+                <a href="https://home.blacksmithandwitches.com" class="hover:text-brandYellow transition" data-i18n="footerHouse">House Site</a>
+                <a href="help.html" class="hover:text-brandYellow transition" data-i18n="footerTelegram">Help and Support</a>
+                <a href="https://wallet.blacksmithandwitches.com" class="hover:text-brandYellow transition">BlacksmithPay</a>
+                <a href="/" class="hover:text-brandYellow font-semibold" data-i18n="backStore">← Back to the store</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+                                                document.addEventListener('DOMContentLoaded', () => { applyLang(curLang); if (window.lucide) lucide.createIcons(); });
+        (function () {
+            var b = document.getElementById('bwMenuBtn'), n = document.getElementById('bwTopNav');
+            if (!b || !n) return;
+            var shade = document.createElement('div');
+            shade.id = 'bwNavShade';
+            document.body.appendChild(shade);
+            function setOpen(o) { n.classList.toggle('bw-open', o); shade.classList.toggle('bw-on', o); b.setAttribute('aria-expanded', o ? 'true' : 'false'); }
+            b.addEventListener('click', function () { setOpen(!n.classList.contains('bw-open')); });
+            shade.addEventListener('click', function () { setOpen(false); });
+            n.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('a')) setOpen(false); });
+        })();
+    </script>
+<script src="bw-site-style.js" defer></script>
+<script src="basket.js" defer></script>
+</body>
+</html>
