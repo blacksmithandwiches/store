@@ -6201,6 +6201,31 @@
   ]
  },
  {
+  "id": 228,
+  "slug": "god-and-the-state-annotated",
+  "title": "God and the State (Annotated)",
+  "creator": "Mikhail Bakunin",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 137",
+  "cover": "https://keplers-catalogue.vercel.app/covers/god-and-the-state.jpg",
+  "description": "Mikhail Bakunin, God and the State (Annotated) — Blacksmith & Witches Classics, Volume 137. Genre: Politics · Classics. The complete fragment as it has come down — the four chapters, 26,458 words, with Bakunin's own nine footnotes — in Benjamin R. Tucker's English translation (Boston, 1883; the 1916 Mother Earth printing), verified in the Marxists Internet Archive transcription: \"If God is, man is a slave; now, man can and must be free; then, God does not exist.\" With an original introduction, a note on the texts, editor's notes on every chapter, a short life of Bakunin with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A9AT3kP8Jv82C7xL3VD0X"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
