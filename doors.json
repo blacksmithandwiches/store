@@ -6226,6 +6226,31 @@
   ]
  },
  {
+  "id": 229,
+  "slug": "the-state-and-revolution-annotated",
+  "title": "The State and Revolution (Annotated)",
+  "creator": "V. I. Lenin",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 138",
+  "cover": "https://keplers-catalogue.vercel.app/covers/state-and-revolution.jpg",
+  "description": "V. I. Lenin, The State and Revolution (Annotated) — Blacksmith & Witches Classics, Volume 138. Genre: Politics · Classics. The complete work — the two prefaces, the six chapters with their twenty-five sections, and the postscript, 37,139 words, with Lenin's own nine footnotes — in Moissaye J. Olgin's English translation (International Publishers, New York, 1932), verified in the 1932 Collected Works printing: \"The state is the product and the manifestation of the irreconcilability of class antagonisms.\" With an original introduction, a note on the texts, editor's notes on every chapter, a short life of Lenin with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu7sL1cH3pbaaK5pD3VD0Y"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
