@@ -6126,6 +6126,31 @@
   ]
  },
  {
+  "id": 225,
+  "slug": "the-revolution-betrayed-annotated",
+  "title": "The Revolution Betrayed (Annotated)",
+  "creator": "Leon Trotsky",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 134",
+  "cover": "https://keplers-catalogue.vercel.app/covers/revolution-betrayed.jpg",
+  "description": "Leon Trotsky, The Revolution Betrayed (Annotated) — Blacksmith & Witches Classics, Volume 134. Genre: Politics · Classics. The complete book — the Introduction, the Postscript on the Moscow trials, the eleven chapters, and the Appendix — in Max Eastman's translation (1937), verified in the Marxists Internet Archive transcription under the publisher's archive-text ruling of December 12, 2026, with the chapters' own notes: what the Soviet Union is, the bureaucracy's Thermidor, and whither it is going. With an original introduction, a note on the texts, editor's notes on every unit, a short life of Trotsky with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNieVd4oT0cZ82CbO13VD0U"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
