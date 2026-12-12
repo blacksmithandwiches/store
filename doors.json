@@ -6176,6 +6176,31 @@
   ]
  },
  {
+  "id": 227,
+  "slug": "mutual-aid-annotated",
+  "title": "Mutual Aid (Annotated)",
+  "creator": "Peter Kropotkin",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 136",
+  "cover": "https://keplers-catalogue.vercel.app/covers/mutual-aid.jpg",
+  "description": "Peter Kropotkin, Mutual Aid (Annotated) — Blacksmith & Witches Classics, Volume 136. Genre: Politics · Classics. The complete book — the Introduction and Chapters I–VIII, each chapter with its own subtitle and summary as printed in 1902 — Kropotkin's English original (no translator), verified in Project Gutenberg eBook #4341: mutual aid among animals, among savages and barbarians, in the mediaeval city, and amongst ourselves — cooperation, not combat, as the chief factor of progressive evolution. With an original introduction, a note on the texts, editor's notes on every unit, a short life of Kropotkin with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x228r5sX4tfaaKaJX3VD0W"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
