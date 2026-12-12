@@ -6076,6 +6076,56 @@
   ]
  },
  {
+  "id": 223,
+  "slug": "capital-volume-1-annotated",
+  "title": "Capital, Volume 1 (Annotated)",
+  "creator": "Karl Marx",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 132",
+  "cover": "https://keplers-catalogue.vercel.app/covers/capital-volume-one.jpg",
+  "description": "Karl Marx, Capital, Volume 1 (Annotated) — Blacksmith & Witches Classics, Volume 132. Genre: Politics · Classics. The complete main text of all thirty-three chapters in the Samuel Moore and Edward Aveling translation edited by Frederick Engels (first English edition, 1887; Marxists Internet Archive transcription of the same translation, verified in-file — no Project Gutenberg text of this translation exists; see the edition's Note on the Texts), with Engels's Preface to the English Edition: the commodity and the value-form, money and capital, surplus-value and the working day, machinery and modern industry, wages, accumulation, and primitive accumulation. With an original introduction, a note on the texts, editor's notes on all eight parts, a short life of Marx with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM28r7B51h3er03hv3VD0S"
+   }
+  ]
+ },
+ {
+  "id": 224,
+  "slug": "socialism-utopian-and-scientific-annotated",
+  "title": "Socialism: Utopian and Scientific (Annotated)",
+  "creator": "Friedrich Engels",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 133",
+  "cover": "https://keplers-catalogue.vercel.app/covers/engels-socialism.jpg",
+  "description": "Friedrich Engels, Socialism: Utopian and Scientific (Annotated) — Blacksmith & Witches Classics, Volume 133. Genre: Politics · Classics. The complete pamphlet with Engels's special introduction of 1892, in Edward B. Aveling's authorised translation (Project Gutenberg eBook #39257, verified in-file), with the author's own footnotes: the three great utopians, the two discoveries that made socialism a science, and the ascent from the kingdom of necessity to the kingdom of freedom. With an original introduction, a note on the texts, editor's notes on the introduction and all three chapters, a short life of Engels with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w6oH4oTbVH2Iig4h3VD0T"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
