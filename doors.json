@@ -6151,6 +6151,31 @@
   ]
  },
  {
+  "id": 226,
+  "slug": "literature-and-revolution-annotated",
+  "title": "Literature and Revolution (Annotated)",
+  "creator": "Leon Trotsky",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 135",
+  "cover": "https://keplers-catalogue.vercel.app/covers/literature-and-revolution.jpg",
+  "description": "Leon Trotsky, Literature and Revolution (Annotated) — Blacksmith & Witches Classics, Volume 135. Genre: Politics · Classics. The complete book — the Introduction and the eight chapters — in Rose Strunsky's translation (1925), verified in the Marxists Internet Archive transcription under the publisher's archive-text ruling of December 12, 2026, with the book's own notes: the fellow-travellers, Blok, Futurism and Formalism, the case against a manufactured proletarian culture, and the party's duty to protect art, never to command it. With an original introduction, a note on the texts, editor's notes on every unit, a short life of Trotsky with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w28r1cHaRD96GcS53VD0V"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
