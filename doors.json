@@ -6301,6 +6301,31 @@
   ]
  },
  {
+  "id": 232,
+  "slug": "strange-case-of-dr-jekyll-and-mr-hyde-audiobook",
+  "title": "Strange Case of Dr Jekyll and Mr Hyde — Audiobook",
+  "creator": "Robert Louis Stevenson",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 40 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/stevenson-jekyll-and-hyde.jpg",
+  "description": "The complete Strange Case of Dr Jekyll and Mr Hyde by Robert Louis Stevenson — the Blacksmith & Witches Classics Vol. 40 audiobook, narrated from the house annotated edition of the 1886 text. Complete and unabridged: all ten chapters, 2 hours 34 minutes of narration. MP3 download, delivered instantly after payment.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sYfZh5sXcZL5UudW93VD11"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
