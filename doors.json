@@ -6401,6 +6401,31 @@
   ]
  },
  {
+  "id": 236,
+  "slug": "the-great-gatsby-audiobook",
+  "title": "The Great Gatsby — Audiobook",
+  "creator": "F. Scott Fitzgerald",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 88 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/great-gatsby.jpg",
+  "description": "F. Scott Fitzgerald, The Great Gatsby — complete audiobook. Blacksmith & Witches Classics, Volume 88. The 1925 novel complete and unabridged in its nine chapters — Gatsby's parties, Daisy Buchanan, the green light at the end of the dock, the valley of ashes — in the text of the house annotated edition (Project Gutenberg #64317). Narration: 4 hours 55 minutes, MP3, delivered as a ZIP of chapter files.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNi5kD4oT5xj3Mmg4h3VD15"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
