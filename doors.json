@@ -6276,6 +6276,31 @@
   ]
  },
  {
+  "id": 231,
+  "slug": "carmilla-annotated",
+  "title": "Carmilla (Annotated)",
+  "creator": "Joseph Sheridan Le Fanu",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 140",
+  "cover": "https://keplers-catalogue.vercel.app/covers/carmilla.jpg",
+  "description": "Joseph Sheridan Le Fanu, Carmilla (Annotated) — Blacksmith & Witches Classics, Volume 140. Genre: Fiction · Classics. The complete Carmilla — the Prologue and all sixteen chapters (Project Gutenberg eBook #10007, verified in-file): Laura, the beautiful guest Carmilla, and the secret of the ruined chapel at Karnstein. With an original introduction, a note on the texts, editor's notes on the chapters, a short life of Le Fanu with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2eVddZtf7T82C5pD3VD10"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
