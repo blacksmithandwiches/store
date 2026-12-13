@@ -6326,6 +6326,56 @@
   ]
  },
  {
+  "id": 233,
+  "slug": "the-phantom-of-the-opera-annotated",
+  "title": "The Phantom of the Opera (Annotated)",
+  "creator": "Gaston Leroux",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 141",
+  "cover": "https://keplers-catalogue.vercel.app/covers/phantom-of-the-opera.jpg",
+  "description": "Gaston Leroux, The Phantom of the Opera (Annotated) — Blacksmith & Witches Classics, Volume 141. Genre: Fiction · Classics. The complete Phantom — the Prologue, all twenty-six chapters, the Epilogue, and the 1911 appendix The Paris Opera House (Project Gutenberg eBook #175, verified in-file), in Alexander Teixeira de Mattos's 1911 English translation: Erik, Christine Daae, Box Five, the falling chandelier, and the house on the underground lake. With an original introduction, a note on the texts, editor's notes on the chapters, a short life of Leroux with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/14A3cvaNhgbXgz82dr3VD12"
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "slug": "notes-from-underground-audiobook",
+  "title": "Notes from Underground — Audiobook",
+  "creator": "Fyodor Dostoevsky",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 7 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/dostoevsky.jpg",
+  "description": "The complete 1864 novella in Constance Garnett's classic 1918 translation — the text of the Blacksmith & Witches Classics, Volume 7 annotated edition — read complete and unabridged. Runtime: 4 hours 28 minutes. 22 MP3 chapters: the Author's Note, Part I \"Underground\" (Chapters I–XI) and Part II \"À Propos of the Wet Snow\" (Chapters I–X), narrated by the house AI voice.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ8wP2gLe3PdmW05j3VD13"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
