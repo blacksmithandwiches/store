@@ -6501,6 +6501,31 @@
   ]
  },
  {
+  "id": 240,
+  "slug": "the-jewel-of-seven-stars-annotated",
+  "title": "The Jewel of Seven Stars (Annotated)",
+  "creator": "Bram Stoker",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 145",
+  "cover": "https://keplers-catalogue.vercel.app/covers/jewel-of-seven-stars.jpg",
+  "description": "Bram Stoker, The Jewel of Seven Stars (Annotated) — Blacksmith & Witches Classics, Volume 145. Genre: Fiction · Classics. The complete novel in its nineteen chapters, exactly as Project Gutenberg eBook #3781 carries it (the revised 1912 ending, declared in the edition), verified in-file. With an original introduction, a note on the texts, editor's notes on the chapters, a short life of Stoker with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w6oH08D3pb3Mm9FT3VD19"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
