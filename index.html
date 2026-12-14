@@ -1101,8 +1101,14 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 </div>
                 <p class="text-xs text-slate-600 mt-0.5" data-i18n="captureText">Taste the annotated Classics in the Reading Room — first chapters free — with Paul of Teraura among the books waiting there. Join the list for book news and new episodes, straight to your inbox.</p>
             </div>
-            <div class="flex items-center justify-center gap-3 shrink-0">
-                <a href="https://aeb48fe4.sibforms.com/v2/serve/MUIFABkDntGzlxokSiaxJsoQ5hZ8ONHWnp8-Lk_FDeNZEp0yHtkPLsJbqTpo9rOYBDgppWRiuW_m_lVzisIW0zutO-Tth857KPh_GTtr8A1qsb0gluDa1H2zeBRcUa8BWoMUDWUPnnFeKo97CitVzXmZ50R0_GgxLgc9S7yGzp3ncYUKChhKuNqaKN0w117ujzCasy2CiN6ntI-mLQ==" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-lg text-xs shadow transition" data-i18n="captureBtn">Join the reader list</a>
+            <div class="flex flex-col items-center justify-center gap-2 shrink-0">
+                <form method="POST" target="_blank" rel="noopener" action="https://aeb48fe4.sibforms.com/v2/serve/MUIFABkDntGzlxokSiaxJsoQ5hZ8ONHWnp8-Lk_FDeNZEp0yHtkPLsJbqTpo9rOYBDgppWRiuW_m_lVzisIW0zutO-Tth857KPh_GTtr8A1qsb0gluDa1H2zeBRcUa8BWoMUDWUPnnFeKo97CitVzXmZ50R0_GgxLgc9S7yGzp3ncYUKChhKuNqaKN0w117ujzCasy2CiN6ntI-mLQ==" class="flex items-center justify-center gap-2">
+                    <label class="sr-only" for="readerListEmail">Email address</label>
+                    <input type="email" id="readerListEmail" name="EMAIL" required placeholder="you@example.com" autocomplete="email" class="w-44 sm:w-52 px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs text-slate-700 focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                    <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="locale" value="en">
+                    <button type="submit" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-lg text-xs shadow transition" data-i18n="captureBtn">Join the reader list</button>
+                </form>
                 <a href="https://home.blacksmithandwitches.com/reading-room.html" class="font-bold text-brandBlue hover:text-brandDarkBlue underline underline-offset-4 decoration-brandYellow decoration-2 transition text-xs" data-i18n="portalReading">Reading Room</a>
             </div>
         </div>
