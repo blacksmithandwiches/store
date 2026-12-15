@@ -6726,6 +6726,31 @@
   ]
  },
  {
+  "id": 249,
+  "slug": "a-connecticut-yankee-in-king-arthur-s-court-annotated",
+  "title": "A Connecticut Yankee in King Arthur's Court (Annotated)",
+  "creator": "Mark Twain",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 153",
+  "cover": "https://keplers-catalogue.vercel.app/covers/connecticut-yankee.jpg",
+  "description": "Mark Twain, A Connecticut Yankee in King Arthur's Court (Annotated) — Blacksmith & Witches Classics, Volume 153. Genre: Fiction · Classics / Satire. The complete novel in its forty-four chapters, with the author's Preface, the frame, and the Final P.S. by M.T., exactly as Project Gutenberg eBook #86 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Twain with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu28r2gL8Jv1Eef0d3VD1i"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
