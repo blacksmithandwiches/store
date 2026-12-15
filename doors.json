@@ -6701,6 +6701,31 @@
   ]
  },
  {
+  "id": 248,
+  "slug": "the-sleeper-awakes-annotated",
+  "title": "The Sleeper Awakes (Annotated)",
+  "creator": "H. G. Wells",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 152",
+  "cover": "https://keplers-catalogue.vercel.app/covers/sleeper-awakes.jpg",
+  "description": "H. G. Wells, The Sleeper Awakes (Annotated) — Blacksmith & Witches Classics, Volume 152. Genre: Fiction · Classics / Science Fiction. The complete revised novel in its twenty-five chapters, exactly as Project Gutenberg eBook #12163 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Wells with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe00j5sXf7T5Uu9FT3VD1h"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
