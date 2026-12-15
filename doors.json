@@ -6626,6 +6626,31 @@
   ]
  },
  {
+  "id": 245,
+  "slug": "uncle-silas-a-tale-of-bartram-haugh-annotated",
+  "title": "Uncle Silas: A Tale of Bartram-Haugh (Annotated)",
+  "creator": "Joseph Sheridan Le Fanu",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 150",
+  "cover": "https://keplers-catalogue.vercel.app/covers/uncle-silas.jpg",
+  "description": "Joseph Sheridan Le Fanu, Uncle Silas: A Tale of Bartram-Haugh (Annotated) — Blacksmith & Witches Classics, Volume 150. Genre: Fiction · Classics / Gothic. The complete novel in its sixty-five chapters and its Conclusion, exactly as Project Gutenberg eBook #14851 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Le Fanu with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2bJ108De3P1Eeg4h3VD1e"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
