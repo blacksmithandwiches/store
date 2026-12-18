@@ -25,7 +25,12 @@
 <meta name="description" content="Blacksmith & Witches is an independent publishing house, online catalogue and shop: buy the Paul of Teraura sci-fi saga and the annotated Classics, watch the films, and sell your own books, music and art — your work, your price, your link, no listing fee.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Dec 18, 2026 (Dmitri's order): main-page heading colours unified to the
+     basket/category page treatment — every heading (page/section/rail titles,
+     card titles, band and footer headings) now renders in the one dark navy
+     #0A2458 (the basket page's --dark; Tailwind token brandNavy below).
+     Buttons, prices, links and body text keep their colours. -->
+<script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
@@ -33,6 +38,7 @@
                     colors: {
                         brandBlue: '#004794',
                         brandDarkBlue: '#005BBB',
+                        brandNavy: '#0A2458',
                         brandYellow: '#FFD500',
                         brandYellowHover: '#E6BF00',
                         brandBg: '#FFFFFF',
@@ -438,7 +444,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          approved HOUSE NEWS posts from the news table render below them when published. -->
     <section id="houseNewsSection" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <div class="text-center space-y-1 mb-4">
-            <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue" data-i18n="newsTitle">New on the shelf</h2>
+            <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandNavy" data-i18n="newsTitle">New on the shelf</h2>
             <p class="text-sm text-slate-500" data-i18n="newsSub">The latest uploads.</p>
             <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
         </div>
@@ -448,7 +454,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/food-of-the-gods.jpg" alt="The Food of the Gods and How It Came to Earth (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Food of the Gods and How It Came to Earth (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Food of the Gods and How It Came to Earth (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
                         <button type="button" onclick="bwBasketAdd('250', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -460,7 +466,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/connecticut-yankee.jpg" alt="A Connecticut Yankee in King Arthur&#x27;s Court (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">A Connecticut Yankee in King Arthur&#x27;s Court (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">A Connecticut Yankee in King Arthur&#x27;s Court (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
                         <button type="button" onclick="bwBasketAdd('249', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -472,7 +478,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/sleeper-awakes.jpg" alt="The Sleeper Awakes (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Sleeper Awakes (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Sleeper Awakes (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
                         <button type="button" onclick="bwBasketAdd('248', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -484,7 +490,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/looking-backward.jpg" alt="Looking Backward: 2000-1887 (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Looking Backward: 2000-1887 (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Looking Backward: 2000-1887 (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
                         <button type="button" onclick="bwBasketAdd('247', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -496,7 +502,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Picture of Dorian Gray (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Picture of Dorian Gray (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
                         <button type="button" onclick="bwBasketAdd('117', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -508,7 +514,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/stoker-dracula.jpg" alt="Dracula — Cover Art (Digital Print) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Dracula — Cover Art (Digital Print)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Dracula — Cover Art (Digital Print)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$3.45</span>
                         <button type="button" onclick="bwBasketAdd('99', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
@@ -561,7 +567,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <!-- RECENTLY VIEWED (local, this browser only) -->
         <section id="recentSection" class="hidden space-y-3">
             <div class="flex items-center justify-between">
-                <h3 class="text-sm font-black uppercase tracking-widest text-brandDarkBlue" data-i18n="recentlyViewed">Recently viewed</h3>
+                <h3 class="text-sm font-black uppercase tracking-widest text-brandNavy" data-i18n="recentlyViewed">Recently viewed</h3>
                 <button type="button" onclick="clearRecent()" class="text-xs font-semibold text-slate-500 hover:text-brandBlue underline underline-offset-2" data-i18n="clearRecent">Clear</button>
             </div>
             <div id="recentRow" class="flex gap-3 overflow-x-auto pb-2"></div>
@@ -575,7 +581,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <div class="w-16 h-16 bg-blue-100 text-brandBlue rounded-full flex items-center justify-center mx-auto">
                 <i data-lucide="folder-search" class="w-8 h-8"></i>
             </div>
-            <h3 class="text-lg font-bold text-brandDarkBlue" data-i18n="emptyTitle">No releases found</h3>
+            <h3 class="text-lg font-bold text-brandNavy" data-i18n="emptyTitle">No releases found</h3>
             <p class="text-sm text-slate-500" data-i18n="emptyText">Try adjusting your search terms or category filter.</p>
         </div>
 
@@ -589,12 +595,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <section id="servicesBand" class="bg-white border-b-4 border-brandYellow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
             <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue" data-i18n="svcTitle">Services — we build it for you</h2>
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandNavy" data-i18n="svcTitle">Services — we build it for you</h2>
                 <p class="text-sm text-slate-500 max-w-2xl mx-auto" data-i18n="svcSub">Fixed prices, no hourly meter. Built by the house behind this store — AI-assisted, disclosed plainly, delivered by email.</p>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 gap-3">
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc1Name">Author Website</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc1Name">Author Website</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc1Desc">A complete author website — home, books, about and contact — built like our own house sites.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc1Inst">6 monthly payments of $106</span>
@@ -603,7 +609,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc2Name">Publish-Ready Package</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc2Desc">Cover design, EPUB + print formatting, and publishing setup for one book — ready to upload.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc2Inst">6 monthly payments of $391</span>
@@ -612,7 +618,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc3Name">Storefront Build</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc3Name">Storefront Build</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc3Desc">Your own online store and catalogue with Stripe checkout — the same machinery as this store.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc3Inst">6 monthly payments of $267</span>
@@ -621,7 +627,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc4Name">Catalogue &amp; Store Audit</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc4Desc">A written audit of your catalogue and store: pricing, metadata and listings, with the top fixes.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc4Inst">6 monthly payments of $26</span>
@@ -630,7 +636,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc5Name">Google Business Profile Setup</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc5Desc">We build or rebuild your Google listing end to end — categories, services, hours, photos, description and the map pin, so customers find you first.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc5Inst">6 monthly payments of $53</span>
@@ -639,7 +645,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                 </article>
                 <article class="bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col gap-2 hover:border-brandBlue hover:shadow transition">
-                    <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2"><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
+                    <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2"><span data-i18n="svc18Name">Digital Catalogue &amp; Menu Build</span></h3>
                     <p class="text-sm text-slate-600 flex-grow" data-i18n="svc18Desc">A digital catalogue or menu for your shop, café or studio — designed once, delivered as a web page and a print-ready PDF.</p>
                     <div class="mt-auto pt-2 flex items-center justify-between gap-3">
                         <span class="text-base font-black text-brandDarkBlue" data-i18n="svc18Inst">6 monthly payments of $79</span>
@@ -653,7 +659,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <a href="promote.html" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2 rounded-xl text-sm transition shadow" data-i18n="svcPromoBtn">Promote your work →</a>
             </div>
             <div class="mt-3 bg-slate-50 border border-slate-200 rounded-2xl p-4 flex flex-col sm:flex-row items-center gap-3 hover:border-brandBlue hover:shadow transition">
-                <h3 class="font-black text-brandDarkBlue leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
+                <h3 class="font-black text-brandNavy leading-snug flex items-center gap-2 whitespace-nowrap"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" class="shrink-0"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M2 22h20"/><path d="M9 6h1.5M13.5 6H15M9 10h1.5M13.5 10H15M9 14h1.5M13.5 14H15"/><path d="M10 22v-3h4v3"/></svg><span data-i18n="rentStripTitle">Rent — ElchRent</span></h3>
                 <p class="text-sm text-slate-600 flex-grow" data-i18n="rentStripText">Apartments and rooms in seven European cities — Wien, Praha, Amsterdam, Berlin, München, Bratislava, Budapest. Free to post, straight from landlords and partners.</p>
                 <a href="https://elchrent.com" target="_blank" rel="noopener" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap" data-i18n="rentStripBtn">Visit ElchRent</a>
             </div>
@@ -669,12 +675,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-4">
             <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
                 <span class="block text-4xl" aria-hidden="true">📖</span>
-                <span class="block text-xl font-black text-brandDarkBlue mt-2">Publish a book</span>
+                <span class="block text-xl font-black text-brandNavy mt-2">Publish a book</span>
                 <span class="block text-sm text-slate-600 mt-1">Big icons, one step per screen, every cost before the till.</span>
             </a>
             <a href="publish.html" class="block border-2 border-slate-200 rounded-2xl p-6 hover:border-brandBlue hover:shadow transition text-center">
                 <span class="block text-4xl" aria-hidden="true">🎙️</span>
-                <span class="block text-xl font-black text-brandDarkBlue mt-2">Record &amp; produce</span>
+                <span class="block text-xl font-black text-brandNavy mt-2">Record &amp; produce</span>
                 <span class="block text-sm text-slate-600 mt-1">From an idea or a track to a release listeners can buy.</span>
             </a>
         </div>
@@ -701,7 +707,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <section id="bwWeeklyFlier" class="bg-white border-b-4 border-brandYellow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
             <div class="text-center space-y-1 mb-5">
-                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>This Week's Flier</span></h2>
+                <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandNavy flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>This Week's Flier</span></h2>
                 <p class="text-sm text-slate-500 max-w-2xl mx-auto">The Classics that lead the shelf, new science fiction, and Christmas gift picks for the week ahead — Friday, December 18 to Thursday, December 24, 2026. Standing prices below; enter <span class="bg-brandYellow px-1.5 py-0.5 rounded font-bold text-brandDarkBlue">WINTER20</span> at checkout for 20% off until December 25.</p>
                 <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
             </div>
@@ -711,7 +717,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/bronte-wuthering-heights.jpg" alt="Wuthering Heights (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Wuthering Heights (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Wuthering Heights (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Emily Brontë</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
@@ -724,7 +730,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/bronte-jane-eyre.jpg" alt="Jane Eyre (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Jane Eyre (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Jane Eyre (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Charlotte Brontë</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
@@ -737,7 +743,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/wilde-dorian-gray.jpg" alt="The Picture of Dorian Gray (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Picture of Dorian Gray (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Picture of Dorian Gray (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Oscar Wilde</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
@@ -750,7 +756,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="Frankenstein (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Frankenstein (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Frankenstein (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Mary Shelley</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span>
@@ -763,7 +769,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/sleeper-awakes.jpg" alt="The Sleeper Awakes (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Sleeper Awakes (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Sleeper Awakes (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">H. G. Wells</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
@@ -776,7 +782,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://keplers-catalogue.vercel.app/covers/shelley-frankenstein.jpg" alt="The Gothic Christmas Shelf — Five Great Gothic Novels (Annotated) — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Gothic Christmas Shelf — Five Great Gothic Novels (Annotated)</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Gothic Christmas Shelf — Five Great Gothic Novels (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Dracula + Frankenstein + The Jewel of Seven Stars + The Lair of the White Worm + Uncle Silas — Christmas offer until December 25</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$14.95</span>
@@ -789,7 +795,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">Publish-Ready Package</span></span>
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Publish-Ready Package</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Publish-Ready Package</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Services lead — one book, ready to upload</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$2,195</span>
@@ -802,7 +808,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <span class="flex flex-col items-center justify-center gap-1 bg-brandDarkBlue" style="aspect-ratio:2/3"><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span><span class="text-white font-black text-base px-3 text-center leading-snug">The Author&#x27;s Start — December Bundle</span></span>
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Author&#x27;s Start — December Bundle</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Author&#x27;s Start — December Bundle</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">December Bundle — Author Website + Google Business Profile + Catalogue &amp; Store Audit — until Dec 31, 2026 (regular $1,035)</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$945</span>
@@ -815,7 +821,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://bw-files.vercel.app/art-vol38-17653afa777b498c.jpg" alt="The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Classics Gallery — All Twelve Cover Paintings, Print-Ready Set</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Art — twelve paintings, print-ready</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$10.45</span>
@@ -828,7 +834,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <img src="https://bw-files.vercel.app/gift-cover-288cdcbe03d78474.jpg" alt="Blacksmith &amp; Witches Gift Certificate — CAD $25.45 — cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover">
                 </a>
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
-                    <h3 class="text-xs sm:text-sm font-bold text-brandDarkBlue leading-snug">Blacksmith &amp; Witches Gift Certificate — CAD $25.45</h3>
+                    <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Blacksmith &amp; Witches Gift Certificate — CAD $25.45</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Gifts — delivered by email</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
                         <span class="text-sm sm:text-base font-black text-brandDarkBlue">$25.45</span>
@@ -855,7 +861,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
             <div class="space-y-4">
                 <p class="text-xs sm:text-sm font-black uppercase tracking-widest text-brandDarkBlue">New service — for authors</p>
-                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandDarkBlue">Bring us the manuscript. Leave with printed books.</h2>
+                <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-brandNavy">Bring us the manuscript. Leave with printed books.</h2>
                 <p class="text-base sm:text-lg text-slate-700">Your finished book, printed as real paperbacks here in Ontario. We prepare the files to press standard, one printed proof goes into your hands before the run, and the house coordinates everything from files to delivery — you talk to us, never to a press. The fee is quoted per job, in writing, before anything prints.</p>
                 <div class="pt-1">
                     <a href="services-paperback-printing.html" class="inline-block bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-5 py-2.5 rounded-xl text-sm sm:text-base transition shadow">See paperback printing →</a>
@@ -880,7 +886,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <span class="w-10 h-10 rounded-xl bg-brandYellow text-brandDarkBlue flex items-center justify-center">
                     <i data-lucide="megaphone" class="w-5 h-5"></i>
                 </span>
-                <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue" data-i18n="promoteTitle">Promote your work</h2>
+                <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandNavy" data-i18n="promoteTitle">Promote your work</h2>
                 <a href="promote.html" class="ml-auto shrink-0 text-xs sm:text-sm font-bold text-brandBlue hover:text-brandDarkBlue underline underline-offset-4 decoration-brandYellow decoration-2 transition" data-i18n="promotePageLink">Open the dedicated Promote page &rarr;</a>
             </div>
             <p class="text-sm text-slate-600 max-w-2xl" data-i18n="promoteIntro">
@@ -974,7 +980,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- THE WHOLE HOUSE — PORTAL -->
     <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-10">
         <div class="text-center space-y-1.5 mb-6">
-            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandDarkBlue" data-i18n="portalTitle">The whole house — one door</h2>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-brandNavy" data-i18n="portalTitle">The whole house — one door</h2>
             <p class="text-sm text-slate-500" data-i18n="portalSub">Every Blacksmith &amp; Witches place, linked from here.</p>
         </div>
         <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
@@ -1054,7 +1060,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <div class="flex-1 min-w-0">
                 <div class="flex items-baseline justify-center sm:justify-start gap-2 flex-wrap">
                     <p class="text-[10px] font-bold uppercase tracking-widest text-brandBlue" data-i18n="captureKicker">The Reader List</p>
-                    <h2 class="text-base sm:text-lg font-black tracking-tight text-brandDarkBlue" data-i18n="captureTitle">Read the first chapters free</h2>
+                    <h2 class="text-base sm:text-lg font-black tracking-tight text-brandNavy" data-i18n="captureTitle">Read the first chapters free</h2>
                 </div>
                 <p class="text-xs text-slate-600 mt-0.5" data-i18n="captureText">Taste the annotated Classics in the Reading Room — first chapters free — with Paul of Teraura among the books waiting there. Join the list for book news and new episodes, straight to your inbox.</p>
             </div>
@@ -1101,7 +1107,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <div class="flex items-center justify-between border-b pb-3">
                 <div class="flex items-center space-x-2">
                     <div class="w-7 h-7 rounded bg-brandYellow text-brandDarkBlue font-black flex items-center justify-center text-xs">b&w</div>
-                    <h3 class="font-bold text-brandDarkBlue" data-i18n="authTitle">Creator Magic-Link Sign In</h3>
+                    <h3 class="font-bold text-brandNavy" data-i18n="authTitle">Creator Magic-Link Sign In</h3>
                 </div>
                 <button onclick="closeAuthModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
@@ -1127,7 +1133,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-2xl border border-slate-100 space-y-5 max-h-[90vh] overflow-y-auto custom-scrollbar">
             <div class="flex items-center justify-between border-b pb-4">
                 <div>
-                    <h3 class="text-lg font-bold text-brandDarkBlue" data-i18n="submitTitle">Publish to The Marketplace</h3>
+                    <h3 class="text-lg font-bold text-brandNavy" data-i18n="submitTitle">Publish to The Marketplace</h3>
                     <p class="text-xs text-slate-500" data-i18n-html="submitSubHtml">New submissions enter review as <strong>pending</strong> before going public.</p>
                 </div>
                 <button onclick="closeSubmitModal()" class="text-slate-400 hover:text-slate-600 p-1 rounded-lg">
@@ -5391,7 +5397,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             defs.forEach(d => {
                 const members = products.filter(p => isPublicVisible(p) && (seriesOf(p) || {}).key === d.key).sort(d.sort).slice(0, 12);
                 if (!members.length) return;
-                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
+                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="text-xl sm:text-2xl font-black tracking-tight text-brandNavy group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
             });
             wrap.innerHTML = html;
         }
@@ -5489,12 +5495,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     if (vb != null) return 1;
                     return String(a.title).localeCompare(String(b.title), curLang);
                 });
-                if (members.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandDarkBlue pb-2">${t('moreInSeries')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${members.slice(0, 8).map(miniCardHtml).join('')}</div></div>`;
+                if (members.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandNavy pb-2">${t('moreInSeries')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${members.slice(0, 8).map(miniCardHtml).join('')}</div></div>`;
             }
             const byCreator = products.filter(q => String(q.id) !== String(p.id) && isPublicVisible(q) && q.creator && q.creator === p.creator && (!s || (seriesOf(q) || {}).key !== s.key));
-            if (byCreator.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandDarkBlue pb-2">${t('moreByCreator')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${byCreator.slice(0, 8).map(miniCardHtml).join('')}</div></div>`;
+            if (byCreator.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandNavy pb-2">${t('moreByCreator')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${byCreator.slice(0, 8).map(miniCardHtml).join('')}</div></div>`;
             const related = relatedProducts(p, 8).filter(q => (!s || (seriesOf(q) || {}).key !== s.key) && q.creator !== p.creator);
-            if (related.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandDarkBlue pb-2">${t('moreLikeThis')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${related.map(miniCardHtml).join('')}</div></div>`;
+            if (related.length) rails += `<div class="pt-5"><h4 class="text-sm font-black uppercase tracking-widest text-brandNavy pb-2">${t('moreLikeThis')}</h4><div class="flex gap-3 overflow-x-auto pb-2">${related.map(miniCardHtml).join('')}</div></div>`;
             const standardBarHtml = `                <div class="bg-slate-50 px-5 py-4 mt-6 rounded-xl border border-slate-100 flex flex-wrap items-center justify-between gap-3">
                     <span class="text-xl font-black text-brandDarkBlue">${priceDisplay}</span>
                     <div class="flex flex-wrap items-center gap-2">
@@ -5522,7 +5528,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     ${coverHtml}
                     <div class="space-y-3 min-w-0">
                         <span class="text-xs font-bold uppercase tracking-wider text-brandBlue bg-blue-50 px-2.5 py-1 rounded-lg inline-block">${escHtml(catLabel(p.category))}</span>
-                        <h3 class="text-2xl font-black text-brandDarkBlue leading-tight">${svcIconFor(p.id, 22)}${escHtml(p.title)}</h3>
+                        <h3 class="text-2xl font-black text-brandNavy leading-tight">${svcIconFor(p.id, 22)}${escHtml(p.title)}</h3>
                         <p class="text-sm text-slate-500">${t('byWord')} ${escHtml(p.creator)}</p>
                         ${seriesLine}
                         <p class="text-sm text-slate-600 whitespace-pre-line">${escHtml(p.description || p.excerpt || '')}</p>
@@ -6534,7 +6540,7 @@ ${basketBarHtml}
                             <span class="text-[11px] font-bold uppercase tracking-wider text-brandBlue bg-blue-50 px-2 py-0.5 rounded-lg">${catLabel(p.category)}</span>
                             ${statusBadge}
                         </div>
-                        <h3 class="text-base font-bold text-brandDarkBlue leading-snug cursor-pointer hover:underline line-clamp-2" onclick="openProduct('${p.id}')">${p.title}</h3>
+                        <h3 class="text-base font-bold text-brandNavy leading-snug cursor-pointer hover:underline line-clamp-2" onclick="openProduct('${p.id}')">${p.title}</h3>
                         <p class="text-xs text-slate-500">${t('byWord')} ${p.creator}</p>
                         <div class="mt-auto pt-2 flex items-center justify-between gap-2">
                             <span class="text-lg font-black text-brandDarkBlue">${priceDisplay}</span>
