@@ -108,6 +108,7 @@ html, body { overflow-x: clip; }
   gtag('config', 'G-ZPZT7J2M41');
 </script>
     <script src="bw-i18n.js"></script>
+    <script src="bw-smart-search.js"></script>
 <link rel="stylesheet" href="bw-site-style.css">
 <script>/* Site style — early apply; the panel itself is bw-site-style.js */
 window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
@@ -246,7 +247,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
                     <div class="relative flex-1">
                         <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
-                        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search title, creator..." data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2 sm:py-2.5 text-sm text-slate-800 focus:outline-none">
+                        <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search title, creator — or try 'scary Victorian novel', 'book about Mars'…" data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2 sm:py-2.5 text-sm text-slate-800 focus:outline-none">
                     </div>
                     <select id="searchCatSelect" onchange="bwSearchCatPick(this.value)" class="hidden md:block border-l border-slate-200 bg-slate-50 text-slate-600 text-xs font-semibold px-2 focus:outline-none max-w-[104px] flex-none" aria-label="Category">
                         <option value="all" data-i18n="catAll">All Releases</option>
@@ -5223,6 +5224,22 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                                 "description": "Mark Twain, A Connecticut Yankee in King Arthur's Court (Annotated) — Blacksmith & Witches Classics, Volume 153. Genre: Fiction · Classics / Satire. The complete novel in its forty-four chapters, with the author's Preface, the frame, and the Final P.S. by M.T., exactly as Project Gutenberg eBook #86 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Twain with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
                                 "download_url": "https://buy.stripe.com/fZu28r2gL8Jv1Eef0d3VD1i",
                                 "cover_url": "https://keplers-catalogue.vercel.app/covers/connecticut-yankee.jpg"
+                    },
+                    {
+                                "id": 250,
+                                "title": "The Food of the Gods and How It Came to Earth (Annotated)",
+                                "creator": "H. G. Wells",
+                                "category": "books",
+                                "price": 5.45,
+                                "formats": [
+                                            "EPUB"
+                                ],
+                                "status": "approved",
+                                "badge": "Blacksmith & Witches Classics - Volume 154",
+                                "excerpt": null,
+                                "description": "H. G. Wells, The Food of the Gods and How It Came to Earth (Annotated) — Blacksmith & Witches Classics, Volume 154. Genre: Fiction · Classics / Science Fiction. The complete novel in its three Books and twelve chapters, with their numbered sections and the growth-curve diagrams, exactly as Project Gutenberg eBook #11696 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Wells with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+                                "download_url": "https://buy.stripe.com/fZu4gz4oT5xjgz89FT3VD1j",
+                                "cover_url": "https://keplers-catalogue.vercel.app/covers/food-of-the-gods.jpg"
                     }
         ];
 
@@ -5402,17 +5419,19 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             </button>`;
         }
         // Front-page series rails (Amazon pattern, Nov 23, 2026): cover-led
-        // rows built only from the live catalogue — Teraura, the annotated
-        // Classics, the Hugo kids shelf. A rail with no visible members is
+        // rows built only from the live catalogue. Dec 18, 2026 (Dmitri's
+        // order): the Teraura and Hugo rails came OFF the front page — the
+        // front page leads with the known Classics and directs visitors to
+        // the services; Hugo and Teraura stay in the catalogue, on their
+        // item pages and in the series filter, findable as always. Only
+        // the Classics rail runs here. A rail with no visible members is
         // skipped; clicking its heading filters the catalogue to the series.
         function renderRails() {
             const wrap = document.getElementById('seriesRails');
             if (!wrap) return;
             const byTitle = (a, b) => String(a.title).localeCompare(String(b.title), curLang);
             const defs = [
-                { key: 'teraura', sort: (a, b) => ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)) || byTitle(a, b) },
-                { key: 'classics', sort: (a, b) => (((seriesOf(b) || {}).vol || 0) - ((seriesOf(a) || {}).vol || 0)) || byTitle(a, b) },
-                { key: 'hugo', sort: byTitle }
+                { key: 'classics', sort: (a, b) => (((seriesOf(b) || {}).vol || 0) - ((seriesOf(a) || {}).vol || 0)) || byTitle(a, b) }
             ];
             let html = '';
             defs.forEach(d => {
@@ -6428,6 +6447,16 @@ ${basketBarHtml}
             const empty = document.getElementById('emptyState');
             grid.innerHTML = '';
 
+            /* Smart search (Dec 18, 2026): when bw-smart-search.js is
+               loaded and the shopper typed a query, matching and ranking
+               run through BWSmartSearch — natural phrases, topic
+               expansion and fuzzy names — with the Dec 4 Cyrillic-aware
+               bwQueryHit OR-ed in as a legacy hit so no existing match
+               is ever lost. If the module failed to load, the old
+               bwQueryHit path runs alone, exactly as before. */
+            const smartParsed = (searchQuery.trim() && window.BWSmartSearch)
+                ? window.BWSmartSearch.parseQuery(searchQuery) : null;
+            const smartScores = {};
             const filtered = products.filter(p => {
                 // In My Works mode, show only current user's items (both pending & approved)
                 if (showOnlyMyWorks && currentUser) {
@@ -6442,7 +6471,12 @@ ${basketBarHtml}
                 const matchesCat = currentCategory === 'all' || p.category === currentCategory;
                 const q = searchQuery.trim().toLowerCase();
                 const hay = [p.title, p.creator, p.category, p.description, p.excerpt].filter(Boolean).join(' ').toLowerCase();
-                const matchesSearch = !q || bwQueryHit(q, hay, p.creator, p.title);
+                let matchesSearch = !q || bwQueryHit(q, hay, p.creator, p.title);
+                if (smartParsed) {
+                    const sc = window.BWSmartSearch.score(p, smartParsed, matchesSearch);
+                    smartScores[String(p.id)] = sc;
+                    matchesSearch = sc >= window.BWSmartSearch.threshold;
+                }
                 const matchesWish = !wishlistOnly || isWished(p.id);
                 const matchesSeries = !currentSeries || (seriesOf(p) || {}).key === currentSeries;
                 return matchesCat && matchesSearch && matchesWish && matchesSeries;
@@ -6450,7 +6484,14 @@ ${basketBarHtml}
 
             // Ordering: featured-first by default; the sort control
             // (newest / price / title) replaces it when the shopper picks one.
-            sortFiltered(filtered);
+            // With a smart search active and the default sort standing, the
+            // relevance ranking leads instead — best match first.
+            if (smartParsed && currentSort === 'featured') {
+                filtered.sort((a, b) => ((smartScores[String(b.id)] || 0) - (smartScores[String(a.id)] || 0))
+                    || ((b.featured ? 1 : 0) - (a.featured ? 1 : 0)));
+            } else {
+                sortFiltered(filtered);
+            }
 
             // Pagination (B&N pattern): page slice of the sorted, filtered list.
             const totalPages = Math.max(1, Math.ceil(filtered.length / PRODUCTS_PER_PAGE));
@@ -6469,9 +6510,15 @@ ${basketBarHtml}
                 if (!qNow) { fb.style.display = 'none'; }
                 else {
                     fb.style.display = 'flex';
-                    fbt.textContent = filtered.length === 0
-                        ? t('searchNone')
-                        : t('searchShowing' + pluralForm(filtered.length)).replace('{n}', filtered.length).replace('{q}', qNow);
+                    if (filtered.length === 0) {
+                        /* Graceful empty (Dec 18, 2026): a nonsense query is
+                           a browsing prompt, never an error. */
+                        fbt.textContent = 'No matches for \u201C' + qNow + '\u201D \u2014 try a title, an author, or a phrase like \u201Cgothic horror\u201D or \u201Cbook about Mars\u201D, or clear the search to keep browsing.';
+                    } else {
+                        fbt.textContent = t('searchShowing' + pluralForm(filtered.length)).replace('{n}', filtered.length).replace('{q}', qNow);
+                        const understood = smartParsed ? window.BWSmartSearch.describe(smartParsed) : '';
+                        if (understood) fbt.textContent += ' \u00B7 Smart search: ' + understood;
+                    }
                 }
             }
             const liveCount = products.filter(p => p.status === 'approved' || !p.status).length;
