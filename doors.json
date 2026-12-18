@@ -6776,6 +6776,31 @@
   ]
  },
  {
+  "id": 251,
+  "slug": "thuvia-maid-of-mars-annotated",
+  "title": "Thuvia, Maid of Mars (Annotated)",
+  "creator": "Edgar Rice Burroughs",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 155",
+  "cover": "https://keplers-catalogue.vercel.app/covers/thuvia-maid-of-mars.jpg",
+  "description": "Edgar Rice Burroughs, Thuvia, Maid of Mars (Annotated) — Blacksmith & Witches Classics, Volume 155. Genre: Fiction · Classics / Science Fiction. The complete novel in its fourteen chapters, with the author's own Glossary of Names and Terms, exactly as Project Gutenberg eBook #72 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Burroughs with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B6aEXcVpf7T0Aa9FT3VD1k"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
