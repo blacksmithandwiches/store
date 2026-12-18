@@ -63,7 +63,8 @@
 html, body { overflow-x: clip; }
 @media (max-width: 767px) {
   header .max-w-7xl { flex-wrap: wrap; height: auto; min-height: 4rem; padding-top: 8px; padding-bottom: 8px; }
-  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #005BBB; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
+  /* Dec 18, 2026 (Dmitri's order): the departments drawer is the banner's nav row on phones — its background follows the banner to dark navy #0A2458. */
+  .bw-topnav { position: fixed; top: 0; left: 0; z-index: 70; width: min(258px, 76vw); height: 100vh; height: 100dvh; background: #0A2458; border-right: 1px solid rgba(255,255,255,.14); box-shadow: 2px 0 14px rgba(0,0,0,.25); padding: 22px 16px; box-sizing: border-box; flex-direction: column; align-items: flex-start; gap: 14px; overflow-y: auto; transform: translateX(-110%); transition: transform .25s ease; font-size: 14px; }
   .bw-topnav * { max-width: 100%; box-sizing: border-box; }
   .bw-topnav img, .bw-topnav svg { flex: none; }
   .bw-topnav > a { width: 100%; }
@@ -234,7 +235,14 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          door they carried stands in the band, the departments row or the
          apps grid. NO flags — the language door is the gear. All ids and
          handlers of the moved pieces (auth, wishlist, search) are unchanged. -->
-    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+        <!-- Dec 18, 2026 (Dmitri's order): the top banner itself — this header
+         band carrying the BLACKSMITH & WITCHES wordmark and the departments
+         row — changes from light blue #005BBB (bg-brandDarkBlue) to the dark
+         navy #0A2458 (bg-brandNavy), the same shade as the cart/category
+         headings. The mobile departments drawer (.bw-topnav, above) follows.
+         White wordmark and navigation text unchanged; no other #005BBB
+         use on the page is touched. -->
+    <header class="bg-brandNavy text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
