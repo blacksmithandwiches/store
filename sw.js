@@ -41,7 +41,13 @@
    copy of them indefinitely, and a stale copy of the buying path is
    the one failure the store must never have. The bump also drops
    every v13 cache on activate, as usual. */
-const CACHE = 'bw-shell-v14';
+/* v15 (Dec 18, 2026): the smart store search landed — bw-smart-search.js
+   (natural-language / topic / fuzzy matching on the catalogue's own data)
+   joined the shell, and bw-i18n.js gained the smart-search placeholder
+   wording. bw-smart-search.js is NETWORK-FIRST below with the cart
+   machinery, so a future search update can never be stranded in a
+   returning visitor's cache. */
+const CACHE = 'bw-shell-v15';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
@@ -71,7 +77,7 @@ self.addEventListener('fetch', (event) => {
      (v14): a stale copy of any of these breaks buying, which is the
      one thing the store must never do. The cache answers only when
      the network itself is down. */
-  if (/\/(basket\.js|basket\.html|doors\.json|search-catalogue\.json)$/.test(url.pathname)) {
+  if (/\/(basket\.js|basket\.html|doors\.json|search-catalogue\.json|bw-smart-search\.js)$/.test(url.pathname)) {
     event.respondWith(
       fetch(event.request)
         .then((res) => {

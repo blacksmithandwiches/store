@@ -129,6 +129,7 @@ a{color:inherit;text-decoration:none}
 </script>
     <script>window.BW_DOC_TITLE_KEY = 'srchDocTitle';</script>
     <script src="bw-i18n.js"></script>
+    <script src="bw-smart-search.js"></script>
 <link rel="stylesheet" href="bw-site-style.css">
 <script>/* Site style — early apply; the panel itself is bw-site-style.js */
 window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
@@ -264,7 +265,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
       <span class="bw-eyebrow" data-i18n="srchEyebrow">Blacksmith &amp; Witches — the Store</span>
       <h1 data-i18n="srchTitle">Search Books, Classics &amp; Editions</h1>
       <form id="bwSearchForm" class="bw-search-box" role="search">
-        <input id="bwSearchInput" name="q" type="search" class="bw-search-input" data-i18n-ph="srchPh" placeholder="Type a title, an author, or part of a word (chekh, terau, tao)..." autocomplete="off" autofocus />
+        <input id="bwSearchInput" name="q" type="search" class="bw-search-input" data-i18n-ph="srchPh" placeholder="Try a title, an author — or a phrase like 'scary Victorian novel' or 'book about Mars'…" autocomplete="off" autofocus />
         <button type="button" id="bwClearBtn" class="bw-btn bw-btn-yellow" style="display:none;" data-i18n="srchClear">Clear</button>
         <button type="submit" class="bw-btn bw-btn-blue" data-i18n="srchGo">Search</button>
       </form>
@@ -272,6 +273,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <span class="bw-chips-label" data-i18n="srchQuick">Quick search:</span>
         <button type="button" class="bw-chip" data-q="Teraura">Teraura</button>
         <button type="button" class="bw-chip" data-q="Chekhov">Chekhov</button>
+        <button type="button" class="bw-chip" data-q="scary Victorian novel">scary Victorian novel</button>
+        <button type="button" class="bw-chip" data-q="book about Mars">book about Mars</button>
         <button type="button" class="bw-chip" data-q="Meditations">Meditations</button>
         <button type="button" class="bw-chip" data-q="Tao Te Ching">Tao Te Ching</button>
         <button type="button" class="bw-chip" data-q="Dostoevsky">Dostoevsky</button>
@@ -677,14 +680,32 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     var tokens = normalize(rawQuery).split(' ').filter(Boolean);
     clearBtn.style.display = rawQuery.trim() ? 'inline-block' : 'none';
     syncUrl(rawQuery.trim());
-    var matches = !tokens.length ? CATALOGUE : CATALOGUE.filter(function (item) {
-      var hay = haystack(item), hayF = bwFoldLat(hay);
-      return tokens.every(function (t) { return bwTokenHit(t, hay, hayF); });
-    });
+    var matches;
+    var understood = '';
+    if (!tokens.length) {
+      matches = CATALOGUE;
+    } else if (window.BWSmartSearch) {
+      /* Smart search (Dec 18, 2026): ranked natural-language matching —
+         topic expansion, fuzzy names, "like <author>" — with this page's
+         Dec 4 token matcher OR-ed in as a legacy hit per item, so no
+         Cyrillic or partial-word match is ever lost. */
+      var smart = window.BWSmartSearch.search(CATALOGUE, rawQuery, function (item) {
+        var hay = haystack(item), hayF = bwFoldLat(hay);
+        var toks = normalize(rawQuery).split(' ').filter(Boolean);
+        return toks.every(function (tk) { return bwTokenHit(tk, hay, hayF); });
+      });
+      matches = smart.results.map(function (r) { return r.item; });
+      understood = window.BWSmartSearch.describe(smart.parsed);
+    } else {
+      matches = CATALOGUE.filter(function (item) {
+        var hay = haystack(item), hayF = bwFoldLat(hay);
+        return tokens.every(function (tk) { return bwTokenHit(tk, hay, hayF); });
+      });
+    }
     if (!tokens.length) {
       statusText.innerHTML = t('srchShowingAll').replace('{n}', '<strong>' + matches.length + '</strong>');
     } else {
-      statusText.innerHTML = (matches.length === 1 ? t('srchFoundOne') : t('srchFound')).replace('{n}', '<strong>' + matches.length + '</strong>') + ' &ldquo;<strong>' + escapeHtml(rawQuery.trim()) + '</strong>&rdquo;';
+      statusText.innerHTML = (matches.length === 1 ? t('srchFoundOne') : t('srchFound')).replace('{n}', '<strong>' + matches.length + '</strong>') + ' &ldquo;<strong>' + escapeHtml(rawQuery.trim()) + '</strong>&rdquo;' + (understood ? ' &middot; Smart search: <strong>' + escapeHtml(understood) + '</strong>' : '');
     }
     if (!matches.length) {
       grid.innerHTML = '<div class="bw-empty" style="grid-column:1/-1;"><h2>' + t('srchEmptyTitle') + ' &ldquo;' + escapeHtml(rawQuery.trim()) + '&rdquo;</h2><p>' + t('srchEmptyText') + ' <strong>Teraura</strong>, <strong>Chekhov</strong>, <strong>Meditations</strong>, <strong>Tao</strong>.</p><button type="button" id="bwResetEmpty" class="bw-btn bw-btn-blue">' + t('srchShowAll') + '</button></div>';
