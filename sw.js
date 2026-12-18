@@ -47,7 +47,20 @@
    wording. bw-smart-search.js is NETWORK-FIRST below with the cart
    machinery, so a future search update can never be stranded in a
    returning visitor's cache. */
-const CACHE = 'bw-shell-v15';
+/* v16 (Dec 18, 2026): stale-page repair on Dmitri's direct order.
+   The front page's headings were recoloured (light blue #005BBB ->
+   dark navy #0A2458, the basket/category treatment) and the served
+   index.html carried the change, yet Dmitri's browser kept rendering
+   the old light-blue headings through many refreshes. Navigations
+   were already network-first (and had been since long before v15),
+   so the stale layer is the cache-first subresource cache, which a
+   returning browser holds indefinitely until the CACHE version
+   moves. This bump makes the new worker purge every v15-and-older
+   cache on activate, so the fresh page and fresh subresources are
+   fetched. Fetch strategy is unchanged: navigations network-first
+   (cache only as the offline fallback), cart machinery and
+   bw-smart-search.js network-first, other subresources cache-first. */
+const CACHE = 'bw-shell-v16';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
