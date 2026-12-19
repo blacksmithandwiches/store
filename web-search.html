@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search — Blacksmith &amp; Witches</title>
+<meta name="description" content="Search the Blacksmith & Witches web index — our books, films, publishing shelves and the book sites we crawl — with our own search engine. Ask a full question and AI Mode answers from those same sources.">
+<style>
+  :root{
+    --blue:#005BBB; --blue-dark:#004794; --navy:#0A2458; --yellow:#FFD500; --yellow-dark:#E6BF00;
+    --ink:#111827; --muted:#4b5563; --panel:#eef4fb; --line:#e5e7eb; --card:#ffffff;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+  a{color:var(--blue)}
+  .bw-topbar{background:var(--blue);color:#fff;position:sticky;top:0;z-index:50}
+  .bw-topbar-in{max-width:1080px;margin:0 auto;padding:10px 16px;min-height:56px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .bw-brand{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font-weight:900;font-size:15px}
+  .bw-badge{background:var(--yellow);color:var(--ink);font-weight:900;font-size:12px;padding:4px 8px;border-radius:6px}
+  .bw-nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap;font-size:14px}
+  .bw-nav a{color:#fff;text-decoration:none;font-weight:600}
+  .bw-nav a:hover{color:var(--yellow)}
+  main{max-width:1080px;margin:0 auto;padding:28px 16px 48px}
+  h1{font-size:32px;line-height:1.15;margin:6px 0 8px;font-weight:900;letter-spacing:-.02em;color:var(--navy)}
+  .sub{color:var(--muted);font-size:17px;margin:0 0 22px;max-width:660px}
+  .searchbar{display:flex;gap:10px;flex-wrap:wrap}
+  .searchbar input{flex:1 1 320px;font:inherit;font-size:18px;padding:13px 16px;border:2px solid var(--blue);border-radius:12px;outline:none}
+  .searchbar input:focus{border-color:var(--blue-dark);box-shadow:0 0 0 3px #DBEAFE}
+  .btn{font:inherit;font-weight:700;font-size:17px;padding:13px 22px;border-radius:12px;border:2px solid transparent;cursor:pointer}
+  .btn-search{background:var(--yellow);color:var(--ink);border-color:var(--yellow-dark)}
+  .btn-search:hover{background:var(--yellow-dark)}
+  .btn-ask{background:var(--blue);color:#fff}
+  .btn-ask:hover{background:var(--blue-dark)}
+  .hint{color:var(--muted);font-size:14px;margin-top:10px}
+  .chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0 2px}
+  .chips-label{font-size:13.5px;color:#6b7280;font-weight:600}
+  .chip{border:1px solid #d1d5db;background:#fff;border-radius:999px;padding:6px 13px;font:inherit;font-size:13.5px;cursor:pointer;color:var(--ink)}
+  .chip:hover{border-color:var(--blue)}
+  .chip-ai{background:var(--blue);color:#fff;border-color:var(--blue);font-weight:700}
+  .status{color:var(--muted);margin:22px 0 0;min-height:20px}
+  section.results{margin-top:30px}
+  section.results h2{font-size:20px;margin:0 0 4px;font-weight:800;color:var(--navy)}
+  section.results .secsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+  .answer-card{background:var(--panel);border:1px solid #DBEAFE;border-left:5px solid var(--blue);border-radius:12px;padding:16px 18px;font-size:17px;line-height:1.5}
+  .answer-card .a-label{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:6px}
+  .web-list{display:flex;flex-direction:column;gap:20px}
+  .web-item h3{margin:0 0 2px;font-size:19px;font-weight:700}
+  .web-item h3 a{text-decoration:none}
+  .web-item h3 a:hover{text-decoration:underline}
+  .web-item .url{color:#3f7a3f;font-size:13px;margin:0 0 3px;word-break:break-all}
+  .web-item .snip{color:#374151;font-size:15px;line-height:1.5;margin:0;max-width:720px}
+  .pager{display:flex;gap:2px;flex-wrap:wrap;align-items:center;margin:16px 0 2px;font-size:15px}
+  .pager button{background:none;border:0;color:#005BBB;cursor:pointer;font:inherit;padding:4px 9px;text-decoration:underline}
+  .pager button.cur{color:var(--ink);font-weight:800;text-decoration:none;cursor:default}
+  .pager button.prevnext{text-decoration:none;font-weight:700}
+  .pager span{padding:4px 2px;color:#6b7280}
+  footer{border-top:1px solid var(--line);background:#fff}
+  .foot-in{max-width:1080px;margin:0 auto;padding:20px 16px 30px;color:var(--muted);font-size:14px}
+  .foot-in .footer-brand{color:var(--ink);font-size:17px;margin:0 0 6px}
+  @media (max-width:560px){ h1{font-size:26px} .btn{flex:1 1 auto} }
+</style>
+</head>
+<body>
+<header class="bw-topbar">
+  <div class="bw-topbar-in">
+    <a class="bw-brand" href="https://blacksmithandwitches.com/"><span class="bw-badge">B&amp;W</span> Blacksmith &amp; Witches</a>
+    <nav class="bw-nav">
+      <a href="https://blacksmithandwitches.com/">Store</a>
+      <a href="https://blacksmithandwitches.com/search.html">Search the Store</a>
+      <a href="https://home.blacksmithandwitches.com/reading-room.html">Reading Room</a>
+      <a href="https://elchrent.com/">ElchRent</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h1>Search the house web.</h1>
+  <p class="sub">Pages from our own web index: our books, films and publishing shelves, and the book sites we crawl — Project Gutenberg, Standard Ebooks, Open Library. Ask a full question and AI Mode writes the answer from those same sources, nothing invented. Queries are answered and forgotten — no tracking, no profiles.</p>
+
+  <form class="searchbar" id="searchForm" autocomplete="off">
+    <input id="q" type="search" name="q" placeholder="Try: Dracula audiobook — or: annotated classics" aria-label="Search">
+    <button class="btn btn-search" type="submit">Search</button>
+    <button class="btn btn-ask" type="button" id="askBtn">AI Mode</button>
+  </form>
+  <p class="hint">Search finds pages. AI Mode answers in plain words, from the same results.</p>
+  <div class="chips"><span class="chips-label">Try:</span>
+    <button type="button" class="chip" data-q="Dracula audiobook">Dracula audiobook</button>
+    <button type="button" class="chip" data-q="philosophy">philosophy</button>
+    <button type="button" class="chip" data-q="Paul of Teraura">Paul of Teraura</button>
+    <button type="button" class="chip chip-ai" data-ask="What can I read for free in the Reading Room?">AI Mode: free books in the Reading Room</button>
+  </div>
+
+  <p class="status" id="status" role="status"></p>
+
+  <section class="results" id="answerSec" hidden>
+    <div class="answer-card">
+      <div class="a-label">Answer</div>
+      <div id="answerText"></div>
+    </div>
+  </section>
+
+  <section class="results" id="webSec" hidden>
+    <h2>From the web index</h2>
+    <p class="secsub">Pages our own crawler gathered and indexed — our properties, books and publishing shelves, and the book sites we crawl.</p>
+    <p class="hint" id="hintLine" hidden></p>
+    <div class="web-list" id="webList"></div>
+    <div class="pager" id="webPager"></div>
+  </section>
+</main>
+
+<footer>
+  <div class="foot-in">
+    <p class="footer-brand"><strong>Blacksmith &amp; Witches</strong></p>
+    <p>House Search — one search across our books, films and publishing shelves, run by our own engine. Looking for a place to stay instead? That search lives on <a href="https://elchrent.com/search">ElchRent</a>.</p>
+  </div>
+</footer>
+
+<script>
+"use strict";
+// =====================================================================
+// Engine endpoint — the house web search engine (crawler + index),
+// the same API the search door used on ElchRent until Dec 19, 2026.
+// It answers this origin under its CORS suffix rule
+// (blacksmithandwitches.com), so the house search now runs at home.
+// =====================================================================
+const WEB_SEARCH_API = "https://bw-web-search.pages.dev";
+// =====================================================================
+
+const form    = document.getElementById("searchForm");
+const input   = document.getElementById("q");
+const askBtn  = document.getElementById("askBtn");
+const status  = document.getElementById("status");
+const answerSec = document.getElementById("answerSec");
+const answerText = document.getElementById("answerText");
+const webSec  = document.getElementById("webSec");
+const webList = document.getElementById("webList");
+const hintLine = document.getElementById("hintLine");
+const webPager = document.getElementById("webPager");
+
+function esc(s){
+  return String(s == null ? "" : s)
+    .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+}
+
+async function getJSON(base, path){
+  const res = await fetch(base + path, { headers: { "Accept": "application/json" } });
+  if (!res.ok) throw new Error("HTTP " + res.status);
+  return res.json();
+}
+
+// Google-style paging (Dec 8, 2026, Dmitri): ten results at a time,
+// numbered pages at the bottom of the block, through the fetched best 30.
+const PAGE = 10;
+let curQ = "", webAll = [], webPage = 1;
+function pageList(totalPages, cur){
+  const out = [];
+  for (let p = 1; p <= totalPages; p++) {
+    if (p === 1 || p === totalPages || Math.abs(p - cur) <= 2) out.push(p);
+    else if (out[out.length - 1] !== "…") out.push("…");
+  }
+  return out;
+}
+function drawPager(el, totalPages, cur, go){
+  el.innerHTML = "";
+  if (totalPages <= 1) return;
+  const mk = function(label, page, cls){
+    const b = document.createElement("button");
+    b.type = "button"; b.textContent = label; if (cls) b.className = cls;
+    if (page === cur){ b.classList.add("cur"); b.disabled = true; }
+    else b.addEventListener("click", function(){ go(page); });
+    el.appendChild(b);
+  };
+  if (cur > 1) mk("‹ Prev", cur - 1, "prevnext");
+  for (const p of pageList(totalPages, cur)){
+    if (p === "…"){ const sp = document.createElement("span"); sp.textContent = "…"; el.appendChild(sp); }
+    else mk(String(p), p, "");
+  }
+  if (cur < totalPages) mk("Next ›", cur + 1, "prevnext");
+}
+function renderWebPage(){
+  renderWeb(webAll.slice((webPage - 1) * PAGE, webPage * PAGE));
+  drawPager(webPager, Math.ceil(webAll.length / PAGE), webPage, function(p){
+    webPage = p; renderWebPage();
+    webSec.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+}
+
+function renderWeb(results){
+  if (!results || !results.length){ webSec.hidden = true; webList.innerHTML = ""; return; }
+  webList.innerHTML = results.map(function(r){
+    return '<div class="web-item">'
+      + '<h3><a href="' + esc(r.url) + '">' + esc(r.title) + '</a></h3>'
+      + '<p class="url">' + esc(r.url) + '</p>'
+      + '<p class="snip">' + esc(r.snippet) + '</p>'
+      + '</div>';
+  }).join("");
+  webSec.hidden = false;
+}
+
+function setAnswer(text){
+  if (!text){ answerSec.hidden = true; answerText.textContent = ""; return; }
+  answerText.textContent = text;
+  answerSec.hidden = false;
+}
+
+function setQueryInUrl(q, mode){
+  try {
+    const u = new URL(location.href);
+    u.searchParams.set("q", q);
+    if (mode) u.searchParams.set("mode", mode); else u.searchParams.delete("mode");
+    history.replaceState(null, "", u);
+  } catch (e) { /* file:// preview etc. */ }
+}
+
+async function doSearch(q){
+  status.textContent = "Searching…";
+  setAnswer(null);
+  curQ = q; webPage = 1; webAll = [];
+  webPager.innerHTML = "";
+  hintLine.hidden = true; hintLine.innerHTML = "";
+  const enc = encodeURIComponent(q);
+  try {
+    const data = await getJSON(WEB_SEARCH_API, "/search?q=" + enc + "&limit=30");
+    webAll = data.results || [];
+    const hint = data.hint;
+    if (hint) {
+      hintLine.innerHTML = 'Hint: <a href="?q=' + encodeURIComponent(hint) + '">' + esc(hint) + '</a> — showing matches for it.';
+      hintLine.hidden = false;
+    }
+    renderWebPage();
+    status.textContent = webAll.length ? "" :
+      "Nothing found for “" + q + "” — try a book title, an author, or a topic.";
+  } catch (e) {
+    status.textContent = "The search engine did not answer just now — please try again in a moment.";
+  }
+}
+
+async function doAsk(q){
+  hintLine.hidden = true; hintLine.innerHTML = "";
+  status.textContent = "Reading the sources and writing the answer…";
+  try {
+    const data = await getJSON(WEB_SEARCH_API, "/ask?q=" + encodeURIComponent(q));
+    webAll = data.results || [];
+    webPage = 1;
+    renderWebPage();
+    if (data.answer) {
+      setAnswer(data.answer);
+      status.textContent = "";
+    } else {
+      setAnswer(null);
+      status.textContent = "No written answer this time — the sources themselves are below.";
+    }
+  } catch (e) {
+    // the answer layer is down: fall back to the plain search
+    setAnswer(null);
+    await doSearch(q);
+  }
+}
+
+document.querySelectorAll(".chip").forEach(function(ch){
+  ch.addEventListener("click", function(){
+    if (ch.dataset.ask){ input.value = ch.dataset.ask; setQueryInUrl(ch.dataset.ask, "ai"); doAsk(ch.dataset.ask); }
+    else { input.value = ch.dataset.q; setQueryInUrl(ch.dataset.q); doSearch(ch.dataset.q); }
+  });
+});
+
+form.addEventListener("submit", function(ev){
+  ev.preventDefault();
+  const q = input.value.trim();
+  if (q.length < 2) return;
+  setQueryInUrl(q);
+  doSearch(q);
+});
+askBtn.addEventListener("click", function(){
+  const q = input.value.trim();
+  if (q.length < 2) return;
+  setQueryInUrl(q, "ai");
+  doAsk(q);
+});
+
+// shareable door: /search?q=... runs at once; &mode=ai asks
+(function(){
+  const params = new URLSearchParams(location.search);
+  const q = params.get("q");
+  if (q && q.trim().length >= 2) { input.value = q; if (params.get("mode") === "ai") { doAsk(q.trim()); } else { doSearch(q.trim()); } }
+})();
+</script>
+</body>
+</html>

@@ -88,6 +88,10 @@
   {
    "source": "/shelf",
    "destination": "/shelf.html"
+  },
+  {
+   "source": "/search",
+   "destination": "/web-search.html"
   }
  ]
 }
