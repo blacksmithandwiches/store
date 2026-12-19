@@ -6801,6 +6801,31 @@
   ]
  },
  {
+  "id": 252,
+  "slug": "the-metal-monster-annotated",
+  "title": "The Metal Monster (Annotated)",
+  "creator": "A. Merritt",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 156",
+  "cover": "https://keplers-catalogue.vercel.app/covers/metal-monster.jpg",
+  "description": "Abraham Merritt, The Metal Monster (Annotated) — Blacksmith & Witches Classics, Volume 156. Genre: Fiction · Classics / Science Fiction. The complete novel — the Prologue and all thirty-one chapters — exactly as Project Gutenberg eBook #3479 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapter groups, a short life of Merritt with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq7sL2gLcZL5Uug4h3VD1l"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
