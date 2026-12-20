@@ -7176,6 +7176,81 @@
   ]
  },
  {
+  "id": 267,
+  "slug": "meno-annotated",
+  "title": "Meno (Annotated)",
+  "creator": "Plato",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 171",
+  "cover": "https://keplers-catalogue.vercel.app/covers/plato-meno.jpg",
+  "description": "Plato's Meno complete in Benjamin Jowett's translation — Jowett's Introduction and the dialogue entire, 567 speeches (22,169 words of text), as carried by Project Gutenberg eBook #1643, verified in-file. Can virtue be taught? By way of the definitions Meno cannot give, the torpedo fish, the paradox of enquiry and a slave boy questioned over a drawing in the dust, Socrates reaches recollection, the immortality of the soul, and knowledge as true opinion tied down. With an original introduction (840 words), a note on the texts, six editor's notes, a life of Plato with a chronology, and a reading guide — 3,511 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — Socrates drawing the square in the sand for the slave boy, Meno watching. Blacksmith & Witches Classics, Volume 171. Delivered as an EPUB file (912,370 bytes, sha256 d6d02f4533288d8f5ec54ab473042070b5f44afcc1fb931773ebc96e42329858) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oUcN5bRl4tf96GaJX3VD1R"
+   }
+  ]
+ },
+ {
+  "id": 268,
+  "slug": "autobiography-annotated",
+  "title": "Autobiography (Annotated)",
+  "creator": "John Stuart Mill",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 172",
+  "cover": "https://keplers-catalogue.vercel.app/covers/mill-autobiography.jpg",
+  "description": "John Stuart Mill's Autobiography (1873) complete — the seven chapters and the book's own closing Notes entire (75,186 words of text), as carried by Project Gutenberg eBook #10378, verified in-file. Greek at three, logic at twelve: the record of the most famous education of the century, the crisis of 1826, the recovery through Wordsworth, Harriet Taylor, On Liberty and Parliament. With an original introduction (952 words), a note on the texts, seven editor's notes, a life of Mill with a chronology, and a reading guide — 3,869 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — the young Mill at his study window, the book of poetry on his knee. Blacksmith & Witches Classics, Volume 172. Delivered as an EPUB file (1,071,755 bytes, sha256 c2d62e9fecc6e0525b8a3aa3ad3f63d975619938c47c9517f1277c6391d833e5) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJefZh08De3PaaKbO13VD1S"
+   }
+  ]
+ },
+ {
+  "id": 269,
+  "slug": "protagoras-annotated",
+  "title": "Protagoras (Annotated)",
+  "creator": "Plato",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 173",
+  "cover": "https://keplers-catalogue.vercel.app/covers/plato-protagoras.jpg",
+  "description": "Plato's Protagoras complete in Benjamin Jowett's translation — Jowett's Introduction and the dialogue entire (27,949 words of text), as carried by Project Gutenberg eBook #1591, verified in-file. Before dawn Hippocrates begs an introduction to the great sophist; at Callias's house Socrates asks what Protagoras will make of him, and the answer — the myth of Prometheus and Epimetheus, the Great Speech on how a city teaches virtue — is cross-examined on the unity of virtue, a poem of Simonides, pleasure and the art of measurement, until the argument turns and laughs at both its speakers. With an original introduction (940 words), a note on the texts, seven editor's notes, a life of Plato with a chronology, and a reading guide — 3,951 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — Socrates in a white himation questioning the tall, richly dressed Protagoras in the portico of Callias's house, Hippocrates and the listeners around them. Blacksmith & Witches Classics, Volume 173. Delivered as an EPUB file (858,056 bytes, sha256 d38260e311ccf62c32d82caad5274d06c55df687dbf953fc6b94ec34f320b704) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x29AT5sX9Nz0Aaf0d3VD1T"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
