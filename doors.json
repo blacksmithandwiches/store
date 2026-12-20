@@ -7251,6 +7251,31 @@
   ]
  },
  {
+  "id": 270,
+  "slug": "cratylus-annotated",
+  "title": "Cratylus (Annotated)",
+  "creator": "Plato",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 174",
+  "cover": "https://keplers-catalogue.vercel.app/covers/plato-cratylus.jpg",
+  "description": "Plato's Cratylus complete in Benjamin Jowett's translation — Jowett's Introduction and the dialogue entire (52,796 words of text), as carried by Project Gutenberg eBook #1616, verified in-file. Hermogenes says a name is whatever we agree to call a thing; Cratylus says a name is right by nature or it is not a name at all; Socrates, called in to judge, builds the first philosophy of language — the name as an instrument of teaching and of distinguishing natures, the name-giver as a lawgiver directed by the dialectician — and then reads the natures of heroes, gods and virtues out of their names, until the names themselves begin to preach the flux of Heracleitus and the argument turns: learn of things through themselves, not through their names. With an original introduction (871 words), a note on the texts, seven editor's notes, a life of Plato with a chronology, and a reading guide — 4,170 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — Socrates seated on a marble bench under a plane tree in an Athenian courtyard, in conversation with Hermogenes, who clasps a scroll, and Cratylus, one finger raised. Blacksmith & Witches Classics, Volume 174. Delivered as an EPUB file (1,102,506 bytes, sha256 d4668186a68353eb5d1ba8b159747d23367730f22f74c3c72ecd905d2dbc65c0) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZuaEX4oT9Nz2IiaJX3VD1U"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
