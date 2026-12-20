@@ -267,11 +267,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/5kQ3cvdZtgbX4Qq4lz3VC3C"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/00wbJ1bRl9NzbeO19n3VD1z"
    }
   ]
@@ -304,11 +299,6 @@
     "kind": "lulu",
     "label": "Paperback on Lulu",
     "url": "https://www.lulu.com/shop/laozi-and-dima-grossman-and-james-legge/tao-te-ching-annotated/paperback/product-w46r94m.html"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
-    "url": "https://buy.stripe.com/eVq28r6x17Fr4Qq19n3VC3D"
    },
    {
     "kind": "stripe",
@@ -1474,11 +1464,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/00wdR9bRl3pber04lz3VC42"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/8x2eVdf3xbVH5Uuf0d3VD1B"
    }
   ]
@@ -2187,11 +2172,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/8x2fZhbRl0cZ1Ee05j3VC3b"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/28EdR9dZtbVHciS2dr3VD1r"
    }
   ]
@@ -2217,11 +2197,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/eVqbJ17B59Nzgz86tH3VC3c"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/aFaeVd7B57Fr3Mm05j3VD1s"
    }
   ]
@@ -2244,11 +2219,6 @@
   "excerpt": "Bram Stoker's Dracula — the 1897 novel of papers, annotated by Dima Grossman.",
   "basket_eligible": true,
   "doors": [
-   {
-    "kind": "stripe",
-    "label": "Buy here",
-    "url": "https://buy.stripe.com/fZu28rf3x4tf82C6tH3VC3d"
-   },
    {
     "kind": "stripe",
     "label": "Buy here",
@@ -2627,11 +2597,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/9B69ATbRl7Frfv4dW93VC3l"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/9B6bJ14oTaRDciS2dr3VD1u"
    }
   ]
@@ -2732,11 +2697,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/aFa6oH08D2l7aaK2dr3VC3n"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/cNifZh6x13pb2IicS53VD1v"
    }
   ]
@@ -2759,11 +2719,6 @@
   "excerpt": null,
   "basket_eligible": true,
   "doors": [
-   {
-    "kind": "stripe",
-    "label": "Buy here",
-    "url": "https://buy.stripe.com/dRm14n08D0cZaaK8BP3VC3o"
-   },
    {
     "kind": "stripe",
     "label": "Buy here",
@@ -2864,11 +2819,6 @@
   "excerpt": null,
   "basket_eligible": true,
   "doors": [
-   {
-    "kind": "stripe",
-    "label": "Ebook — Blacksmith & Witches Store",
-    "url": "https://buy.stripe.com/aFadR9g7B3pbdmW19n3VC0q"
-   },
    {
     "kind": "stripe",
     "label": "Buy here",
@@ -3502,11 +3452,6 @@
    },
    {
     "kind": "stripe",
-    "label": "Buy the ebook in the Store",
-    "url": "https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h"
-   },
-   {
-    "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/9B600j1cHcZL0AacS53VD1C"
    }
@@ -3535,11 +3480,6 @@
     "kind": "amazon",
     "label": "Buy the paperback on Amazon",
     "url": "https://www.amazon.com/dp/B0HSSC1NKF"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy the ebook in the Store",
-    "url": "https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i"
    },
    {
     "kind": "stripe",
@@ -3946,11 +3886,6 @@
     "kind": "amazon",
     "label": "Buy the paperback on Amazon",
     "url": "https://www.amazon.com/dp/B0HT8ZTCVN"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy the ebook in the Store",
-    "url": "https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D"
    },
    {
     "kind": "stripe",
@@ -4404,11 +4339,6 @@
   "doors": [
    {
     "kind": "stripe",
-    "label": "Ebook — Blacksmith & Witches Store",
-    "url": "https://buy.stripe.com/28E6oHaNhe3P0Aa3hv3VC2C"
-   },
-   {
-    "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/3cI14ndZtf7TaaK19n3VD1F"
    }
@@ -4763,11 +4693,6 @@
   "excerpt": null,
   "basket_eligible": true,
   "doors": [
-   {
-    "kind": "stripe",
-    "label": "Buy here",
-    "url": "https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34"
-   },
    {
     "kind": "stripe",
     "label": "Buy here",
@@ -6021,11 +5946,6 @@
    {
     "kind": "stripe",
     "label": "Buy here",
-    "url": "https://buy.stripe.com/8x2aEX6x12l7ciS19n3VD0M"
-   },
-   {
-    "kind": "stripe",
-    "label": "Buy here",
     "url": "https://buy.stripe.com/3cIaEX7B56Bn96G8BP3VD1H"
    }
   ]
@@ -6373,11 +6293,6 @@
   "excerpt": null,
   "basket_eligible": true,
   "doors": [
-   {
-    "kind": "stripe",
-    "label": "Buy here",
-    "url": "https://buy.stripe.com/8x2eVddZtf7T82C5pD3VD10"
-   },
    {
     "kind": "stripe",
     "label": "Buy here",
