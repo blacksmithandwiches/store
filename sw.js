@@ -60,7 +60,7 @@
    fetched. Fetch strategy is unchanged: navigations network-first
    (cache only as the offline fallback), cart machinery and
    bw-smart-search.js network-first, other subresources cache-first. */
-const CACHE = 'bw-shell-v16';
+const CACHE = 'bw-shell-v17';
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
