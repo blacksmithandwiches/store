@@ -7301,6 +7301,31 @@
   ]
  },
  {
+  "id": 272,
+  "slug": "essays-on-some-unsettled-questions-of-political-economy-annotated",
+  "title": "Essays on Some Unsettled Questions of Political Economy (Annotated)",
+  "creator": "John Stuart Mill",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 176",
+  "cover": "https://keplers-catalogue.vercel.app/covers/mill-unsettled-questions.jpg",
+  "description": "John Stuart Mill's Essays on Some Unsettled Questions of Political Economy complete — his own Preface and the five Essays with their printed titles entire, and the book's eleven footnotes in place (49,790 words of text), as carried by Project Gutenberg eBook #12004, verified in-file. Written in 1829 and 1830, when Mill was twenty-three, and published in 1844: Essay I completes Ricardo with the law of reciprocal demand — the terms of trade settle where each country's demand for the other's produce exactly balances — and derives how the gains of commerce divide. Essay II destroys the fallacy that spending employs labour: demand for commodities is not demand for labour. Essays III and IV settle the words productive and unproductive and restate the theory of profits; Essay V defines political economy itself as an abstract science, reasoning about man solely as a being who desires wealth. With an original introduction (621 words), a note on the texts, seven editor's notes, a life of Mill with a chronology, and a reading guide — 3,247 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — the young Mill at his desk in a London study, a brass balance, gold coins and a ledger before him. Blacksmith & Witches Classics, Volume 176. Delivered as an EPUB file (922,197 bytes, sha256 3ef9a004c8aaa853879b9a351d0b8df0907a7fd8f9f0dfd4ac2359bab472bdb6) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00w8wP5sX3pbaaKcS53VD1W"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
