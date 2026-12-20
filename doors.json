@@ -237,7 +237,7 @@
   "creator": "Marcus Aurelius",
   "category": "books",
   "section": "Classics",
-  "price": 3.45,
+  "price": 5.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -268,6 +268,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/5kQ3cvdZtgbX4Qq4lz3VC3C"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00wbJ1bRl9NzbeO19n3VD1z"
    }
   ]
  },
@@ -278,7 +283,7 @@
   "creator": "Laozi",
   "category": "books",
   "section": "Classics",
-  "price": 3.45,
+  "price": 5.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -304,6 +309,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/eVq28r6x17Fr4Qq19n3VC3D"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe9ATaNh2l7fv4aJX3VD1A"
    }
   ]
  },
@@ -1434,7 +1444,7 @@
   "creator": "Seneca",
   "category": "books",
   "section": "Classics",
-  "price": 3.45,
+  "price": 5.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -1465,6 +1475,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/00wdR9bRl3pber04lz3VC42"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2eVdf3xbVH5Uuf0d3VD1B"
    }
   ]
  },
@@ -3468,7 +3483,7 @@
   "creator": "Oscar Wilde",
   "category": "books",
   "section": "Horror",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -3489,6 +3504,11 @@
     "kind": "stripe",
     "label": "Buy the ebook in the Store",
     "url": "https://buy.stripe.com/fZudR9f3xf7Tfv405j3VC1h"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B600j1cHcZL0AacS53VD1C"
    }
   ]
  },
@@ -3499,7 +3519,7 @@
   "creator": "Charlotte Brontë",
   "category": "books",
   "section": "Classic Fiction",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -3520,6 +3540,11 @@
     "kind": "stripe",
     "label": "Buy the ebook in the Store",
     "url": "https://buy.stripe.com/14A8wPcVp0cZbeO8BP3VC1i"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu28r1cH3pb1EedW93VD1D"
    }
   ]
  },
@@ -3905,7 +3930,7 @@
   "creator": "Emily Brontë",
   "category": "books",
   "section": "Classic Fiction",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB",
    "Paperback"
@@ -3926,6 +3951,11 @@
     "kind": "stripe",
     "label": "Buy the ebook in the Store",
     "url": "https://buy.stripe.com/9B67sLg7B8Jv4QqaJX3VC1D"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU7sL08D6Bn96G9FT3VD1E"
    }
   ]
  },
@@ -4361,7 +4391,7 @@
   "creator": "Alexandre Dumas",
   "category": "books",
   "section": "Adventure",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB"
   ],
@@ -4376,6 +4406,11 @@
     "kind": "stripe",
     "label": "Ebook — Blacksmith & Witches Store",
     "url": "https://buy.stripe.com/28E6oHaNhe3P0Aa3hv3VC2C"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI14ndZtf7TaaK19n3VD1F"
    }
   ]
  },
@@ -4717,7 +4752,7 @@
   "creator": "Fyodor Dostoevsky",
   "category": "books",
   "section": "Classics",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB"
   ],
@@ -4732,6 +4767,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/00w00jf3xaRD0Aa19n3VC34"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/00wdR91cH5xj96G4lz3VD1G"
    }
   ]
  },
@@ -5967,7 +6007,7 @@
   "creator": "Sun Tzu",
   "category": "books",
   "section": "Classics",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB"
   ],
@@ -5982,6 +6022,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/8x2aEX6x12l7ciS19n3VD0M"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cIaEX7B56Bn96G8BP3VD1H"
    }
   ]
  },
@@ -6317,7 +6362,7 @@
   "creator": "Joseph Sheridan Le Fanu",
   "category": "books",
   "section": "Classics",
-  "price": 5.45,
+  "price": 7.45,
   "formats": [
    "EPUB"
   ],
@@ -6332,6 +6377,11 @@
     "kind": "stripe",
     "label": "Buy here",
     "url": "https://buy.stripe.com/8x2eVddZtf7T82C5pD3VD10"
+   },
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oUbJ108D3pbciS2dr3VD1I"
    }
   ]
  },
