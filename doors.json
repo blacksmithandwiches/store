@@ -7126,6 +7126,31 @@
   ]
  },
  {
+  "id": 265,
+  "slug": "considerations-on-representative-government-annotated",
+  "title": "Considerations on Representative Government (Annotated)",
+  "creator": "John Stuart Mill",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 169",
+  "cover": "https://keplers-catalogue.vercel.app/covers/mill-representative-government.jpg",
+  "description": "John Stuart Mill, Considerations on Representative Government (Annotated) — Blacksmith & Witches Classics, Volume 169. Genre: Philosophy · Politics. Mill's complete science of politics — the Preface, all eighteen chapters, and the eleven footnotes — exactly as Project Gutenberg eBook #5669 carries it, verified in-file. The criterion of good government, the proper functions of representative bodies, proportional representation, the extension of the suffrage to women, plural votes, open voting, nationality, federation, and the government of dependencies. With an original introduction, a note on the texts, editor's notes on selected passages, a short life of Mill with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2bJ18F97Fr4QqcS53VD1P"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
