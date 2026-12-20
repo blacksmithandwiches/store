@@ -7276,6 +7276,31 @@
   ]
  },
  {
+  "id": 271,
+  "slug": "auguste-comte-and-positivism-annotated",
+  "title": "Auguste Comte and Positivism (Annotated)",
+  "creator": "John Stuart Mill",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 175",
+  "cover": "https://keplers-catalogue.vercel.app/covers/mill-auguste-comte.jpg",
+  "description": "John Stuart Mill's Auguste Comte and Positivism complete — Part I, 'The Cours de Philosophie Positive,' Part II, 'The Later Speculations of M. Comte,' and the book's own Footnotes entire (52,661 words of text), as carried by Project Gutenberg eBook #16833, verified in-file. No Englishman knew Comte better: Mill read the Cours as it appeared, corresponded with its author as an equal, and organised the subscription that kept him alive. Part I is the classic exposition of the Positive Philosophy — the law of the three stages, the classification of the sciences, the founding of sociology — written with a disciple's fairness and a master's praise. Part II confronts the later Comte, High Priest of the Religion of Humanity and architect of a polity of total regulation, and refuses it on the ground of On Liberty: 'Our conception of human life is different.' With an original introduction (715 words), a note on the texts, seven editor's notes, a life of Mill with a chronology, and a reading guide — 3,295 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — John Stuart Mill at his writing desk in a book-lined London study, a tall stack of leather-bound volumes before him and the city beyond the tall window. Blacksmith & Witches Classics, Volume 175. Delivered as an EPUB file (919,298 bytes, sha256 fa0c7e1bc44e880b4d7f63889a5b8f0ae668f6b328bc429e253242c69ff53720) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gM28r6x12l76Yy05j3VD1V"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
