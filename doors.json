@@ -7151,6 +7151,31 @@
   ]
  },
  {
+  "id": 266,
+  "slug": "three-dialogues-between-hylas-and-philonous-annotated",
+  "title": "Three Dialogues Between Hylas and Philonous (Annotated)",
+  "creator": "George Berkeley",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 170",
+  "cover": "https://keplers-catalogue.vercel.app/covers/berkeley-three-dialogues.jpg",
+  "description": "George Berkeley's Three Dialogues between Hylas and Philonous (1713) complete — the three dialogues entire, 817 speeches (36,453 words of text), as carried by Project Gutenberg eBook #4724, verified in-file (the file carries no Preface, and none was imported). Hylas defends matter; Philonous — Berkeley himself — questions him into immaterialism: to be is to be perceived. With an original introduction (813 words), a note on the texts, six editor's notes, a life of Berkeley with a chronology, and a reading guide — 3,372 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — Philonous and Hylas in the garden at dawn, the fountain behind them. Blacksmith & Witches Classics, Volume 170. Delivered as an EPUB file (1,196,752 bytes, sha256 42867cd8287af8565e1547150e398f19a2c84c9fb296c048daa393886fedb05d) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU5kD4oT7Fr6Yy4lz3VD1Q"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
