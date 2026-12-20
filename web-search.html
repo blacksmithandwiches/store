@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Search — Blacksmith &amp; Witches</title>
-<meta name="description" content="Search the Blacksmith & Witches web index — our books, films, publishing shelves and the book sites we crawl — with our own search engine. Ask a full question and AI Mode answers from those same sources.">
+<meta name="description" content="Search the Blacksmith & Witches web index — our books, films, publishing shelves and the book sites we crawl — with our own search engine. One search brings the answer and the pages it came from, from those same sources.">
 <style>
   :root{
     --blue:#005BBB; --blue-dark:#004794; --navy:#0A2458; --yellow:#FFD500; --yellow-dark:#E6BF00;
@@ -75,19 +75,18 @@
 
 <main>
   <h1>Search the house web.</h1>
-  <p class="sub">Pages from our own web index: our books, films and publishing shelves, and the book sites we crawl — Project Gutenberg, Standard Ebooks, Open Library. Ask a full question and AI Mode writes the answer from those same sources, nothing invented. Queries are answered and forgotten — no tracking, no profiles.</p>
+  <p class="sub">Pages from our own web index: our books, films and publishing shelves, and the book sites we crawl — Project Gutenberg, Standard Ebooks, Open Library. Ask a full question and the answer is written from those same sources, nothing invented. Queries are answered and forgotten — no tracking, no profiles.</p>
 
   <form class="searchbar" id="searchForm" autocomplete="off">
     <input id="q" type="search" name="q" placeholder="Try: Dracula audiobook — or: annotated classics" aria-label="Search">
     <button class="btn btn-search" type="submit">Search</button>
-    <button class="btn btn-ask" type="button" id="askBtn">AI Mode</button>
   </form>
-  <p class="hint">Search finds pages. AI Mode answers in plain words, from the same results.</p>
+  <p class="hint">One press of Search brings both: the answer in plain words, and the pages it came from.</p>
   <div class="chips"><span class="chips-label">Try:</span>
     <button type="button" class="chip" data-q="Dracula audiobook">Dracula audiobook</button>
     <button type="button" class="chip" data-q="philosophy">philosophy</button>
     <button type="button" class="chip" data-q="Paul of Teraura">Paul of Teraura</button>
-    <button type="button" class="chip chip-ai" data-ask="What can I read for free in the Reading Room?">AI Mode: free books in the Reading Room</button>
+    <button type="button" class="chip" data-q="What can I read for free in the Reading Room?">Free books in the Reading Room</button>
   </div>
 
   <p class="status" id="status" role="status"></p>
@@ -128,7 +127,6 @@ const WEB_SEARCH_API = "https://bw-web-search.pages.dev";
 
 const form    = document.getElementById("searchForm");
 const input   = document.getElementById("q");
-const askBtn  = document.getElementById("askBtn");
 const status  = document.getElementById("status");
 const answerSec = document.getElementById("answerSec");
 const answerText = document.getElementById("answerText");
@@ -204,64 +202,60 @@ function setAnswer(text){
   answerSec.hidden = false;
 }
 
-function setQueryInUrl(q, mode){
+function setQueryInUrl(q){
   try {
     const u = new URL(location.href);
     u.searchParams.set("q", q);
-    if (mode) u.searchParams.set("mode", mode); else u.searchParams.delete("mode");
+    u.searchParams.delete("mode");
     history.replaceState(null, "", u);
   } catch (e) { /* file:// preview etc. */ }
 }
 
+// ONE search (Dmitri's order, Dec 20, 2026): a single press of Search runs
+// BOTH halves of the engine together — the usual index search (/search)
+// and the smart answer (/ask) — and lands them on one results view: the
+// answer card over the matching pages. No mode switch, no second button.
+// Either half failing still shows the other; only both failing is an error.
 async function doSearch(q){
-  status.textContent = "Searching…";
+  status.textContent = "Searching the index and writing the answer…";
   setAnswer(null);
   curQ = q; webPage = 1; webAll = [];
   webPager.innerHTML = "";
   hintLine.hidden = true; hintLine.innerHTML = "";
   const enc = encodeURIComponent(q);
-  try {
-    const data = await getJSON(WEB_SEARCH_API, "/search?q=" + enc + "&limit=30");
-    webAll = data.results || [];
-    const hint = data.hint;
+  const searchP = getJSON(WEB_SEARCH_API, "/search?q=" + enc + "&limit=30")
+    .catch(function(){ return null; });
+  const askP = getJSON(WEB_SEARCH_API, "/ask?q=" + enc)
+    .catch(function(){ return null; });
+  const searchData = await searchP;
+  const askData = await askP;
+  if (!searchData && !askData) {
+    status.textContent = "The search engine did not answer just now — please try again in a moment.";
+    return;
+  }
+  if (searchData) {
+    webAll = searchData.results || [];
+    const hint = searchData.hint;
     if (hint) {
       hintLine.innerHTML = 'Hint: <a href="?q=' + encodeURIComponent(hint) + '">' + esc(hint) + '</a> — showing matches for it.';
       hintLine.hidden = false;
     }
-    renderWebPage();
-    status.textContent = webAll.length ? "" :
-      "Nothing found for “" + q + "” — try a book title, an author, or a topic.";
-  } catch (e) {
-    status.textContent = "The search engine did not answer just now — please try again in a moment.";
   }
-}
-
-async function doAsk(q){
-  hintLine.hidden = true; hintLine.innerHTML = "";
-  status.textContent = "Reading the sources and writing the answer…";
-  try {
-    const data = await getJSON(WEB_SEARCH_API, "/ask?q=" + encodeURIComponent(q));
-    webAll = data.results || [];
-    webPage = 1;
-    renderWebPage();
-    if (data.answer) {
-      setAnswer(data.answer);
-      status.textContent = "";
-    } else {
-      setAnswer(null);
-      status.textContent = "No written answer this time — the sources themselves are below.";
-    }
-  } catch (e) {
-    // the answer layer is down: fall back to the plain search
-    setAnswer(null);
-    await doSearch(q);
+  if (!webAll.length && askData && askData.results) webAll = askData.results;
+  renderWebPage();
+  if (askData && askData.answer) {
+    setAnswer(askData.answer);
+    status.textContent = "";
+  } else if (webAll.length) {
+    status.textContent = "";
+  } else {
+    status.textContent = "Nothing found for “" + q + "” — try a book title, an author, or a topic.";
   }
 }
 
 document.querySelectorAll(".chip").forEach(function(ch){
   ch.addEventListener("click", function(){
-    if (ch.dataset.ask){ input.value = ch.dataset.ask; setQueryInUrl(ch.dataset.ask, "ai"); doAsk(ch.dataset.ask); }
-    else { input.value = ch.dataset.q; setQueryInUrl(ch.dataset.q); doSearch(ch.dataset.q); }
+    input.value = ch.dataset.q; setQueryInUrl(ch.dataset.q); doSearch(ch.dataset.q);
   });
 });
 
@@ -272,18 +266,13 @@ form.addEventListener("submit", function(ev){
   setQueryInUrl(q);
   doSearch(q);
 });
-askBtn.addEventListener("click", function(){
-  const q = input.value.trim();
-  if (q.length < 2) return;
-  setQueryInUrl(q, "ai");
-  doAsk(q);
-});
 
-// shareable door: /search?q=... runs at once; &mode=ai asks
+// shareable door: /search?q=... runs the combined search at once
+// (an older &mode=ai link lands on the same combined result)
 (function(){
   const params = new URLSearchParams(location.search);
   const q = params.get("q");
-  if (q && q.trim().length >= 2) { input.value = q; if (params.get("mode") === "ai") { doAsk(q.trim()); } else { doSearch(q.trim()); } }
+  if (q && q.trim().length >= 2) { input.value = q; doSearch(q.trim()); }
 })();
 </script>
 </body>
