@@ -7051,6 +7051,31 @@
   ]
  },
  {
+  "id": 262,
+  "slug": "principles-of-human-knowledge-annotated",
+  "title": "Principles of Human Knowledge (Annotated)",
+  "creator": "George Berkeley",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 166",
+  "cover": "https://keplers-catalogue.vercel.app/covers/berkeley-principles.jpg",
+  "description": "George Berkeley, Principles of Human Knowledge (Annotated) — Blacksmith & Witches Classics, Volume 166. Genre: Philosophy · Classics. A Treatise Concerning the Principles of Human Knowledge complete in the English original — the Dedication, the Preface, the Introduction (sections 1–25) and Of the Principles of Human Knowledge (sections 1–156), Part I, the only part Berkeley published — exactly as Project Gutenberg eBook #4723 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on selected sections, a short life of Berkeley with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E6oH6x11h3ciS6tH3VD1M"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
