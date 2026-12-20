@@ -93,8 +93,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <button type="submit" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
             </form>
             <div class="flex items-center gap-x-4 gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] max-[640px]:basis-full text-xs">
-                    <a href="account.html" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</a>
-                    <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                    <a href="account.html" class="leading-tight group">
+                        <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition" data-i18n="helloSignIn">Hello, sign in</span>
+                        <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                    </a>
                     <button type="button" onclick="bwGoWishlist()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
                         <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span>
                         <span data-i18n="wishlist">Wishlist</span>

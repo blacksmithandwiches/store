@@ -62,6 +62,10 @@ a{color:inherit;text-decoration:none}
   .bw-util a{font-weight:600}
   .bw-util a:hover{color:#FFD500}
   .bw-util-signin{color:#FFD500 !important;font-weight:700;text-decoration:underline !important;text-underline-offset:2px}
+  .bw-account-door{display:inline-block;line-height:1.3;text-decoration:none}
+  .bw-account-door .bw-door-hello{display:block;font-size:11px;font-weight:400;color:#BFDBFE}
+  .bw-account-door .bw-door-acct{display:block;font-size:13px;font-weight:700;color:#FFFFFF}
+  .bw-account-door:hover .bw-door-acct{color:#FFD500}
   .bw-util-wish{display:inline-flex;align-items:center;gap:4px}
   .bw-wish-heart{font-size:15px;line-height:1;color:#EEF4FB}
   .bw-lang-mount{position:relative;display:inline-flex;flex:none}
@@ -167,8 +171,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <button type="submit" class="bw-search-btn" data-i18n="searchGo">Search</button>
       </form>
       <div class="bw-band-right">
-        <a href="https://blacksmithandwitches.com/account.html" class="bw-util-signin" data-i18n="signInBtn">Creator Sign In</a>
-        <a href="https://blacksmithandwitches.com/account.html" data-i18n="loginBtn">Account page</a>
+        <a href="https://blacksmithandwitches.com/account.html" class="bw-account-door"><span class="bw-door-hello" data-i18n="helloSignIn">Hello, sign in</span><span class="bw-door-acct" data-i18n="accountDoor">Account</span></a>
         <a href="https://blacksmithandwitches.com/" class="bw-util-wish"><span class="bw-wish-heart" aria-hidden="true">&#9825;</span> <span data-i18n="wishlist">Wishlist</span></a>
         <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
              dormant on purpose: display:none until the One Store build

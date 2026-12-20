@@ -277,14 +277,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             </div>
             <div class="flex items-center gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] ml-auto text-xs">
                     <div id="authLoggedOut" class="flex items-center gap-3 max-[767px]:hidden">
-                        <button onclick="openAuthModal()" class="font-bold text-brandYellow hover:text-white transition underline underline-offset-2" data-i18n="signInBtn">Creator Sign In</button>
-                        <a href="account.html" class="hover:text-brandYellow transition font-semibold" data-i18n="loginBtn">Account page</a>
+                        <a href="account.html" class="leading-tight group">
+                            <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition" data-i18n="helloSignIn">Hello, sign in</span>
+                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                        </a>
                     </div>
                     <div id="authLoggedIn" class="hidden flex items-center gap-3 max-[767px]:hidden">
-                        <span id="headerUserEmail" class="hidden lg:block text-blue-200 max-w-[190px] truncate"></span>
-                        <a href="account.html" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
-                            <i data-lucide="user" class="w-3.5 h-3.5 text-brandYellow"></i>
-                            <span data-i18n="myAccount">My account</span>
+                        <a href="account.html" class="leading-tight group">
+                            <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition max-w-[190px] truncate"><span data-i18n="helloWord">Hello,</span> <span id="headerUserEmail"></span></span>
+                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
                         </a>
                         <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
                             <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-brandYellow"></i>
@@ -356,8 +357,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
                 <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
             </div>
-            <button type="button" onclick="openAuthModal()" class="hidden max-[767px]:block text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap text-left w-full" data-i18n="signInBtn">Creator Sign In</button>
-            <a href="account.html" class="hidden max-[767px]:block text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="loginBtn">Account page</a>
+            <a href="account.html" class="hidden max-[767px]:block whitespace-nowrap">
+                <span class="block text-[11px] font-normal text-blue-200" data-i18n="helloSignIn">Hello, sign in</span>
+                <span class="block text-[13px] font-semibold text-white" data-i18n="accountDoor">Account</span>
+            </a>
         </nav>
         <script>
         /* Apps grid (Dec 4, 2026) — the nine-dot door chooser in the band.
