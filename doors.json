@@ -7076,6 +7076,31 @@
   ]
  },
  {
+  "id": 263,
+  "slug": "gorgias-annotated",
+  "title": "Gorgias (Annotated)",
+  "creator": "Plato",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 167",
+  "cover": "https://keplers-catalogue.vercel.app/covers/plato-gorgias.jpg",
+  "description": "Plato, Gorgias (Annotated) — Blacksmith & Witches Classics, Volume 167. Genre: Philosophy · Classics. Plato's Gorgias complete in Benjamin Jowett's translation — Jowett's Introduction and the dialogue complete, with its Persons of the Dialogue, its Scene, and all 1,082 speeches, in this edition's three parts (with Gorgias, with Polus, with Callicles) — exactly as Project Gutenberg eBook #1672 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on selected passages, a short life of Plato with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E5kD4oT5xjciSaJX3VD1N"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
