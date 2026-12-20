@@ -60,7 +60,7 @@
    fetched. Fetch strategy is unchanged: navigations network-first
    (cache only as the offline fallback), cart machinery and
    bw-smart-search.js network-first, other subresources cache-first. */
-const CACHE = 'bw-shell-v19';
+const CACHE = 'bw-shell-v20'; /* v20 (Dec 20, 2026): store search results paginated — 24 to a page, numbered page buttons under the grid (Dmitri's order) */
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())

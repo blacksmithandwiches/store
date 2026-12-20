@@ -122,6 +122,13 @@ a{color:inherit;text-decoration:none}
   @media (max-width:640px){ .bw-brand-name{font-size:18px} .bw-brand-emblem{height:32px} .bw-search-adv{display:none} }
   @media (max-width:900px){ .bw-search{flex-basis:100%;order:3} }
 
+  .bw-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:28px 0 8px}
+  .bw-pager button{min-width:40px;height:40px;padding:0 12px;border:1.5px solid #005BBB;background:#fff;color:#005BBB;font-weight:600;font-size:15px;border-radius:8px;cursor:pointer}
+  .bw-pager button:hover:not(:disabled){background:#eaf2fb}
+  .bw-pager button[aria-current="page"]{background:#005BBB;color:#fff;cursor:default}
+  .bw-pager button:disabled{opacity:.35;cursor:default}
+  .bw-pager .bw-pager-gap{padding:0 2px;color:#555}
+  .bw-pager .bw-pager-info{flex-basis:100%;text-align:center;color:#555;font-size:13.5px;margin-top:2px}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPZT7J2M41"></script>
@@ -286,6 +293,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <div class="bw-container">
       <div class="bw-status-bar"><span id="bwStatusText" data-i18n="srchLoading">Loading catalogue...</span><a href="/" style="font-size:12px;font-weight:800;color:var(--blue);" data-i18n="srchBackFull">Back to Full Store</a></div>
       <div id="bwResultsGrid" class="bw-grid"></div>
+      <nav id="bwPager" class="bw-pager" aria-label="Results pages"></nav>
     </div>
   </section>
 </main>
@@ -308,6 +316,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   var clearBtn = document.getElementById('bwClearBtn');
   var statusText = document.getElementById('bwStatusText');
   var grid = document.getElementById('bwResultsGrid');
+  var pager = document.getElementById('bwPager');
+  var BW_PER_PAGE = 24;
+  var bwPage = 1;
+  var bwLastQuery = null;
 
   function normalize(str) {
     return (str || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
@@ -668,6 +680,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   function syncUrl(query) {
     var url = new URL(window.location.href);
     if (query) { url.searchParams.set('q', query); } else { url.searchParams.delete('q'); }
+    if (bwPage > 1) { url.searchParams.set('page', String(bwPage)); } else { url.searchParams.delete('page'); }
     window.history.replaceState({}, '', url.toString());
   }
   function haystack(item) {
@@ -676,10 +689,31 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     if (bwHasCyrillic(ext)) ext += ' ' + bwTranslitPrimary(ext);
     return ext;
   }
+  /* Pagination (Dmitri's order Dec 20, 2026): 24 results to a page,
+     numbered page buttons under the grid — never one endless page. */
+  function renderPager(totalPages) {
+    if (!pager) return;
+    if (totalPages <= 1) { pager.innerHTML = ''; return; }
+    var wanted = {};
+    [1, totalPages, bwPage - 1, bwPage, bwPage + 1].forEach(function (n) { if (n >= 1 && n <= totalPages) wanted[n] = true; });
+    var nums = Object.keys(wanted).map(Number).sort(function (a, b) { return a - b; });
+    var html = '<button type="button" data-page="' + (bwPage - 1) + '"' + (bwPage <= 1 ? ' disabled' : '') + '>&larr; Prev</button>';
+    var last = 0;
+    nums.forEach(function (n) {
+      if (last && n - last > 1) html += '<span class="bw-pager-gap">&hellip;</span>';
+      html += '<button type="button" data-page="' + n + '"' + (n === bwPage ? ' aria-current="page"' : '') + '>' + n + '</button>';
+      last = n;
+    });
+    html += '<button type="button" data-page="' + (bwPage + 1) + '"' + (bwPage >= totalPages ? ' disabled' : '') + '>Next &rarr;</button>';
+    html += '<span class="bw-pager-info">Page ' + bwPage + ' of ' + totalPages + '</span>';
+    pager.innerHTML = html;
+  }
   function renderResults() {
     var rawQuery = input.value;
     var tokens = normalize(rawQuery).split(' ').filter(Boolean);
     clearBtn.style.display = rawQuery.trim() ? 'inline-block' : 'none';
+    if (bwLastQuery !== null && bwLastQuery !== rawQuery.trim()) { bwPage = 1; }
+    bwLastQuery = rawQuery.trim();
     syncUrl(rawQuery.trim());
     var matches;
     var understood = '';
@@ -711,9 +745,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     if (!matches.length) {
       grid.innerHTML = '<div class="bw-empty" style="grid-column:1/-1;"><h2>' + t('srchEmptyTitle') + ' &ldquo;' + escapeHtml(rawQuery.trim()) + '&rdquo;</h2><p>' + t('srchEmptyText') + ' <strong>Teraura</strong>, <strong>Chekhov</strong>, <strong>Meditations</strong>, <strong>Tao</strong>.</p><button type="button" id="bwResetEmpty" class="bw-btn bw-btn-blue">' + t('srchShowAll') + '</button></div>';
       document.getElementById('bwResetEmpty').onclick = function () { input.value = ''; renderResults(); input.focus(); };
+      if (pager) pager.innerHTML = '';
       return;
     }
-    grid.innerHTML = matches.map(function (item) {
+    var totalPages = Math.max(1, Math.ceil(matches.length / BW_PER_PAGE));
+    if (bwPage > totalPages) bwPage = totalPages;
+    if (bwPage < 1) bwPage = 1;
+    syncUrl(rawQuery.trim());
+    var pageItems = matches.slice((bwPage - 1) * BW_PER_PAGE, bwPage * BW_PER_PAGE);
+    grid.innerHTML = pageItems.map(function (item) {
       var isFree = Number(item.price) === 0;
       var price = isFree ? t('srchFree') : '$' + Number(item.price).toFixed(2);
       var action = item.category === 'video' ? t('srchWatch') : (isFree ? t('srchGet') : t('srchBuy'));
@@ -730,6 +770,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         '<a href="/#product-' + item.id + '" class="bw-btn-yellow">' + t('srchView') + '</a>' +
         '</div></article>';
     }).join('');
+    renderPager(totalPages);
   }
   async function loadLiveCatalogue() {
     try {
@@ -756,6 +797,20 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   });
   var initialQ = new URLSearchParams(window.location.search).get('q') || '';
   if (initialQ) { input.value = initialQ; }
+  var initialPage = parseInt(new URLSearchParams(window.location.search).get('page') || '1', 10);
+  if (initialPage > 1) { bwPage = initialPage; bwLastQuery = initialQ.trim(); }
+  if (pager) {
+    pager.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('[data-page]') : null;
+      if (!b || b.disabled) return;
+      var n = parseInt(b.getAttribute('data-page'), 10);
+      if (!n || n === bwPage) return;
+      bwPage = n;
+      renderResults();
+      var y = grid.getBoundingClientRect().top + window.scrollY - 140;
+      window.scrollTo({ top: y < 0 ? 0 : y, behavior: 'smooth' });
+    });
+  }
   renderResults();
   loadLiveCatalogue();
   window.BwOnLangApplied = function () { renderResults(); };
