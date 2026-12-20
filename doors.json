@@ -6986,6 +6986,31 @@
   ]
  },
  {
+  "id": 258,
+  "slug": "the-last-man-annotated",
+  "title": "The Last Man (Annotated)",
+  "creator": "Mary Shelley",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 162",
+  "cover": "https://keplers-catalogue.vercel.app/covers/last-man.jpg",
+  "description": "Mary Shelley, The Last Man (Annotated) — Blacksmith & Witches Classics, Volume 162. Genre: Fiction · Classics / Science Fiction. The complete novel — the author's Introduction and the three volumes, thirty chapters as the file carries them — exactly as Project Gutenberg eBook #18247 carries it, verified in-file. With an original introduction, a note on the texts, editor's notes on the chapters, a short life of Shelley with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/6oU6oH5sXe3P96G2dr3VD1y"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
