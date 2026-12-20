@@ -6976,6 +6976,31 @@
   ]
  },
  {
+  "id": 259,
+  "slug": "white-nights-annotated",
+  "title": "White Nights (Annotated)",
+  "creator": "Fyodor Dostoevsky",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 163",
+  "cover": "https://keplers-catalogue.vercel.app/covers/white-nights.jpg",
+  "description": "Fyodor Dostoevsky, White Nights (Annotated) — Blacksmith & Witches Classics, Volume 163. Genre: Fiction · Classics. The complete story — its six units (First Night, Second Night, Nastenka's History, Third Night, Fourth Night, Morning) — in Constance Garnett's translation, exactly as Project Gutenberg eBook #36034 carries it, verified in-file. Declared scope: White Nights only; the other stories in #36034 are not included. With an original introduction, a note on the texts, editor's notes on the units, a short life of Dostoevsky with a chronology, and a reading guide — all original to this edition, © 2026 Dima Grossman. EPUB, delivered after checkout.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe5kD1cHcZLciS6tH3VD1J"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
