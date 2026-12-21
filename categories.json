@@ -1,0 +1,1490 @@
+{
+ "byId": {
+  "1": [
+   "science-fiction"
+  ],
+  "10": [
+   "classics",
+   "philosophy"
+  ],
+  "110": [
+   "poetry"
+  ],
+  "111": [
+   "poetry"
+  ],
+  "112": [
+   "science-fiction"
+  ],
+  "113": [
+   "science-fiction"
+  ],
+  "114": [
+   "horror-gothic"
+  ],
+  "115": [
+   "adventure"
+  ],
+  "116": [
+   "adventure"
+  ],
+  "117": [
+   "horror-gothic"
+  ],
+  "118": [
+   "classics",
+   "romance-love"
+  ],
+  "130": [
+   "classics"
+  ],
+  "134": [
+   "classics",
+   "horror-gothic",
+   "romance-love"
+  ],
+  "14": [
+   "science-fiction"
+  ],
+  "15": [
+   "classics"
+  ],
+  "150": [
+   "adventure"
+  ],
+  "151": [
+   "poetry"
+  ],
+  "152": [
+   "adventure"
+  ],
+  "153": [
+   "classics"
+  ],
+  "156": [
+   "poetry"
+  ],
+  "157": [
+   "poetry"
+  ],
+  "158": [
+   "poetry"
+  ],
+  "159": [
+   "poetry"
+  ],
+  "16": [
+   "adventure",
+   "science-fiction"
+  ],
+  "161": [
+   "classics",
+   "philosophy"
+  ],
+  "162": [
+   "classics"
+  ],
+  "165": [
+   "classics"
+  ],
+  "166": [
+   "classics"
+  ],
+  "167": [
+   "classics"
+  ],
+  "168": [
+   "classics"
+  ],
+  "169": [
+   "classics",
+   "history-biography"
+  ],
+  "17": [
+   "classics"
+  ],
+  "170": [
+   "classics",
+   "philosophy"
+  ],
+  "171": [
+   "classics"
+  ],
+  "172": [
+   "classics"
+  ],
+  "173": [
+   "classics"
+  ],
+  "174": [
+   "classics"
+  ],
+  "175": [
+   "classics",
+   "philosophy"
+  ],
+  "176": [
+   "classics",
+   "philosophy"
+  ],
+  "18": [
+   "classics",
+   "philosophy"
+  ],
+  "181": [
+   "classics"
+  ],
+  "182": [
+   "classics"
+  ],
+  "183": [
+   "classics"
+  ],
+  "184": [
+   "classics",
+   "romance-love"
+  ],
+  "185": [
+   "classics"
+  ],
+  "186": [
+   "classics",
+   "philosophy"
+  ],
+  "187": [
+   "classics"
+  ],
+  "188": [
+   "classics"
+  ],
+  "189": [
+   "classics",
+   "philosophy"
+  ],
+  "19": [
+   "poetry"
+  ],
+  "190": [
+   "classics"
+  ],
+  "191": [
+   "classics"
+  ],
+  "192": [
+   "classics"
+  ],
+  "193": [
+   "classics"
+  ],
+  "194": [
+   "classics"
+  ],
+  "195": [
+   "classics"
+  ],
+  "196": [
+   "classics",
+   "romance-love"
+  ],
+  "197": [
+   "classics"
+  ],
+  "198": [
+   "classics",
+   "romance-love"
+  ],
+  "199": [
+   "classics"
+  ],
+  "2": [
+   "science-fiction"
+  ],
+  "20": [
+   "classics"
+  ],
+  "200": [
+   "classics"
+  ],
+  "201": [
+   "classics",
+   "history-biography"
+  ],
+  "202": [
+   "classics",
+   "philosophy"
+  ],
+  "203": [
+   "classics",
+   "philosophy"
+  ],
+  "204": [
+   "classics"
+  ],
+  "205": [
+   "classics"
+  ],
+  "206": [
+   "classics"
+  ],
+  "207": [
+   "classics"
+  ],
+  "208": [
+   "classics"
+  ],
+  "209": [
+   "classics"
+  ],
+  "21": [
+   "classics",
+   "history-biography"
+  ],
+  "210": [
+   "classics"
+  ],
+  "211": [
+   "classics"
+  ],
+  "212": [
+   "classics",
+   "romance-love"
+  ],
+  "213": [
+   "classics"
+  ],
+  "214": [
+   "classics"
+  ],
+  "215": [
+   "classics"
+  ],
+  "216": [
+   "classics"
+  ],
+  "217": [
+   "classics"
+  ],
+  "218": [
+   "classics",
+   "philosophy"
+  ],
+  "219": [
+   "classics",
+   "science-fiction"
+  ],
+  "22": [
+   "classics",
+   "history-biography"
+  ],
+  "220": [
+   "classics",
+   "science-fiction"
+  ],
+  "221": [
+   "classics",
+   "science-fiction"
+  ],
+  "222": [
+   "classics",
+   "science-fiction"
+  ],
+  "223": [
+   "classics",
+   "philosophy"
+  ],
+  "224": [
+   "classics",
+   "philosophy"
+  ],
+  "225": [
+   "classics",
+   "philosophy"
+  ],
+  "226": [
+   "classics",
+   "philosophy"
+  ],
+  "227": [
+   "classics",
+   "philosophy"
+  ],
+  "228": [
+   "classics",
+   "philosophy"
+  ],
+  "229": [
+   "classics",
+   "philosophy"
+  ],
+  "23": [
+   "classics",
+   "history-biography"
+  ],
+  "230": [
+   "classics",
+   "horror-gothic"
+  ],
+  "231": [
+   "classics",
+   "horror-gothic"
+  ],
+  "232": [
+   "classics"
+  ],
+  "233": [
+   "classics",
+   "horror-gothic"
+  ],
+  "234": [
+   "classics"
+  ],
+  "235": [
+   "classics",
+   "horror-gothic"
+  ],
+  "236": [
+   "classics"
+  ],
+  "237": [
+   "classics",
+   "horror-gothic"
+  ],
+  "238": [
+   "classics",
+   "horror-gothic"
+  ],
+  "239": [
+   "classics",
+   "mystery-crime"
+  ],
+  "240": [
+   "classics",
+   "horror-gothic"
+  ],
+  "241": [
+   "classics",
+   "horror-gothic"
+  ],
+  "242": [
+   "classics",
+   "horror-gothic"
+  ],
+  "243": [
+   "classics",
+   "horror-gothic",
+   "mystery-crime"
+  ],
+  "244": [
+   "classics",
+   "horror-gothic"
+  ],
+  "245": [
+   "classics",
+   "horror-gothic"
+  ],
+  "246": [
+   "classics"
+  ],
+  "247": [
+   "classics",
+   "science-fiction"
+  ],
+  "248": [
+   "classics",
+   "science-fiction"
+  ],
+  "249": [
+   "classics"
+  ],
+  "250": [
+   "classics",
+   "science-fiction"
+  ],
+  "251": [
+   "adventure",
+   "classics"
+  ],
+  "252": [
+   "classics",
+   "science-fiction"
+  ],
+  "253": [
+   "classics",
+   "science-fiction"
+  ],
+  "254": [
+   "classics",
+   "science-fiction"
+  ],
+  "255": [
+   "adventure",
+   "classics"
+  ],
+  "256": [
+   "classics",
+   "science-fiction"
+  ],
+  "257": [
+   "adventure",
+   "classics"
+  ],
+  "258": [
+   "classics",
+   "science-fiction"
+  ],
+  "259": [
+   "classics"
+  ],
+  "260": [
+   "classics"
+  ],
+  "261": [
+   "classics",
+   "philosophy"
+  ],
+  "262": [
+   "classics",
+   "philosophy"
+  ],
+  "263": [
+   "classics",
+   "philosophy"
+  ],
+  "264": [
+   "classics",
+   "philosophy"
+  ],
+  "265": [
+   "classics",
+   "philosophy"
+  ],
+  "266": [
+   "classics",
+   "philosophy"
+  ],
+  "267": [
+   "classics",
+   "philosophy"
+  ],
+  "268": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "269": [
+   "classics",
+   "philosophy"
+  ],
+  "270": [
+   "classics",
+   "philosophy"
+  ],
+  "271": [
+   "classics",
+   "philosophy"
+  ],
+  "272": [
+   "classics",
+   "philosophy"
+  ],
+  "3": [
+   "science-fiction"
+  ],
+  "31": [
+   "classics"
+  ],
+  "32": [
+   "classics",
+   "philosophy"
+  ],
+  "33": [
+   "classics",
+   "history-biography"
+  ],
+  "34": [
+   "classics",
+   "philosophy"
+  ],
+  "35": [
+   "classics",
+   "philosophy"
+  ],
+  "36": [
+   "classics",
+   "philosophy"
+  ],
+  "37": [
+   "classics",
+   "philosophy"
+  ],
+  "38": [
+   "classics",
+   "philosophy"
+  ],
+  "39": [
+   "classics",
+   "philosophy"
+  ],
+  "4": [
+   "science-fiction"
+  ],
+  "40": [
+   "classics",
+   "philosophy"
+  ],
+  "41": [
+   "classics",
+   "philosophy"
+  ],
+  "42": [
+   "classics",
+   "philosophy"
+  ],
+  "43": [
+   "classics",
+   "philosophy"
+  ],
+  "44": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "45": [
+   "classics",
+   "philosophy"
+  ],
+  "46": [
+   "classics",
+   "philosophy"
+  ],
+  "47": [
+   "classics",
+   "philosophy"
+  ],
+  "48": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "49": [
+   "classics",
+   "history-biography"
+  ],
+  "5": [
+   "science-fiction"
+  ],
+  "50": [
+   "classics",
+   "philosophy"
+  ],
+  "51": [
+   "classics",
+   "history-biography"
+  ],
+  "52": [
+   "classics",
+   "history-biography"
+  ],
+  "57": [
+   "childrens"
+  ],
+  "58": [
+   "childrens"
+  ],
+  "59": [
+   "childrens"
+  ],
+  "6": [
+   "classics"
+  ],
+  "60": [
+   "childrens"
+  ],
+  "61": [
+   "childrens"
+  ],
+  "62": [
+   "childrens"
+  ],
+  "63": [
+   "childrens"
+  ],
+  "64": [
+   "childrens"
+  ],
+  "65": [
+   "childrens"
+  ],
+  "66": [
+   "classics"
+  ],
+  "67": [
+   "horror-gothic"
+  ],
+  "68": [
+   "horror-gothic"
+  ],
+  "69": [
+   "horror-gothic"
+  ],
+  "7": [
+   "classics",
+   "philosophy"
+  ],
+  "70": [
+   "classics",
+   "science-fiction"
+  ],
+  "71": [
+   "classics"
+  ],
+  "72": [
+   "classics",
+   "science-fiction"
+  ],
+  "73": [
+   "adventure",
+   "science-fiction"
+  ],
+  "74": [
+   "adventure",
+   "science-fiction"
+  ],
+  "75": [
+   "adventure",
+   "science-fiction"
+  ],
+  "76": [
+   "science-fiction"
+  ],
+  "77": [
+   "horror-gothic",
+   "science-fiction"
+  ],
+  "78": [
+   "science-fiction"
+  ],
+  "79": [
+   "adventure",
+   "science-fiction"
+  ],
+  "8": [
+   "classics",
+   "philosophy"
+  ],
+  "80": [
+   "adventure",
+   "science-fiction"
+  ],
+  "81": [
+   "adventure",
+   "science-fiction"
+  ],
+  "82": [
+   "science-fiction"
+  ],
+  "83": [
+   "adventure",
+   "science-fiction"
+  ],
+  "84": [
+   "science-fiction"
+  ],
+  "85": [
+   "adventure",
+   "science-fiction"
+  ],
+  "86": [
+   "adventure",
+   "science-fiction"
+  ],
+  "87": [
+   "science-fiction"
+  ],
+  "88": [
+   "science-fiction"
+  ],
+  "89": [
+   "adventure",
+   "science-fiction"
+  ],
+  "9": [
+   "classics",
+   "philosophy"
+  ],
+  "90": [
+   "adventure",
+   "science-fiction"
+  ],
+  "91": [
+   "adventure",
+   "science-fiction"
+  ],
+  "92": [
+   "adventure"
+  ],
+  "93": [
+   "adventure",
+   "science-fiction"
+  ],
+  "94": [
+   "science-fiction"
+  ],
+  "95": [
+   "classics",
+   "romance-love"
+  ],
+  "96": [
+   "adventure"
+  ],
+  "97": [
+   "classics",
+   "horror-gothic",
+   "mystery-crime"
+  ]
+ },
+ "bySlug": {
+  "a-christmas-carol-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "a-classic-a-day-advent-calendar-2026": [
+   "classics"
+  ],
+  "a-connecticut-yankee-in-king-arthur-s-court-annotated": [
+   "classics"
+  ],
+  "a-doll-s-house-and-the-importance-of-being-earnest-annotated": [
+   "classics"
+  ],
+  "a-tale-of-two-cities-annotated": [
+   "classics"
+  ],
+  "a-vindication-of-the-rights-of-woman-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "adventures-of-huckleberry-finn-annotated": [
+   "classics"
+  ],
+  "alice-s-adventures-in-wonderland-annotated": [
+   "classics"
+  ],
+  "an-enquiry-concerning-human-understanding-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "an-introduction-to-the-principles-of-morals-and-legislation-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "anna-karenina-annotated": [
+   "classics",
+   "romance-love"
+  ],
+  "anne-of-green-gables-annotated": [
+   "classics"
+  ],
+  "auguste-comte-and-positivism-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "austen-pride-and-prejudice-annotated": [
+   "classics",
+   "romance-love"
+  ],
+  "autobiography-annotated": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "beethovens-letters-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "beowulf-annotated": [
+   "classics"
+  ],
+  "beyond-good-and-evil-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "blake-songs-of-innocence-and-of-experience-annotated": [
+   "poetry"
+  ],
+  "bronte-jane-eyre-annotated": [
+   "classics",
+   "romance-love"
+  ],
+  "bronte-wuthering-heights-annotated": [
+   "classics",
+   "horror-gothic",
+   "romance-love"
+  ],
+  "burroughs-at-the-earths-core-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "burroughs-chessmen-of-mars-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "burroughs-gods-of-mars-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "burroughs-land-that-time-forgot-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "burroughs-mars-collection-annotated": [
+   "science-fiction"
+  ],
+  "burroughs-princess-of-mars-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "burroughs-tarzan-of-the-apes-annotated": [
+   "adventure"
+  ],
+  "burroughs-warlord-of-mars-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "byron-selected-poems-annotated": [
+   "poetry"
+  ],
+  "capital-volume-1-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "carmilla-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "carnacki-the-ghost-finder-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "chekhov-selected-stories-annotated": [
+   "classics"
+  ],
+  "chekhov-the-lady-with-the-dog-and-other-stories-annotated": [
+   "classics"
+  ],
+  "confessions-annotated": [
+   "classics"
+  ],
+  "considerations-on-representative-government-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "cratylus-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "crime-and-punishment-annotated": [
+   "classics"
+  ],
+  "crime-and-punishment-audiobook": [
+   "classics"
+  ],
+  "democracy-in-america-student-volume-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "dickinson-poems-of-emily-dickinson-annotated": [
+   "poetry"
+  ],
+  "don-quixote-annotated": [
+   "classics"
+  ],
+  "doyle-hound-of-the-baskervilles-annotated": [
+   "classics",
+   "horror-gothic",
+   "mystery-crime"
+  ],
+  "doyle-lost-world-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "dracula-audiobook": [
+   "classics"
+  ],
+  "dumas-the-count-of-monte-cristo-annotated": [
+   "adventure"
+  ],
+  "enchiridion-and-discourses-a-selection-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "essays-of-schopenhauer-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "essays-on-some-unsettled-questions-of-political-economy-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "frankenstein-audiobook": [
+   "classics"
+  ],
+  "ghost-stories-of-an-antiquary-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "god-and-the-state-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "gorgias-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "gothic-horror-annotated": [
+   "horror-gothic"
+  ],
+  "great-expectations-annotated": [
+   "classics"
+  ],
+  "groundwork-of-the-metaphysics-of-morals-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "gulliver-s-travels-annotated": [
+   "classics"
+  ],
+  "haggard-king-solomons-mines-annotated": [
+   "adventure"
+  ],
+  "haggard-she-annotated": [
+   "adventure"
+  ],
+  "heart-of-darkness-annotated": [
+   "classics"
+  ],
+  "history-of-the-peloponnesian-war-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "hodgson-house-on-the-borderland-annotated": [
+   "horror-gothic",
+   "science-fiction"
+  ],
+  "hugo-book-1-de": [
+   "childrens"
+  ],
+  "hugo-book-1-en": [
+   "childrens"
+  ],
+  "hugo-book-1-fr": [
+   "childrens"
+  ],
+  "hugo-book-1-ru": [
+   "childrens"
+  ],
+  "hugo-book-1-uk": [
+   "childrens"
+  ],
+  "hugo-book-2-de": [
+   "childrens"
+  ],
+  "hugo-book-2-en": [
+   "childrens"
+  ],
+  "hugo-book-2-ru": [
+   "childrens"
+  ],
+  "hugo-book-2-uk": [
+   "childrens"
+  ],
+  "johann-sebastian-bach-his-life-art-and-work-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "keats-odes-and-selected-poems-annotated": [
+   "poetry"
+  ],
+  "last-and-first-men-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "last-days-of-socrates-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "lesya-ukrainka-vybrani-poezii": [
+   "poetry"
+  ],
+  "letters-from-a-stoic-annotated": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "leviathan-parts-i-ii-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "literature-and-revolution-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "little-women-annotated": [
+   "classics"
+  ],
+  "lives-of-the-eminent-philosophers-a-selection-annotated": [
+   "classics",
+   "history-biography",
+   "philosophy"
+  ],
+  "london-call-of-the-wild-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "london-scarlet-plague-annotated": [
+   "science-fiction"
+  ],
+  "london-sea-wolf-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "london-the-iron-heel-annotated": [
+   "science-fiction"
+  ],
+  "london-white-fang-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "looking-backward-2000-1887-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "madame-bovary-annotated": [
+   "classics",
+   "romance-love"
+  ],
+  "meditations-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "meditations-audiobook": [
+   "classics",
+   "philosophy"
+  ],
+  "meditations-on-first-philosophy-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "memorabilia-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "meno-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "merritt-moon-pool-annotated": [
+   "science-fiction"
+  ],
+  "michelangelo-his-works-sonnets-and-letters": [
+   "classics",
+   "history-biography"
+  ],
+  "middlemarch-annotated": [
+   "classics"
+  ],
+  "moby-dick-annotated": [
+   "classics"
+  ],
+  "mrs-dalloway-and-a-room-of-one-s-own-annotated": [
+   "classics"
+  ],
+  "mutual-aid-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "narrative-of-the-life-of-frederick-douglass-an-american-slave-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "notes-from-underground-annotated": [
+   "classics"
+  ],
+  "notes-from-underground-audiobook": [
+   "classics"
+  ],
+  "oedipus-the-king-oedipus-at-colonus-and-antigone-annotated": [
+   "classics"
+  ],
+  "on-liberty-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "paradise-lost-annotated": [
+   "classics"
+  ],
+  "paradise-lost-the-twelve-book-edition-annotated": [
+   "classics"
+  ],
+  "paul-de-teraura-fr": [
+   "science-fiction"
+  ],
+  "paul-of-teraura-en": [
+   "science-fiction"
+  ],
+  "paul-s-teraury-ru": [
+   "science-fiction"
+  ],
+  "paul-von-teraura-de": [
+   "science-fiction"
+  ],
+  "paul-z-teraury-uk": [
+   "science-fiction"
+  ],
+  "pellucidar-annotated": [
+   "adventure",
+   "classics"
+  ],
+  "phaedrus-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "poetics-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "politics-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "pride-and-prejudice-audiobook": [
+   "classics",
+   "romance-love"
+  ],
+  "principles-of-human-knowledge-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "protagoras-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "rossetti-selected-poems-annotated": [
+   "poetry"
+  ],
+  "roughing-it-in-the-bush-annotated": [
+   "classics"
+  ],
+  "second-treatise-of-government-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "selected-poems-annotated": [
+   "poetry"
+  ],
+  "sense-and-sensibility-annotated": [
+   "classics",
+   "romance-love"
+  ],
+  "serviss-edisons-conquest-of-mars-annotated": [
+   "science-fiction"
+  ],
+  "shakespeare-hamlet-annotated": [
+   "classics"
+  ],
+  "shelley-frankenstein-annotated": [
+   "horror-gothic"
+  ],
+  "shelley-selected-poems-annotated": [
+   "poetry"
+  ],
+  "shiel-the-purple-cloud-annotated": [
+   "science-fiction"
+  ],
+  "socialism-utopian-and-scientific-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "star-maker-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "stevenson-jekyll-and-hyde-annotated": [
+   "horror-gothic"
+  ],
+  "stevenson-treasure-island-annotated": [
+   "adventure"
+  ],
+  "stoker-dracula-annotated": [
+   "horror-gothic"
+  ],
+  "strange-case-of-dr-jekyll-and-mr-hyde-audiobook": [
+   "classics"
+  ],
+  "sunshine-sketches-of-a-little-town-annotated": [
+   "classics"
+  ],
+  "symposium-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "tales-of-terror-and-mystery-annotated": [
+   "classics",
+   "horror-gothic",
+   "mystery-crime"
+  ],
+  "tao-te-ching-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-aeneid-annotated": [
+   "classics"
+  ],
+  "the-annals-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "the-art-of-war-annotated": [
+   "classics"
+  ],
+  "the-awakening-and-the-yellow-wallpaper-annotated": [
+   "classics"
+  ],
+  "the-brothers-karamazov-annotated": [
+   "classics"
+  ],
+  "the-classics-reading-room": [
+   "classics"
+  ],
+  "the-communist-manifesto-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-devil-s-dictionary-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-divine-comedy-annotated": [
+   "classics"
+  ],
+  "the-food-of-the-gods-and-how-it-came-to-earth-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-gallic-war-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "the-gothic-christmas-shelf-five-great-gothic-novels-annotated": [
+   "classics"
+  ],
+  "the-great-gatsby-annotated": [
+   "classics"
+  ],
+  "the-great-gatsby-audiobook": [
+   "classics"
+  ],
+  "the-great-god-pan-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-hound-of-the-baskervilles-audiobook": [
+   "classics",
+   "mystery-crime"
+  ],
+  "the-iliad-annotated": [
+   "classics"
+  ],
+  "the-jewel-of-seven-stars-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-lair-of-the-white-worm-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-last-man-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-letters-of-mozart-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "the-lost-continent-annotated": [
+   "adventure",
+   "classics"
+  ],
+  "the-lower-depths-annotated": [
+   "classics"
+  ],
+  "the-machine-stops-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-metal-monster-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-nicomachean-ethics-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-odyssey-annotated": [
+   "classics"
+  ],
+  "the-overcoat-and-other-stories-annotated": [
+   "classics"
+  ],
+  "the-phantom-of-the-opera-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-poison-belt-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-prince-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-republic-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-revolution-betrayed-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-scarlet-letter-annotated": [
+   "classics"
+  ],
+  "the-sleeper-awakes-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-social-contract-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-souls-of-black-folk-annotated": [
+   "classics"
+  ],
+  "the-spirit-of-the-laws-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-state-and-revolution-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-time-machine-annotated": [
+   "science-fiction"
+  ],
+  "the-time-machine-audiobook": [
+   "classics"
+  ],
+  "the-turn-of-the-screw-annotated": [
+   "classics"
+  ],
+  "the-twelve-caesars-annotated": [
+   "classics",
+   "history-biography"
+  ],
+  "the-war-in-the-air-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "the-wealth-of-nations-student-selections-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "the-willows-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "the-world-set-free-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "three-dialogues-between-hylas-and-philonous-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "three-great-novels-christmas-bundle-annotated": [
+   "classics"
+  ],
+  "thus-spoke-zarathustra-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "thuvia-maid-of-mars-annotated": [
+   "adventure",
+   "classics"
+  ],
+  "twenty-thousand-leagues-under-the-seas-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "uncle-silas-a-tale-of-bartram-haugh-annotated": [
+   "classics",
+   "horror-gothic"
+  ],
+  "utilitarianism-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "utopia-annotated": [
+   "classics",
+   "philosophy"
+  ],
+  "verne-around-the-world-in-eighty-days-annotated": [
+   "adventure"
+  ],
+  "verne-earth-to-the-moon-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "verne-hector-servadac-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "verne-journey-centre-earth-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "verne-mysterious-island-annotated": [
+   "adventure",
+   "science-fiction"
+  ],
+  "walden-annotated": [
+   "classics"
+  ],
+  "we-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "wells-doctor-moreau-annotated": [
+   "classics"
+  ],
+  "wells-first-men-in-the-moon-annotated": [
+   "science-fiction"
+  ],
+  "wells-invisible-man-annotated": [
+   "classics",
+   "science-fiction"
+  ],
+  "wells-war-of-the-worlds-annotated": [
+   "science-fiction"
+  ],
+  "wells-wells-collection-annotated": [
+   "science-fiction"
+  ],
+  "white-nights-annotated": [
+   "classics"
+  ],
+  "wilde-dorian-gray-annotated": [
+   "horror-gothic"
+  ]
+ }
+}

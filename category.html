@@ -51,6 +51,24 @@
     <a href="basket.html" data-bw-basket-slot="band">Cart<span data-bw-basket-count></span></a>
   </nav>
 </header>
+<style>
+.catmenu{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:10px 14px}
+.catmenu a{color:#0A2458;font-weight:700;font-size:15px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
+.catmenu a:hover{background:#FFD500;border-color:#FFD500}
+</style>
+<nav class="catmenu" aria-label="Book categories">
+<a href="/category.html?cat=classics">Classics</a>
+<a href="/category.html?cat=philosophy">Philosophy</a>
+<a href="/category.html?cat=science-fiction">Science Fiction</a>
+<a href="/category.html?cat=horror-gothic">Horror &amp; Gothic</a>
+<a href="/category.html?cat=adventure">Adventure</a>
+<a href="/category.html?cat=mystery-crime">Mystery &amp; Crime</a>
+<a href="/category.html?cat=romance-love">Romance &amp; Love</a>
+<a href="/category.html?cat=poetry">Poetry</a>
+<a href="/category.html?cat=history-biography">History, Lives &amp; Letters</a>
+<a href="/category.html?cat=childrens">Children's</a>
+</nav>
+
 <main>
   <div class="crumb"><a href="index.html">Store</a> › <span id="crumbCat"></span></div>
   <h1 id="h">Category</h1>
@@ -71,19 +89,45 @@
   // the shared dictionary (bw-i18n.js).
   var PER_PAGE = 20;
   var KEYS = ['all', 'books', 'kids', 'video', 'art', 'services', 'gifts'];
+  /* Book genre categories (Dec 21, 2026, Dmitri's order — a library-style
+     category menu): membership lives in categories.json, built from the
+     products' own sections, the Reading Room shelves, and documented
+     author/title lists. Only genres the catalogue really holds exist. */
+  var GENRE_LABELS = {
+    'classics': 'Classics',
+    'philosophy': 'Philosophy',
+    'science-fiction': 'Science Fiction',
+    'horror-gothic': 'Horror & Gothic',
+    'adventure': 'Adventure',
+    'mystery-crime': 'Mystery & Crime',
+    'romance-love': 'Romance & Love',
+    'poetry': 'Poetry',
+    'history-biography': 'History, Lives & Letters',
+    'childrens': "Children's"
+  };
   var q = new URLSearchParams(window.location.search);
   var cat = q.get('cat') || 'all';
-  if (KEYS.indexOf(cat) === -1) cat = 'all';
+  var isGenre = Object.prototype.hasOwnProperty.call(GENRE_LABELS, cat);
+  if (!isGenre && KEYS.indexOf(cat) === -1) cat = 'all';
   var page = parseInt(q.get('page') || '1', 10);
   if (!(page >= 1)) page = 1;
   document.documentElement.lang = curLang;
-  var name = cat === 'all' ? t('catAll') : catLabel(cat);
+  var name = isGenre ? GENRE_LABELS[cat] : (cat === 'all' ? t('catAll') : catLabel(cat));
   document.getElementById('h').textContent = name;
   document.getElementById('crumbCat').textContent = name;
   document.title = name + ' — Blacksmith & Witches';
   function hrefFor(n) { return 'category.html?cat=' + encodeURIComponent(cat) + '&page=' + n; }
-  fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
-    var mine = items.filter(function (x) { return x.status === 'approved' && (cat === 'all' || x.category === cat); });
+  function genreMap() {
+    if (!isGenre) return Promise.resolve(null);
+    return fetch('categories.json').then(function (r) { return r.json(); }).then(function (d) { return (d && d.bySlug) || {}; }).catch(function () { return {}; });
+  }
+  Promise.all([fetch('doors.json').then(function (r) { return r.json(); }), genreMap()]).then(function (res) {
+    var items = res[0], gmap = res[1];
+    var mine = items.filter(function (x) {
+      if (x.status !== 'approved') return false;
+      if (isGenre) return ((gmap && gmap[x.slug]) || []).indexOf(cat) !== -1;
+      return cat === 'all' || x.category === cat;
+    });
     mine.sort(function (a, b) { return b.id - a.id; }); // newest first, the front grid's default order
     var total = mine.length;
     document.getElementById('sub').textContent = pluralText('result', total);

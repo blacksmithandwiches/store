@@ -32,6 +32,7 @@ a{color:inherit;text-decoration:none}
 .bw-chips-label{font-size:12px;font-weight:700;color:var(--muted)}
 .bw-chip{border:1px solid var(--border);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;cursor:pointer}
 .bw-chip:hover{border-color:var(--blue);color:var(--blue)}
+.bw-chip[aria-pressed="true"]{background:#005BBB;border-color:#005BBB;color:#fff}
 .bw-results-section{padding:24px 0 56px}
 .bw-status-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--blue);border-radius:10px;margin-bottom:22px;font-size:14px}
 .bw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
@@ -267,6 +268,24 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     })();
     </script>
   </header>
+<style>
+.catmenu{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:10px 14px}
+.catmenu a{color:#0A2458;font-weight:700;font-size:15px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
+.catmenu a:hover{background:#FFD500;border-color:#FFD500}
+</style>
+<nav class="catmenu" aria-label="Book categories">
+<a href="/category.html?cat=classics">Classics</a>
+<a href="/category.html?cat=philosophy">Philosophy</a>
+<a href="/category.html?cat=science-fiction">Science Fiction</a>
+<a href="/category.html?cat=horror-gothic">Horror &amp; Gothic</a>
+<a href="/category.html?cat=adventure">Adventure</a>
+<a href="/category.html?cat=mystery-crime">Mystery &amp; Crime</a>
+<a href="/category.html?cat=romance-love">Romance &amp; Love</a>
+<a href="/category.html?cat=poetry">Poetry</a>
+<a href="/category.html?cat=history-biography">History, Lives &amp; Letters</a>
+<a href="/category.html?cat=childrens">Children's</a>
+</nav>
+
 <main>
   <section class="bw-search-hero">
     <div class="bw-container">
@@ -286,6 +305,20 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <button type="button" class="bw-chip" data-q="Meditations">Meditations</button>
         <button type="button" class="bw-chip" data-q="Tao Te Ching">Tao Te Ching</button>
         <button type="button" class="bw-chip" data-q="Dostoevsky">Dostoevsky</button>
+      </div>
+      <div class="bw-chips" id="bwCatChips">
+        <span class="bw-chips-label">Category:</span>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="all" aria-pressed="true">All categories</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="classics" aria-pressed="false">Classics</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="philosophy" aria-pressed="false">Philosophy</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="science-fiction" aria-pressed="false">Science Fiction</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="horror-gothic" aria-pressed="false">Horror &amp; Gothic</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="adventure" aria-pressed="false">Adventure</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="mystery-crime" aria-pressed="false">Mystery &amp; Crime</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="romance-love" aria-pressed="false">Romance &amp; Love</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="poetry" aria-pressed="false">Poetry</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="history-biography" aria-pressed="false">History, Lives &amp; Letters</button>
+        <button type="button" class="bw-chip bw-cat-chip" data-cat="childrens" aria-pressed="false">Children's</button>
       </div>
     </div>
   </section>
@@ -320,6 +353,16 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   var BW_PER_PAGE = 24;
   var bwPage = 1;
   var bwLastQuery = null;
+  /* Category filter (Dec 21, 2026, Dmitri's order): search inside one
+     book category. Membership comes from /categories.json (byId),
+     built from the products' sections, the Reading Room shelves and
+     documented author/title lists. 'all' = the whole catalogue. */
+  var bwCat = 'all';
+  var BW_CATMAP = null;
+  fetch('/categories.json').then(function (r) { return r.json(); }).then(function (d) {
+    BW_CATMAP = (d && d.byId) || {};
+    renderResults();
+  }).catch(function () { BW_CATMAP = {}; });
 
   function normalize(str) {
     return (str || '').toString().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
@@ -680,6 +723,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   function syncUrl(query) {
     var url = new URL(window.location.href);
     if (query) { url.searchParams.set('q', query); } else { url.searchParams.delete('q'); }
+    if (bwCat && bwCat !== 'all') { url.searchParams.set('cat', bwCat); } else { url.searchParams.delete('cat'); }
     if (bwPage > 1) { url.searchParams.set('page', String(bwPage)); } else { url.searchParams.delete('page'); }
     window.history.replaceState({}, '', url.toString());
   }
@@ -737,6 +781,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         return tokens.every(function (tk) { return bwTokenHit(tk, hay, hayF); });
       });
     }
+    if (bwCat !== 'all' && BW_CATMAP) {
+      matches = matches.filter(function (item) {
+        var keys = BW_CATMAP[item.id] || BW_CATMAP[String(item.id)] || [];
+        return keys.indexOf(bwCat) !== -1;
+      });
+    }
     if (!tokens.length) {
       statusText.innerHTML = t('srchShowingAll').replace('{n}', '<strong>' + matches.length + '</strong>');
     } else {
@@ -792,9 +842,24 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
   form.addEventListener('submit', function (e) { e.preventDefault(); renderResults(); });
   input.addEventListener('input', renderResults);
   clearBtn.addEventListener('click', function () { input.value = ''; renderResults(); input.focus(); });
-  document.querySelectorAll('.bw-chip').forEach(function (chip) {
+  document.querySelectorAll('.bw-chip[data-q]').forEach(function (chip) {
     chip.addEventListener('click', function () { input.value = chip.getAttribute('data-q') || ''; renderResults(); input.focus(); });
   });
+  var bwCatChips = document.querySelectorAll('.bw-cat-chip');
+  function bwSetCat(cat) {
+    bwCat = cat || 'all';
+    bwPage = 1;
+    bwCatChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-cat') === bwCat ? 'true' : 'false'); });
+    renderResults();
+  }
+  bwCatChips.forEach(function (chip) {
+    chip.addEventListener('click', function () { bwSetCat(chip.getAttribute('data-cat')); });
+  });
+  var initialCat = new URLSearchParams(window.location.search).get('cat') || 'all';
+  if (initialCat !== 'all') {
+    bwCat = initialCat;
+    bwCatChips.forEach(function (c) { c.setAttribute('aria-pressed', c.getAttribute('data-cat') === bwCat ? 'true' : 'false'); });
+  }
   var initialQ = new URLSearchParams(window.location.search).get('q') || '';
   if (initialQ) { input.value = initialQ; }
   var initialPage = parseInt(new URLSearchParams(window.location.search).get('page') || '1', 10);

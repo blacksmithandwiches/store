@@ -60,7 +60,7 @@
    fetched. Fetch strategy is unchanged: navigations network-first
    (cache only as the offline fallback), cart machinery and
    bw-smart-search.js network-first, other subresources cache-first. */
-const CACHE = 'bw-shell-v21'; /* v21 (Dec 21, 2026): Phase 1 item pages — shelf strip, bundle offers, free-sample reader, reader reviews. The samples data files (samples-index.json, /samples/*.json) join the network-first set below so a newly shelved book's sample can never be stranded in a returning visitor's cache. */
+const CACHE = 'bw-shell-v22'; /* v22 (Dec 21, 2026): book category menu on the front/search/category/item pages, genre category pages (categories.json), and search-within-category on search.html. categories.json joins the network-first set below. (v21, same day: Phase 1 item pages — shelf strip, bundle offers, free-sample reader, reader reviews; samples data files network-first.) */
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
@@ -90,7 +90,7 @@ self.addEventListener('fetch', (event) => {
      (v14): a stale copy of any of these breaks buying, which is the
      one thing the store must never do. The cache answers only when
      the network itself is down. */
-  if (/\/(basket\.js|basket\.html|doors\.json|search-catalogue\.json|bw-smart-search\.js|samples-index\.json)$/.test(url.pathname) || url.pathname.indexOf('/samples/') === 0) {
+  if (/\/(basket\.js|basket\.html|doors\.json|search-catalogue\.json|bw-smart-search\.js|samples-index\.json|categories\.json)$/.test(url.pathname) || url.pathname.indexOf('/samples/') === 0) {
     event.respondWith(
       fetch(event.request)
         .then((res) => {
