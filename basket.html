@@ -113,7 +113,13 @@
       if (!p.basket_eligible) return;
       total += Number(p.price); count++;
       var row = document.createElement('div'); row.className = 'item';
-      row.innerHTML = (p.cover ? '<img src="' + p.cover + '" alt="">' : '') +
+            function bwThumb(u) {
+        u = String(u || '').trim();
+        var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+        if (!m) return u;
+        return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+      }
+row.innerHTML = (p.cover ? '<img src="' + bwThumb(p.cover) + '" data-full="' + p.cover + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-full\')" alt="">' : '') +
         '<div><div class="t"></div><div class="c"></div></div>' +
         '<div class="p">' + money(p.price) + ' CAD</div>';
       row.querySelector('.t').textContent = p.title;

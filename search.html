@@ -40,7 +40,7 @@ a{color:inherit;text-decoration:none}
 .bw-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .bw-pill{display:inline-block;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px;background:var(--yellow);color:var(--ink)}
 .bw-price{font-size:14px;font-weight:900;color:var(--blue)}
-.bw-cover{width:128px;height:192px;object-fit:cover;border-radius:8px;border:1px solid var(--border);margin-bottom:10px}
+.bw-cover{width:180px;height:270px;max-width:100%;object-fit:cover;border-radius:8px;border:1px solid var(--border);margin-bottom:10px}
 .bw-card h2{margin:0 0 4px;font-size:18px;font-weight:900;line-height:1.25}
 .bw-author{margin:0 0 8px;font-size:13px;font-weight:700}
 .bw-desc{margin:0;font-size:13px;color:var(--muted)}
@@ -807,7 +807,13 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
       var isFree = Number(item.price) === 0;
       var price = isFree ? t('srchFree') : '$' + Number(item.price).toFixed(2);
       var action = item.category === 'video' ? t('srchWatch') : (isFree ? t('srchGet') : t('srchBuy'));
-      var cover = item.cover ? '<img class="bw-cover" src="' + escapeHtml(item.cover) + '" alt="" loading="lazy" />' : '';
+      function bwThumb(u) {
+        u = String(u || '').trim();
+        var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+        if (!m) return u;
+        return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+      }
+      var cover = item.cover ? '<img class="bw-cover" src="' + escapeHtml(bwThumb(item.cover)) + '" data-full="' + escapeHtml(item.cover) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-full\')" alt="" loading="lazy" />' : '';
       var formats = (item.formats && item.formats.length) ? '<p class="bw-formats">' + escapeHtml(item.formats.join(' • ')) + '</p>' : '';
       return '<article class="bw-card"><div>' +
         '<div class="bw-card-top"><span class="bw-pill">' + escapeHtml(item.badge || catText(item.category)) + '</span><span class="bw-price">' + price + '</span></div>' +

@@ -60,7 +60,7 @@
    fetched. Fetch strategy is unchanged: navigations network-first
    (cache only as the offline fallback), cart machinery and
    bw-smart-search.js network-first, other subresources cache-first. */
-const CACHE = 'bw-shell-v22'; /* v22 (Dec 21, 2026): book category menu on the front/search/category/item pages, genre category pages (categories.json), and search-within-category on search.html. categories.json joins the network-first set below. (v21, same day: Phase 1 item pages — shelf strip, bundle offers, free-sample reader, reader reviews; samples data files network-first.) */
+const CACHE = 'bw-shell-v23'; /* v23 (Dec 21, 2026): unified cover sizes — listing cards 180x270 with light /thumbs/ derivatives, item page cover 300x450. */ /* v22 (Dec 21, 2026): book category menu on the front/search/category/item pages, genre category pages (categories.json), and search-within-category on search.html. categories.json joins the network-first set below. (v21, same day: Phase 1 item pages — shelf strip, bundle offers, free-sample reader, reader reviews; samples data files network-first.) */
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE).then((cache) => cache.addAll(['/'])).then(() => self.skipWaiting())
