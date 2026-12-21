@@ -34,6 +34,37 @@
   .basketBtn{background:var(--yellow);color:var(--dark);border:none;font-weight:900;border-radius:999px;padding:13px 16px;cursor:pointer;font-size:17px}
   .buyNowBtn{display:block;text-align:center;background:var(--blue);color:#fff;font-weight:900;border-radius:999px;padding:13px 16px;font-size:17px;text-decoration:none}
   .wait{color:var(--mut);text-align:center;padding:40px 0}
+  .below{margin-top:48px}
+  .below h2{font-size:25px;color:var(--dark);margin:0 0 14px;padding-bottom:6px;border-bottom:3px solid var(--yellow)}
+  .strip{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 16px}
+  .strip a.card{flex:0 0 138px;text-decoration:none;color:var(--ink)}
+  .strip a.card img{width:138px;height:207px;object-fit:cover;border-radius:8px;border:1px solid var(--line);box-shadow:0 4px 12px rgba(10,36,88,.10)}
+  .strip a.card .t{display:block;font-size:15px;font-weight:700;line-height:1.3;margin-top:7px}
+  .strip a.card .p{display:block;color:var(--dark);font-weight:900;font-size:15px;margin-top:2px}
+  .bundle{display:flex;gap:20px;flex-wrap:wrap;align-items:center;border:2px solid var(--yellow);background:#fffdf0;border-radius:12px;padding:18px 20px;margin-bottom:40px}
+  .bundle img{width:104px;height:156px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+  .bundle .binfo{flex:1;min-width:240px}
+  .bundle .binfo .bt{font-size:20px;font-weight:900;color:var(--dark);line-height:1.25}
+  .bundle .binfo .bn{color:var(--mut);font-size:15px;margin-top:5px}
+  .bundle .buy{display:inline-block;margin-top:12px;background:var(--blue);color:#fff;font-weight:900;text-decoration:none;border-radius:999px;padding:12px 22px;font-size:16px}
+  .sample{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:#fffef8;margin-bottom:40px}
+  .sample .openBtn{background:var(--yellow);color:var(--dark);border:none;font-weight:900;border-radius:999px;padding:12px 22px;cursor:pointer;font-size:16px}
+  .sample .reader{display:none;margin-top:16px;max-height:460px;overflow-y:auto;border-top:1px solid var(--line);padding-top:14px}
+  .sample .reader.open{display:block}
+  .sample .reader p{margin:0 0 12px}
+  .sample .chap{font-weight:900;color:var(--dark);font-size:19px;margin-bottom:10px}
+  .sample .more{font-size:15px;color:var(--mut)}
+  .rev{border-top:1px solid var(--line);padding:14px 0}
+  .rev .who{font-weight:900;color:var(--dark)}
+  .rev .stars{color:#d9930d;letter-spacing:2px;font-size:16px}
+  .rev .when{color:var(--mut);font-size:13px;margin-left:8px}
+  .rev .txt{margin-top:4px;white-space:pre-line}
+  .revAvg{font-size:17px;margin-bottom:6px}
+  .revForm{margin-top:18px;max-width:560px}
+  .revForm label{display:block;font-weight:700;font-size:15px;margin:12px 0 4px}
+  .revForm input,.revForm select,.revForm textarea{width:100%;font:inherit;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .revForm button{margin-top:14px;background:var(--blue);color:#fff;border:none;font-weight:900;border-radius:999px;padding:12px 24px;cursor:pointer;font-size:16px}
+  .revMsg{margin-top:10px;font-size:15px;color:var(--mut)}
   footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
 </style>
 </head>
@@ -93,7 +124,8 @@
       '<div class="desc"></div>' +
       '<div class="doors">' + detailsHtml + doorHtml + '</div>' +
       '<div class="doors" id="basketDoor"></div>' +
-      '</div></div>';
+      '</div></div>' +
+      '<div class="below" id="below"></div>';
     box.querySelector('h1').textContent = p.title;
     box.querySelector('.by').textContent = 'by ' + p.creator;
     box.querySelector('.desc').textContent = p.description || '';
@@ -113,6 +145,163 @@
       note.style.cssText = 'font-size:14px;color:var(--mut);margin:0';
       note.textContent = 'Cart items check out together in one payment — promotion codes apply to the whole cart.';
       document.getElementById('basketDoor').appendChild(note);
+    }
+
+    /* ---- Phase 1 (Dec 21, 2026): shelf strip, bundle offers, free
+       sample reader, reader reviews. Books only; every fact below comes
+       from doors.json, the Reading Room samples, or the reviews table —
+       nothing is invented. ---- */
+    var below = document.getElementById('below');
+    var isBook = (p.category === 'books' || p.category === 'kids');
+    function esc(s) { return String(s == null ? '' : s).replace(/</g, '&lt;').replace(/"/g, '&quot;'); }
+    function section(title) {
+      var s = document.createElement('section');
+      var h = document.createElement('h2'); h.textContent = title;
+      s.appendChild(h); below.appendChild(s); return s;
+    }
+
+    if (isBook) {
+      /* 1 — MORE FROM THIS SHELF: other approved books in the same section */
+      var shelf = items.filter(function (x) {
+        return x.id !== p.id && x.status === 'approved' && x.section === p.section &&
+          (x.category === 'books' || x.category === 'kids') && x.cover;
+      }).slice(0, 10);
+      if (shelf.length >= 3) {
+        var sShelf = section('More from this shelf — ' + p.section);
+        var strip = document.createElement('div'); strip.className = 'strip';
+        strip.innerHTML = shelf.map(function (x) {
+          return '<a class="card" href="/item/' + esc(x.slug) + '"><img src="' + esc(x.cover) + '" alt="Cover of ' + esc(x.title) + '"><span class="t">' + esc(x.title) + '</span><span class="p">$' + Number(x.price).toFixed(2) + ' CAD</span></a>';
+        }).join('');
+        sShelf.appendChild(strip);
+      }
+
+      /* 2 — BUNDLE OFFERS: this book stands inside a live bundle.
+         Membership and the "bought separately" figures are taken from
+         the bundles' own store descriptions (verified Dec 21, 2026);
+         price and buy link are read live from the bundle's own row. */
+      var BUNDLE_MEMBERS = {
+        'stoker-dracula-annotated': [246, 208],
+        'shelley-frankenstein-annotated': [246],
+        'the-jewel-of-seven-stars-annotated': [246],
+        'the-lair-of-the-white-worm-annotated': [246],
+        'uncle-silas-a-tale-of-bartram-haugh-annotated': [246],
+        'crime-and-punishment-annotated': [208],
+        'bronte-jane-eyre-annotated': [208]
+      };
+      var BUNDLE_NOTES = {
+        246: 'All five Gothic novels together in one download — a Christmas offer until December 25, 2026. Bought singly in this store, the five cost $27.25.',
+        208: 'All three novels together in one download. Bought separately in this store, the three cost $18.35.'
+      };
+      (BUNDLE_MEMBERS[p.slug] || []).forEach(function (bid) {
+        var b = items.find(function (x) { return x.id === bid && x.status === 'approved'; });
+        if (!b) return;
+        var bDoor = (b.doors || []).find(function (d) { return d.kind === 'stripe'; });
+        if (!bDoor) return;
+        var sB = section('Save with the bundle');
+        var card = document.createElement('div'); card.className = 'bundle';
+        card.innerHTML =
+          (b.cover ? '<img src="' + esc(b.cover) + '" alt="Cover of ' + esc(b.title) + '">' : '') +
+          '<div class="binfo"><div class="bt">' + esc(b.title) + '</div>' +
+          '<div class="bn">' + esc(BUNDLE_NOTES[bid] || '') + '</div>' +
+          '<a class="buy" href="' + esc(bDoor.url) + '" target="_blank" rel="noopener">Buy the bundle — $' + Number(b.price).toFixed(2) + ' CAD</a></div>';
+        sB.appendChild(card);
+      });
+
+      /* 3 — FREE SAMPLE: the opening chapter of the whole book as it
+         stands in the Reading Room; the panel exists only where a
+         whole copy is really shelved (samples-index.json). */
+      fetch('/samples-index.json').then(function (r) { return r.json(); }).then(function (idx) {
+        var rr = idx[p.slug];
+        if (!rr) return;
+        var sS = section('Read a free sample');
+        var panel = document.createElement('div'); panel.className = 'sample';
+        var btn = document.createElement('button'); btn.className = 'openBtn'; btn.textContent = 'Read the opening chapter — free';
+        var reader = document.createElement('div'); reader.className = 'reader';
+        panel.appendChild(btn); panel.appendChild(reader);
+        var loaded = false;
+        btn.addEventListener('click', function () {
+          if (reader.classList.contains('open')) { reader.classList.remove('open'); btn.textContent = 'Read the opening chapter — free'; return; }
+          reader.classList.add('open'); btn.textContent = 'Close the sample';
+          if (loaded) return;
+          loaded = true;
+          reader.innerHTML = '<p>Loading the sample…</p>';
+          fetch('/samples/' + rr + '.json').then(function (r) { return r.json(); }).then(function (sm) {
+            reader.innerHTML = '';
+            var ch = document.createElement('div'); ch.className = 'chap'; ch.textContent = sm.chapter;
+            reader.appendChild(ch);
+            sm.paragraphs.forEach(function (t) {
+              var par = document.createElement('p'); par.textContent = t; reader.appendChild(par);
+            });
+            var more = document.createElement('p'); more.className = 'more';
+            more.innerHTML = 'This book stands whole and free in our Reading Room — <a href="' + esc(sm.source) + '" target="_blank" rel="noopener">keep reading it there</a>, no signup.';
+            reader.appendChild(more);
+          }).catch(function () { reader.innerHTML = '<p>The sample could not be loaded. The whole book stands free in the Reading Room.</p>'; });
+        });
+        sS.appendChild(panel);
+      }).catch(function () { /* no sample index — no panel, by design */ });
+
+      /* 4 — READER REVIEWS: real submissions only, from the
+         product_reviews table (approved rows are public; new reviews
+         land unapproved and appear once checked). An empty or missing
+         table shows the honest empty state. */
+      var SB = 'https://qmamsagrouzkldylxrqk.supabase.co';
+      var SBK = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFtYW1zYWdyb3V6a2xkeWx4cnFrIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ0MzMxNDgsImV4cCI6MjExMDAwOTE0OH0.YJKjJbRvJ5XkVAMWuB-1_CAKmNn47smSVy4_I4foj2I';
+      var sR = section('Reader reviews');
+      var revList = document.createElement('div');
+      var empty = document.createElement('p'); empty.className = 'revMsg';
+      empty.textContent = 'No reviews yet — be the first to review this book.';
+      revList.appendChild(empty); sR.appendChild(revList);
+      function starStr(n) { var s = ''; for (var i = 0; i < 5; i++) s += i < n ? '★' : '☆'; return s; }
+      fetch(SB + '/rest/v1/product_reviews?product_id=eq.' + encodeURIComponent(p.id) + '&approved=eq.true&order=created_at.desc&select=reviewer_name,rating,review_text,created_at', {
+        headers: { apikey: SBK, Authorization: 'Bearer ' + SBK }
+      }).then(function (r) { if (!r.ok) throw new Error('reviews'); return r.json(); }).then(function (rows) {
+        if (!rows || !rows.length) return;
+        revList.innerHTML = '';
+        var sum = 0; rows.forEach(function (x) { sum += Number(x.rating) || 0; });
+        var avg = document.createElement('p'); avg.className = 'revAvg';
+        avg.innerHTML = '<span class="stars">' + starStr(Math.round(sum / rows.length)) + '</span> <strong>' + (sum / rows.length).toFixed(1) + ' out of 5</strong> — ' + rows.length + (rows.length === 1 ? ' review' : ' reviews');
+        revList.appendChild(avg);
+        rows.forEach(function (x) {
+          var d = document.createElement('div'); d.className = 'rev';
+          var head = document.createElement('div');
+          var who = document.createElement('span'); who.className = 'who'; who.textContent = x.reviewer_name;
+          var st = document.createElement('span'); st.className = 'stars'; st.textContent = ' ' + starStr(Number(x.rating) || 0);
+          var when = document.createElement('span'); when.className = 'when'; when.textContent = String(x.created_at || '').slice(0, 10);
+          head.appendChild(who); head.appendChild(st); head.appendChild(when);
+          var txt = document.createElement('div'); txt.className = 'txt'; txt.textContent = x.review_text;
+          d.appendChild(head); d.appendChild(txt); revList.appendChild(d);
+        });
+      }).catch(function () { /* table not live yet — the empty state stands */ });
+      var form = document.createElement('form'); form.className = 'revForm';
+      form.innerHTML =
+        '<label for="rvName">Your name</label><input id="rvName" maxlength="80" required>' +
+        '<label for="rvStars">Your rating</label><select id="rvStars"><option value="5">5 — excellent</option><option value="4">4 — good</option><option value="3">3 — fair</option><option value="2">2 — poor</option><option value="1">1 — bad</option></select>' +
+        '<label for="rvText">Your review</label><textarea id="rvText" rows="4" maxlength="2000" required></textarea>' +
+        '<button type="submit">Send your review</button><p class="revMsg" id="rvMsg">Reviews appear here once they have been checked — nothing is posted unmoderated.</p>';
+      sR.appendChild(form);
+      form.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        var msg = document.getElementById('rvMsg');
+        var payload = {
+          product_id: p.id, product_slug: p.slug,
+          reviewer_name: document.getElementById('rvName').value.trim(),
+          rating: Number(document.getElementById('rvStars').value),
+          review_text: document.getElementById('rvText').value.trim()
+        };
+        if (!payload.reviewer_name || !payload.review_text) { msg.textContent = 'Please write your name and a few words of review.'; return; }
+        msg.textContent = 'Sending…';
+        fetch(SB + '/rest/v1/product_reviews', {
+          method: 'POST',
+          headers: { apikey: SBK, Authorization: 'Bearer ' + SBK, 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+          body: JSON.stringify(payload)
+        }).then(function (r) {
+          if (!r.ok) throw new Error('send');
+          form.reset();
+          msg.textContent = 'Thank you — your review was received and will appear here once it has been checked.';
+        }).catch(function () {
+          msg.textContent = 'Your review could not be sent just now — please try again later.';
+        });
+      });
     }
   }).catch(function () { box.textContent = 'The store list could not be loaded. Please reload the page.'; });
 })();
