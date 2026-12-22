@@ -8076,6 +8076,31 @@
   ]
  },
  {
+  "id": 303,
+  "slug": "the-jungle-book-annotated",
+  "title": "The Jungle Book (Annotated)",
+  "creator": "Rudyard Kipling",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 194",
+  "cover": "https://keplers-catalogue.vercel.app/covers/kipling-jungle-book.jpg",
+  "description": "Rudyard Kipling's The Jungle Book complete and unabridged — the seven stories with their songs, fourteen units entire (50,758 words of text), as carried by Project Gutenberg eBook #236, verified in-file. First published in 1894. Mowgli's Brothers, Kaa's Hunting and “Tiger! Tiger!” tell how the man-cub, fleeing Shere Khan the tiger, is taken into the Seeonee Wolf Pack, taught the Law of the Jungle by Baloo the bear, bought and guarded by Bagheera the black panther, and rescued by Kaa the python from the Monkey People of the Cold Lairs — until he goes down to the village of men and learns what it costs to belong to two worlds. With them stand The White Seal, “Rikki-Tikki-Tavi”, Toomai of the Elephants and Her Majesty's Servants, each story with its song. With an original introduction (778 words), a note on the texts, eight editor's notes, a life of Kipling with a chronology, and a reading guide — 3,746 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — the grey wolves of the Seeonee Pack standing in the jungle at dusk, and a black panther resting on a leaning tree trunk above them, amber light breaking through the canopy. Blacksmith & Witches Classics, Volume 194. Delivered as an EPUB file (995,152 bytes, sha256 df0d3c2e34a79fb1602dbedfddc1288c1aba21180f4e7e91bf172bcba1ab18a5) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cIbJ12gLbVH3Mm05j3VD2v"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
