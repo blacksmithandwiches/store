@@ -8126,6 +8126,31 @@
   ]
  },
  {
+  "id": 305,
+  "slug": "notre-dame-de-paris-annotated",
+  "title": "Notre-Dame de Paris (Annotated)",
+  "creator": "Victor Hugo",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 205",
+  "cover": "https://keplers-catalogue.vercel.app/covers/hugo-notre-dame.jpg",
+  "description": "Victor Hugo's Notre-Dame de Paris complete in Isabel F. Hapgood's translation — Hugo's Preface, the eleven Books with their fifty-nine chapters and printed headings entire (182,705 words of text), and Hugo's Note Added to the Definitive Edition, as carried by Project Gutenberg eBook #2610, verified in-file including the translator credit. Paris, 1482: in a dark corner of one of the cathedral's towers a hand has carved a single Greek word — ANANKE, fate — and upon that word Hugo founded the novel in which a cathedral is the hero. Quasimodo, the deaf and deformed bell-ringer, is crowned Pope of the Fools; Esmeralda, the gipsy dancer, is loved by the bell-ringer, by the archdeacon Claude Frollo, whose passion turns to fury, and by the handsome, empty Captain Phoebus, whom she loves. Around them Hugo raises the whole of medieval Paris — the Cour des Miracles, the Rat-Hole, the sanctuary of the church, the scaffold — and the great chapters in which the city itself speaks, among them 'A Bird's-Eye View of Paris' and 'This Will Kill That.' With an original introduction (876 words), a note on the texts, eight editor's notes, a life of Hugo with a chronology, and a reading guide — 3,115 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — Notre-Dame Cathedral at dawn, its twin towers and great rose window rising above the rooftops of medieval Paris, stone gargoyles and chimeras perched on the cathedral gallery in the right foreground, the Seine below with a stone bridge, golden dawn light breaking through dark storm clouds. Blacksmith & Witches Classics, Volume 205. Delivered as an EPUB file (1,881,261 bytes, sha256 385e41d6e1880853d364be97cf3387bdb64a3c162e39e2ead1ff2a7fa1011559) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/4gMfZh6x12l75UucS53VD2x"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
