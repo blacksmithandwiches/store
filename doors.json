@@ -8151,6 +8151,31 @@
   ]
  },
  {
+  "id": 306,
+  "slug": "les-mis-rables-annotated",
+  "title": "Les Misérables (Annotated)",
+  "creator": "Victor Hugo",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 206",
+  "cover": "https://keplers-catalogue.vercel.app/covers/hugo-les-miserables.jpg",
+  "description": "Victor Hugo's Les Misérables complete in Isabel F. Hapgood's translation — Hugo's Preface, the five Volumes (Fantine, Cosette, Marius, Saint-Denis, Jean Valjean) with their forty-eight Books and three hundred and sixty-five chapters and printed headings entire (558,669 words of text), and Hugo's Letter to M. Daelli, as carried by Project Gutenberg eBook #135, verified in-file including the translator credit. Jean Valjean, who stole a loaf of bread for his sister's starving children, serves nineteen years in the galleys — and is given back his soul in one night by a bishop who answers his theft of the silver with the gift of the candlesticks. Across twenty years the law, in the person of Inspector Javert, hunts the man the Bishop made; through the sewers and the barricades of Paris, Valjean carries his foster-daughter Cosette's whole future on his back — Waterloo, the convent of Petit-Picpus, Fantine, Gavroche, Marius, Éponine, and the barricade of the Rue de la Chanvrerie all stand in these pages entire. With an original introduction (888 words), a note on the texts, eleven editor's notes, a life of Hugo with a chronology, and a reading guide — 3,653 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — a tall, gaunt man in a dark worn coat standing on a Paris barricade of paving stones, barrels, beams and a broken cart, his arm held protectively around a small girl in a plain blue-grey dress, the rooftops and chimneys of old Paris and a tall Gothic spire behind them, golden dawn light breaking through dark storm clouds. Blacksmith & Witches Classics, Volume 206. Delivered as an EPUB file (4,537,430 bytes, sha256 3bb054e56ec9fb7c7a809ed0101db37ff7bafa2ab324a0c6074223263433da50) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/bJe8wPf3x1h3er0g4h3VD2y"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
