@@ -8101,6 +8101,31 @@
   ]
  },
  {
+  "id": 304,
+  "slug": "midnight-freight-blues-guitar-loops-vol-1",
+  "title": "Midnight Freight — Blues Guitar Loops Vol. 1",
+  "creator": "Dima Grossman",
+  "category": "music",
+  "section": "Music",
+  "price": 29.45,
+  "formats": [
+   "Digital Download — WAV Loops (ZIP)"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches — Guitar Loops by Dima Grossman",
+  "cover": "https://keplers-catalogue.vercel.app/covers/midnight-freight-loops.jpg",
+  "description": "Midnight Freight — Blues Guitar Loops Vol. 1. Thirty-two seamless guitar loops cut from Dima Grossman's own recorded performances: a slow blues in E minor, a railroad song, a rock-and-roll riff, a work song — real guitar played live in a room, the room still in the sound. 44.1 kHz / 16-bit WAV, organised in folders by key (E minor, E, G, G minor, D, A), tempos measured from the audio and printed in every file name (54–139 BPM). Mostly 4-bar loops, with one 8-bar lead stretch and one 2-bar riff. Licence: royalty-free in your own released music, commercial use included, forever; the loops themselves may not be resold or redistributed; the artist keeps authorship of the underlying performances. Hear it first — a free demo preview stitched from seven of the loops: https://pub-4cd51a2f25e7446a89ee7d1021df853e.r2.dev/packs/MidnightFreight-Demo-Preview.mp3 Delivered as a ZIP file (58,511,129 bytes, sha256 c3144177c4df77e08912a2fc0a8602b300fbcec0bb7048152a205f329c3f0860) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZu00jg7Bf7TciS3hv3VD2w"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
