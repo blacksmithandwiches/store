@@ -8176,6 +8176,31 @@
   ]
  },
  {
+  "id": 307,
+  "slug": "war-and-peace-annotated",
+  "title": "War and Peace (Annotated)",
+  "creator": "Leo Tolstoy",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 207",
+  "cover": "https://keplers-catalogue.vercel.app/covers/tolstoy-war-and-peace.jpg",
+  "description": "Leo Tolstoy's War and Peace complete in Louise and Aylmer Maude's translation — the fifteen Books with their three hundred and sixty-five chapters and printed headings entire, the First Epilogue, and the Second Epilogue (560,345 words of text), as carried by Project Gutenberg eBook #2600, verified in-file including the translator credit. Pierre Bezúkhov, awkward, enormous-hearted, and suddenly rich, blunders through a disastrous marriage, Freemasonry, and a burning city toward wisdom; Prince Andréi Bolkónski falls beneath the sky at Austerlitz and learns what glory is worth; and Natásha Rostóva, thirteen when we meet her, carries the book's whole argument about life in her dancing, her fall, and her recovery — the salons of Petersburg, the hunt at Otrádnoe, Borodino, the fire of Moscow, Kutúzov, and the long retreat of 1812 all stand in these pages entire. With an original introduction (945 words), a note on the texts, eleven editor's notes, a life of Tolstoy with a chronology, and a reading guide — 3,792 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — a Russian winter campaign scene of 1812: a horse-drawn sleigh carrying a fur-wrapped elderly man and a young woman in a dark patterned shawl in the foreground of a snow road, soldiers in period dress walking beside it, a carriage convoy winding away behind, a great white country estate with warm lit windows on a rise among snow-laden pines and birches, golden sunset light breaking through heavy grey storm clouds over a vast snow-covered landscape. Blacksmith & Witches Classics, Volume 207. Delivered as an EPUB file (4,454,781 bytes, sha256 5a0f2d68c6c2bd9a6fee640d633be6f67f400917e088bfa1d598e227d5deff49) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY6oH4oT4tf3Mm05j3VD2z"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
