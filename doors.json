@@ -8476,6 +8476,31 @@
   ]
  },
  {
+  "id": 319,
+  "slug": "germinal-annotated",
+  "title": "Germinal (Annotated)",
+  "creator": "Émile Zola",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 209",
+  "cover": "https://keplers-catalogue.vercel.app/covers/zola-germinal.jpg",
+  "description": "Émile Zola's Germinal complete and unabridged in Havelock Ellis's translation — the seven parts entire, forty chapters (177,095 words of text), as carried by Project Gutenberg eBook #56528, verified in-file including the translator credit on the printed title page. Étienne Lantier, a young engine-man thrown out of work, walks one starless night into the coal country of northern France and is taken on at Le Voreux, the pit that devours a ration of men at every shift; he lodges with the Maheu family, hewers for generations, loves the putter-girl Catherine, and becomes the strike's unwilling prophet — through the winter of hunger, the great march of the settlements, the soldiers' volley, and the flooding of the pit — until he walks out on a spring morning, hearing the earth germinate beneath him. With an original introduction (1,066 words), a note on the texts, an editor's note on each of the seven parts, a life of Zola with a chronology, and a reading guide — 3,212 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — a northern French coal-mining village at dawn in the 1860s: the tall pithead winding tower silhouetted at the centre against a heavy grey sky breaking into pale golden light; below it the pit buildings and, at the left, a row of red-brick miners' cottages with smoking chimneys and bare winter trees; at the right, great black slag heaps; in the foreground a file of miners carrying glowing lamps walks up the muddy road toward the pit, a woman watching from a cottage doorway. Blacksmith & Witches Classics, Volume 209. Delivered as an EPUB file (1,740,245 bytes, sha256 ac54ada80c33f4c5e504f13de7fd4b00ecb11c05b61adaaa117750bafba2a44a) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ9ATg7B8Jv3MmbO13VD2L"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
