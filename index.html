@@ -126,103 +126,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 </script>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
-<!-- CHRISTMAS DECORATION — temporary, remove after Jan 2 -->
-<style>
-    .bw-xmas, .bw-xmas * { pointer-events: none !important; }
-    .bw-xmas-garland { position: absolute; top: 64px; left: 0; right: 0; height: 68px; z-index: 30; overflow: hidden; }
-    .bw-xmas-garland svg { display: block; width: 100%; height: 68px; }
-    .bw-xmas-card { display: none; position: absolute; top: 88px; width: 190px; z-index: 30; border: 3px solid #ffffff; border-radius: 14px; box-shadow: 0 10px 24px rgba(0,0,0,.35); transform: rotate(2deg); overflow: hidden; background: #ffffff; }
-    .bw-xmas-card img { display: block; width: 100%; height: auto; }
-    /* Dec 7, 2026 fix: the framed tree photo stood inside the content column and covered
-       services-band text on the right. It now shows only where the empty right margin can
-       hold it whole (viewport >= 1700px), standing 8px clear of the content column. */
-    @media (min-width: 1700px) { .bw-xmas-card { display: block; right: calc((100% - 80rem) / 2 - 198px); } }
-    .bw-xmas-tree { display: none; position: fixed; bottom: 10px; width: 84px; z-index: 30; }
-    .bw-xmas-tree svg { display: block; width: 100%; height: auto; }
-    /* Dec 7, 2026 fix: the corner tree floated over scrolled content (card prices included).
-       It now shows only where the empty left margin can hold it whole (viewport >= 1500px),
-       standing 10px clear of the content column. */
-    @media (min-width: 1500px) { .bw-xmas-tree { display: block; left: calc((100% - 80rem) / 2 - 94px); } }
-    .bw-xmas-glow { animation: bwXmasTwinkle 1.5s ease-in-out infinite alternate; }
-    .bw-xmas-bulbc { animation: bwXmasBulb 1.5s ease-in-out infinite alternate; }
-    .bw-xmas-bauble { transform-box: view-box; animation: bwXmasSway 3.6s ease-in-out infinite alternate; }
-    @keyframes bwXmasTwinkle { from { opacity: .25; } to { opacity: .95; } }
-    @keyframes bwXmasBulb { from { opacity: .78; } to { opacity: 1; } }
-    @keyframes bwXmasSway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
-    @media (prefers-reduced-motion: reduce) { .bw-xmas-glow, .bw-xmas-bulbc, .bw-xmas-bauble { animation: none; } }
-</style>
-<div class="bw-xmas" aria-hidden="true">
-    <div class="bw-xmas-garland"><svg id="bwXmasGarland" preserveAspectRatio="xMidYMin slice" xmlns="http://www.w3.org/2000/svg" role="presentation"></svg></div>
-    <div class="bw-xmas-card"><img src="https://bw-files.vercel.app/christmas-tree-06792e06dbb5.jpg" alt="" loading="lazy"></div>
-    <div class="bw-xmas-tree">
-        <svg viewBox="0 0 100 118" xmlns="http://www.w3.org/2000/svg" role="presentation">
-            <polygon points="50,3 52.6,9.4 59.4,9.7 54.2,14.1 55.7,20.8 50,17.2 44.3,20.8 45.8,14.1 40.6,9.7 47.4,9.4" fill="#ffffff" stroke="rgba(0,0,0,.12)" stroke-width=".6"/>
-            <path d="M50 12 L66 40 L34 40 Z" fill="#005BBB"/>
-            <path d="M50 30 L74 62 L26 62 Z" fill="#004794"/>
-            <path d="M50 52 L84 92 L16 92 Z" fill="#111827"/>
-            <circle cx="53" cy="46" r="2.7" fill="#FFD500"/>
-            <circle cx="43" cy="68" r="2.9" fill="#FFD500"/>
-            <circle cx="58" cy="74" r="2.7" fill="#FFD500"/>
-            <circle cx="47" cy="87" r="2.9" fill="#FFD500"/>
-            <circle cx="44" cy="34" r="1.8" fill="#ffffff" opacity=".9"/>
-            <circle cx="57" cy="36" r="1.5" fill="#ffffff" opacity=".9"/>
-            <circle cx="40" cy="55" r="2" fill="#ffffff" opacity=".9"/>
-            <circle cx="61" cy="58" r="1.7" fill="#ffffff" opacity=".9"/>
-            <circle cx="66" cy="84" r="1.6" fill="#ffffff" opacity=".9"/>
-            <circle cx="35" cy="84" r="1.5" fill="#ffffff" opacity=".9"/>
-            <rect x="46" y="92" width="8" height="8" fill="#4B5563"/>
-            <path d="M38 100 L62 100 L58 114 L42 114 Z" fill="#FFD500"/>
-            <rect x="36" y="98" width="28" height="4" rx="2" fill="#E6BF00"/>
-        </svg>
-    </div>
-</div>
-<script>
-    (function () {
-        var wrap = document.querySelector('.bw-xmas');
-        var svg = document.getElementById('bwXmasGarland');
-        if (!wrap || !svg) return;
-        if (window.getComputedStyle(wrap).display === 'none') return; // decoration switched OFF
-        var NS = 'http://www.w3.org/2000/svg';
-        function el(name, attrs) {
-            var e = document.createElementNS(NS, name);
-            for (var k in attrs) e.setAttribute(k, attrs[k]);
-            return e;
-        }
-        var W = svg.parentNode.clientWidth || 1200;
-        if (W < 320) W = 320;
-        svg.setAttribute('viewBox', '0 0 ' + W + ' 68');
-        var colors = [
-            { fill: '#FFD500', glow: '#E6BF00' },
-            { fill: '#005BBB', glow: '#FFFFFF' },
-            { fill: '#FFFFFF', glow: '#ffffff' }
-        ];
-        var swagW = 240, sag = 30, topY = 2, idx = 0;
-        for (var x0 = 0; x0 < W; x0 += swagW) {
-            var x1 = Math.min(x0 + swagW, W);
-            var path = el('path', { d: 'M ' + x0 + ' ' + topY + ' Q ' + ((x0 + x1) / 2) + ' ' + (topY + sag * 2) + ' ' + x1 + ' ' + topY, fill: 'none', stroke: '#4B5563', 'stroke-width': 2.5 });
-            svg.appendChild(path);
-            var len = path.getTotalLength();
-            var n = Math.max(3, Math.floor(len / 40));
-            for (var i = 0; i < n; i++) {
-                var pt = path.getPointAtLength(len * (i + 0.5) / n);
-                var c = colors[idx % 3]; idx++;
-                var delay = ((idx * 0.17) % 1.5).toFixed(2) + 's';
-                svg.appendChild(el('line', { x1: pt.x, y1: pt.y, x2: pt.x, y2: pt.y + 5, stroke: '#4B5563', 'stroke-width': 1.6 }));
-                svg.appendChild(el('circle', { cx: pt.x, cy: pt.y + 11, r: 9.5, fill: c.glow, opacity: .55, 'class': 'bw-xmas-glow', style: 'animation-delay:' + delay }));
-                svg.appendChild(el('circle', { cx: pt.x, cy: pt.y + 11, r: 5, fill: c.fill, stroke: 'rgba(0,0,0,.18)', 'stroke-width': .6, 'class': 'bw-xmas-bulbc', style: 'animation-delay:' + delay }));
-            }
-            var mid = path.getPointAtLength(len / 2);
-            var bc = (idx % 2 === 0) ? '#FFD500' : '#005BBB';
-            var bg = el('g', { 'class': 'bw-xmas-bauble', style: 'transform-origin:' + mid.x + 'px ' + mid.y + 'px; animation-delay:' + ((idx * 0.23) % 1.2).toFixed(2) + 's' });
-            bg.appendChild(el('line', { x1: mid.x, y1: mid.y, x2: mid.x, y2: mid.y + 13, stroke: '#4B5563', 'stroke-width': 1.2 }));
-            bg.appendChild(el('rect', { x: mid.x - 3, y: mid.y + 12, width: 6, height: 4.5, rx: 1, fill: '#ffffff', stroke: 'rgba(0,0,0,.15)', 'stroke-width': .5 }));
-            bg.appendChild(el('circle', { cx: mid.x, cy: mid.y + 25, r: 8.5, fill: bc, stroke: 'rgba(0,0,0,.15)', 'stroke-width': .6 }));
-            bg.appendChild(el('circle', { cx: mid.x - 2.8, cy: mid.y + 21.8, r: 2.4, fill: '#ffffff', opacity: .75 }));
-            svg.appendChild(bg);
-        }
-    })();
-</script>
-<!-- /CHRISTMAS DECORATION -->
+<!-- CHRISTMAS DECORATION REMOVED — Dec 25, 2026 (Dmitri's order: the December specials become the Season's Greetings / New Year event — see the #bwNewYear section below). -->
 
     <!-- TOP BAR NAVIGATION — Amazon / Barnes & Noble pattern (Dmitri's ruling,
          Dec 4, 2026): ONE slim band — wordmark + sunflower at the left (the
@@ -420,18 +324,22 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 text-center text-xs sm:text-sm text-slate-500">The shop of Blacksmith &amp; Witches — ebooks, services and art, bought here.</p>
     </div>
 
-    <!-- DECEMBER OFFER BANNER — temporary, runs to Dec 31, 2026. Dismissible.
-         Removal is part of the January cleanup noted in services-manifest.md. -->
-    <div id="offerBanner" class="bg-[#B91C1C] text-white border-b-4 border-[#166534]">
+    <!-- NEW YEAR BANNER — Dec 25, 2026 (Dmitri's order: the December
+         specials become the Season's Greetings / New Year event).
+         Dismissible. The Author's Start stands at $945 until Dec 31, 2026
+         (regular $1,035), exactly as already set — no new price or code.
+         The text carries no data-i18n key on purpose: the bw-i18n
+         dictionary still holds the December wording and would put it back. -->
+    <div id="offerBanner" class="bg-[#0A2458] text-white border-b-4 border-brandYellow">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-center gap-3">
-            <p class="text-xs sm:text-sm font-bold text-center" data-i18n="offerBanner">The Author's Start — December: Author Website + Google Business Profile + Catalogue &amp; Store Audit — $945 until Dec 31, 2026 (regular $1,035).</p>
-            <a href="offers.html" class="shrink-0 bg-[#166534] text-white font-bold px-3 py-1.5 rounded-lg text-xs sm:text-sm transition hover:bg-[#14532D]" data-i18n="offerBannerBtn">See the offer →</a>
+            <p class="text-xs sm:text-sm font-bold text-center">Season's Greetings from Blacksmith &amp; Witches — the New Year event is on: The Author's Start — $945 until Dec 31, 2026 (regular $1,035).</p>
+            <a href="services-authors-start.html" class="shrink-0 bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-3 py-1.5 rounded-lg text-xs sm:text-sm transition" data-i18n="offerBannerBtn">See the offer →</a>
             <button type="button" onclick="dismissOfferBanner()" class="shrink-0 font-black text-xl leading-none px-1" aria-label="Dismiss">&times;</button>
         </div>
     </div>
     <script>
-        function dismissOfferBanner() { var b = document.getElementById('offerBanner'); if (b) b.style.display = 'none'; try { sessionStorage.setItem('bw_offer_dec2026_dismissed', '1'); } catch (e) { /* ignore */ } }
-        try { if (sessionStorage.getItem('bw_offer_dec2026_dismissed') === '1') { var ob = document.getElementById('offerBanner'); if (ob) ob.style.display = 'none'; } } catch (e) { /* ignore */ }
+        function dismissOfferBanner() { var b = document.getElementById('offerBanner'); if (b) b.style.display = 'none'; try { sessionStorage.setItem('bw_offer_newyear_dismissed', '1'); } catch (e) { /* ignore */ } }
+        try { if (sessionStorage.getItem('bw_offer_newyear_dismissed') === '1') { var ob = document.getElementById('offerBanner'); if (ob) ob.style.display = 'none'; } } catch (e) { /* ignore */ }
     </script>
 
     <!-- MINTING-WITCHES HERO REMOVED — Dec 18, 2026 (Dmitri's order:
@@ -727,6 +635,53 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 
 
 
+
+    <!-- SEASON'S GREETINGS / NEW YEAR — hand-built section (Dmitri's order,
+         Dec 25, 2026: "december is oover almost so change those december
+         special on main site do insted season greeting or New Year sale").
+         It replaces the December/Christmas specials presentation: the
+         Christmas decoration block and the December offer banner came off
+         the front page the same day. Marked #bwNewYear; the data regen
+         splices only the products fallback, so the daily rotation
+         preserves this section. Standing prices only — no new discount,
+         code or price is created here. The Author's Start stands at $945
+         until Dec 31, 2026 (regular $1,035), exactly as already set. -->
+    <section id="bwNewYear" class="bg-[#0A2458] border-b-4 border-brandYellow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="text-center space-y-1 mb-5">
+                <h2 class="text-xl sm:text-2xl font-black tracking-tight text-white flex items-center justify-center gap-2"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg><span>Season's Greetings — and a Happy New Year</span></h2>
+                <p class="text-sm text-slate-300 max-w-2xl mx-auto">From Blacksmith &amp; Witches: thank you for reading with us this year. The New Year event is on — the house's standing offers at their standing prices, and new books to start 2027 with.</p>
+                <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-2 md:gap-3 max-w-[1140px] mx-auto">
+                <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col p-4 gap-1">
+                    <h3 class="text-sm font-bold text-brandNavy leading-snug">The Author's Start</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Author Website + Google Business Profile + Catalogue &amp; Store Audit in one order — at $945 until Dec 31, 2026 (regular $1,035).</p>
+                    <div class="mt-auto pt-1.5 flex items-center justify-between gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$945</span>
+                        <a href="services-authors-start.html" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap">See the offer →</a>
+                    </div>
+                </article>
+                <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col p-4 gap-1">
+                    <h3 class="text-sm font-bold text-brandNavy leading-snug">New Classics for the New Year</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">Notre-Dame de Paris and Les Misérables joined the annotated Classics shelf this week — two hundred volumes and counting.</p>
+                    <div class="mt-auto pt-1.5 flex items-center justify-between gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <a href="category.html?cat=books" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap">Browse the Classics →</a>
+                    </div>
+                </article>
+                <article class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm hover:border-brandBlue hover:shadow transition flex flex-col p-4 gap-1">
+                    <h3 class="text-sm font-bold text-brandNavy leading-snug">Blacksmith &amp; Witches Gift Certificate</h3>
+                    <p class="text-[11px] text-slate-500 leading-snug">A book for someone else, chosen by them — delivered by email, good for anything in the store.</p>
+                    <div class="mt-auto pt-1.5 flex items-center justify-between gap-2">
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">CAD $25.45</span>
+                        <a href="item.html?id=133" class="bg-brandDarkBlue hover:bg-brandBlue text-white font-bold px-4 py-2 rounded-xl text-sm transition shadow whitespace-nowrap">Gift one →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- /SEASON'S GREETINGS / NEW YEAR -->
 
     <!-- WEEKLY SALES FLIER — hand-built section (Dmitri's order, Dec 2, 2026:
          "do like weekly flier of sales — usual cycle stores have"). One flier
