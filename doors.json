@@ -8451,6 +8451,31 @@
   ]
  },
  {
+  "id": 318,
+  "slug": "faust-part-1-annotated",
+  "title": "Faust, Part 1 (Annotated)",
+  "creator": "Johann Wolfgang von Goethe",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 208",
+  "cover": "https://keplers-catalogue.vercel.app/covers/goethe-faust-part1.jpg",
+  "description": "Johann Wolfgang von Goethe's Faust, Part One complete in Bayard Taylor's translation in the original metres — the Dedication, the Prelude at the Theatre, the Prologue in Heaven, and all twenty-five scenes entire (34,537 words of text, 4,758 of them verse lines, with the prose scene Dreary Day set as prose), as carried by Project Gutenberg eBook #14591, verified in-file including the translator credit on the printed title page. Faust, an ageing scholar who has mastered every science and found them all dust, curses learning in his Gothic study; the black poodle that followed him home from his Easter walk unfolds into Mephistopheles, and the two strike their wager — the soul is forfeit only when Faust bids a moment linger; made young again, he sees Margaret coming from church, and the price of his striving begins to be paid by another, through the jewels, the garden, the spinning wheel, her brother's blood, and the dungeon where she refuses rescue on the devil's terms and is answered from above. With an original introduction (1,057 words), a note on the texts, six editor's notes, a life of Goethe with a chronology, and a reading guide — 3,424 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — a dark Gothic study at night: an elderly grey-bearded scholar in dark robes at a candlelit desk heaped with books, scrolls, a skull, a quill and an open manuscript, one hand to his cheek, looking up; behind him a great globe and a tall Gothic window where golden light breaks through storm clouds over a distant spired city; in the stone doorway at the right a smiling, elegant figure in black with a long crimson cloak and a feathered cap, one hand extended in invitation; in the foreground a black poodle on a patterned rug, watching him. Blacksmith & Witches Classics, Volume 208. Delivered as an EPUB file (926,349 bytes, sha256 2337619f566c9e963025d70c2029eff2443f8a0c591d0fd0d9b5a23785e32300) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq9AT08D0cZbeO19n3VD2K"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
