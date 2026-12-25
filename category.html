@@ -57,16 +57,16 @@
 .catmenu a:hover{background:#FFD500;border-color:#FFD500}
 </style>
 <nav class="catmenu" aria-label="Book categories">
-<a href="/category.html?cat=classics">Classics</a>
-<a href="/category.html?cat=philosophy">Philosophy</a>
-<a href="/category.html?cat=science-fiction">Science Fiction</a>
-<a href="/category.html?cat=horror-gothic">Horror &amp; Gothic</a>
 <a href="/category.html?cat=adventure">Adventure</a>
-<a href="/category.html?cat=mystery-crime">Mystery &amp; Crime</a>
-<a href="/category.html?cat=romance-love">Romance &amp; Love</a>
-<a href="/category.html?cat=poetry">Poetry</a>
-<a href="/category.html?cat=history-biography">History, Lives &amp; Letters</a>
 <a href="/category.html?cat=childrens">Children's</a>
+<a href="/category.html?cat=classics">Classics</a>
+<a href="/category.html?cat=history-biography">History, Lives &amp; Letters</a>
+<a href="/category.html?cat=horror-gothic">Horror &amp; Gothic</a>
+<a href="/category.html?cat=mystery-crime">Mystery &amp; Crime</a>
+<a href="/category.html?cat=philosophy">Philosophy</a>
+<a href="/category.html?cat=poetry">Poetry</a>
+<a href="/category.html?cat=romance-love">Romance &amp; Love</a>
+<a href="/category.html?cat=science-fiction">Science Fiction</a>
 </nav>
 
 <main>
@@ -88,7 +88,7 @@
   // category key; every label renders in the visitor's language through
   // the shared dictionary (bw-i18n.js).
   var PER_PAGE = 20;
-  var KEYS = ['all', 'books', 'kids', 'video', 'art', 'services', 'gifts'];
+  var KEYS = ['all', 'books', 'kids', 'video', 'art', 'services', 'gifts', 'music', 'colouring-riddle'];
   /* Book genre categories (Dec 21, 2026, Dmitri's order — a library-style
      category menu): membership lives in categories.json, built from the
      products' own sections, the Reading Room shelves, and documented
@@ -129,6 +129,10 @@
       return cat === 'all' || x.category === cat;
     });
     mine.sort(function (a, b) { return b.id - a.id; }); // newest first, the front grid's default order
+    if (cat === 'colouring-riddle') {
+      // Dmitri's order (Dec 25, 2026): this shelf reads A-Z by title.
+      mine.sort(function (a, b) { return a.title < b.title ? -1 : (a.title > b.title ? 1 : 0); });
+    }
     var total = mine.length;
     document.getElementById('sub').textContent = pluralText('result', total);
     var totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
