@@ -300,7 +300,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     </header>
 <style>
 .catmenu{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:10px 14px}
-.catmenu a{color:#0A2458;font-weight:700;font-size:15px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
+.catmenu a{color:#0A2458;font-weight:700;font-size:13px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
 .catmenu a:hover{background:#FFD500;border-color:#FFD500}
 </style>
 <nav class="catmenu" aria-label="Book categories">
@@ -353,15 +353,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
         <div class="flex flex-col md:flex-row gap-4 items-center justify-start bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
             <div class="flex flex-wrap gap-2 w-full md:w-auto" id="categoryFilters">
-                <a href="category.html?cat=all" class="cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</a>
-                <a href="category.html?cat=art" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_art">Art & Prints</a>
-                <a href="category.html?cat=books" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</a>
-                <a href="category.html?cat=colouring-riddle" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_colouring-riddle">Colouring &amp; Riddle Books</a>
-                <a href="category.html?cat=gifts" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</a>
-                <a href="category.html?cat=kids" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_kids">Kids' Books</a>
-                <a href="category.html?cat=music" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_music">Music &amp; Audio</a>
-                <a href="category.html?cat=services" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</a>
-                <a href="category.html?cat=video" class="cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_video">Video</a>
+                <a href="category.html?cat=all" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</a>
+                <a href="category.html?cat=art" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_art">Art & Prints</a>
+                <a href="category.html?cat=books" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</a>
+                <a href="category.html?cat=colouring-riddle" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_colouring-riddle">Colouring &amp; Riddle Books</a>
+                <a href="category.html?cat=gifts" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</a>
+                <a href="category.html?cat=kids" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_kids">Kids' Books</a>
+                <a href="category.html?cat=music" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_music">Music &amp; Audio</a>
+                <a href="category.html?cat=services" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</a>
+                <a href="category.html?cat=video" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_video">Video</a>
             </div>
         </div>
         <div id="searchFeedback" style="display:none" class="mt-3 items-center justify-between gap-3 flex-wrap rounded-xl border border-brandBlue bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 shadow-sm">
@@ -378,7 +378,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          approved HOUSE NEWS posts from the news table render below them when published. -->
     <section id="houseNewsSection" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <div class="text-center space-y-1 mb-4">
-            <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandNavy" data-i18n="newsTitle">New on the shelf</h2>
+            <h2 class="text-lg sm:text-xl font-black tracking-tight text-brandNavy" data-i18n="newsTitle">New on the shelf</h2>
             <p class="text-sm text-slate-500" data-i18n="newsSub">The latest uploads.</p>
             <span class="block w-20 h-1.5 bg-brandYellow rounded-full mx-auto"></span>
         </div>
@@ -6378,10 +6378,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             wishlistOnly = false;
             currentPage = 1;
             document.querySelectorAll('.cat-btn').forEach(btn => {
-                btn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
             });
             const allBtn = document.querySelector('.cat-btn');
-            if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm";
+            if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
             closeProduct();
             updateWishlistBtn();
             renderProducts();
@@ -6490,7 +6490,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             defs.forEach(d => {
                 const members = products.filter(p => isPublicVisible(p) && (seriesOf(p) || {}).key === d.key).sort(d.sort).slice(0, 12);
                 if (!members.length) return;
-                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="text-xl sm:text-2xl font-black tracking-tight text-brandNavy group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
+                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="text-lg sm:text-xl font-black tracking-tight text-brandNavy group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
             });
             wrap.innerHTML = html;
         }
@@ -7669,9 +7669,9 @@ ${basketBarHtml}
             currentSeries = null;
             currentPage = 1;
             document.querySelectorAll('.cat-btn').forEach(btn => {
-                btn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
             });
-            btnEl.className = "cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm";
+            btnEl.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
             renderProducts();
         }
 
@@ -7699,10 +7699,10 @@ ${basketBarHtml}
             if (searchQuery.trim() && currentCategory !== 'all') {
                 currentCategory = 'all';
                 document.querySelectorAll('.cat-btn').forEach(btn => {
-                    btn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                    btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
                 });
                 const allBtn = Array.from(document.querySelectorAll('.cat-btn')).find(b => (b.getAttribute('onclick') || '').indexOf("'all'") > -1);
-                if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-sm font-bold bg-brandDarkBlue text-white transition shadow-sm";
+                if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
             }
             renderProducts();
         }
