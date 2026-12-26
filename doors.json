@@ -8501,6 +8501,31 @@
   ]
  },
  {
+  "id": 320,
+  "slug": "tess-of-the-d-urbervilles-annotated",
+  "title": "Tess of the d'Urbervilles (Annotated)",
+  "creator": "Thomas Hardy",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 210",
+  "cover": "https://keplers-catalogue.vercel.app/covers/hardy-tess.jpg",
+  "description": "Thomas Hardy's Tess of the d'Urbervilles complete and unabridged — the seven phases entire, fifty-nine chapters (148,391 words of text), as carried by Project Gutenberg eBook #110, verified in-file including the printed title page. Tess Durbeyfield, a dairymaid of the Vale of Blackmoor, is sent to claim kin with the rich d'Urbervilles — a family that bought the ancient name her own father, by blood, has let decay; Alec, the son of that house, ruins her, her child dies, and Tess, rebuilding her life at Talbothays Dairy, loves and is loved by Angel Clare — who on her wedding night cannot forgive the past he has himself been forgiven — through the winter fields of Flintcomb-Ash, Alec's return, the altar stone of Stonehenge, and the black flag over Wintoncester. With an original introduction (1,014 words), a note on the texts, an editor's note on each of the seven phases, a life of Hardy with a chronology, and a reading guide — 3,121 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — a young woman in a plain white dress standing at the left in a lush Dorset dairy valley at dawn, a milk pail in her hand, cattle grazing on the misty meadows below beside a winding river with a stone bridge and a cottage among willows; on the hill at the right horizon a ring of ancient standing stones silhouetted against golden dawn light breaking through heavy storm clouds; wildflowers in the foreground. Blacksmith & Witches Classics, Volume 210. Delivered as an EPUB file (1,690,078 bytes, sha256 60745cae11d618b859863a518db4d7114e408e2c555d530ed99944beeb48a086) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ3cvg7B4tf3Mm19n3VD2M"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
