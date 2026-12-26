@@ -8526,6 +8526,56 @@
   ]
  },
  {
+  "id": 321,
+  "slug": "kim-annotated",
+  "title": "Kim (Annotated)",
+  "creator": "Rudyard Kipling",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 211",
+  "cover": "https://keplers-catalogue.vercel.app/covers/kipling-kim.jpg",
+  "description": "Rudyard Kipling's Kim complete and unabridged — the fifteen chapters entire, with their verse epigraphs (103,995 words of prose), as carried by Project Gutenberg eBook #2226, verified in-file including the printed title page. Kimball O'Hara — Kim to the bazaar, Friend of All the World — a sahib's son raised by the streets of Lahore, takes service as chela to a Tibetan lama seeking the River of the Arrow, and the two walk the Grand Trunk Road together while the papers in Kim's amulet claim him for his father's regiment, for St Xavier's school, and for the Great Game — Mahbub Ali's caravans, Lurgan Sahib's house of tests in Simla, and the Babu's dangerous road north. With an original introduction (862 words), a note on the texts, editor's notes on the chapter groups, a life of Kipling with a chronology, and a reading guide — 3,057 words of new apparatus by editor Dima Grossman. Cover: an original painting made for this edition — an elderly Tibetan lama in deep red robes over a saffron under-robe, a begging bowl in one hand and a tall staff in the other, walking at the left beside a barefoot boy in plain white clothes carrying a small cloth bundle, on a dusty Lahore bazaar street at golden hour; at the right the great cannon Zam-Zammah on its brick platform among market stalls and crowds in Indian dress, flat-roofed houses with wooden balconies behind, and the Himalayan foothills rising to snow-capped peaks under a vast golden sky. Blacksmith & Witches Classics, Volume 211. Delivered as an EPUB file (1,404,395 bytes, sha256 4dc06d20cf1bb60787dffc5896b893a501655f688a0ff77edfd01b2b84773d52) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/dRm8wP4oT0cZ0Aaf0d3VD2N"
+   }
+  ]
+ },
+ {
+  "id": 322,
+  "slug": "the-sign-of-the-four-annotated",
+  "title": "The Sign of the Four (Annotated)",
+  "creator": "Arthur Conan Doyle",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 212",
+  "cover": "https://keplers-catalogue.vercel.app/covers/doyle-sign-of-four.jpg",
+  "description": "Arthur Conan Doyle's The Sign of the Four complete and unabridged — the twelve chapters entire (42,950 words), as carried by Project Gutenberg eBook #2097, verified in-file including the printed title page. Mary Morstan comes to Baker Street with a pearl a year from an unseen hand, and behind her story lie the Agra treasure, a pact signed by four names, and a murder in a locked room — and Sherlock Holmes follows a wooden leg, a tiny footprint, and a smell of creosote down to the Thames and the night chase of the launch Aurora. With an original introduction (918 words), a note on the texts, editor's notes on the chapter groups, a life of Conan Doyle with a chronology, and a reading guide — 3,090 words of new apparatus by editor Dima Grossman. Cover: a tall lean man in a dark Inverness coat and a checked travelling cap, holding a glowing lantern out over the water, standing in profile at the bow of a small steam launch on the Thames at night; beside him a shorter, moustached companion in a dark suit holding a revolver down at his side; behind them the launch's tall funnel and lamplit cabin, gas-lit wharves and warehouses fading into fog along the bank, sailing ships at anchor, and a distant lamp-lit bridge under a dark, smoky sky, the river dark blue-green with golden reflections. Blacksmith & Witches Classics, Volume 212. Delivered as an EPUB file (817,507 bytes, sha256 261d9b09786631277b8635fe5c1125d7a18e56866d984fb6088f274d1f7c9f03) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/7sY4gz2gL6BnbeO4lz3VD2O"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
