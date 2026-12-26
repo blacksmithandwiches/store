@@ -8601,6 +8601,31 @@
   ]
  },
  {
+  "id": 324,
+  "slug": "grimm-s-household-tales-annotated",
+  "title": "Grimm's Household Tales (Annotated)",
+  "creator": "Jacob Grimm and Wilhelm Grimm",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 214",
+  "cover": "https://keplers-catalogue.vercel.app/covers/grimm-household-tales.jpg",
+  "description": "Jacob and Wilhelm Grimm's Household Tales complete and unabridged, in Margaret Hunt's translation — the two hundred tales, the separate tale 151* The Twelve Idle Servants, and the ten Children's Legends (211 units, 282,171 words), as carried by Project Gutenberg eBook #5314 (Household Tales by Brothers Grimm), verified in-file including the printed title page. The Frog-King and Iron Henry, Rapunzel, Hansel and Gretel, Cinderella, Little Red-Cap, Briar-Rose, Rumpelstiltskin, the Goose-Girl, Iron John — and at the end a poor boy, a golden key, and a box left for the reader to open. With an original introduction (919 words), a note on the texts, editor's notes on the tale groups, lives of the Brothers Grimm and Margaret Hunt with a chronology, and a reading guide — 3,448 words of new apparatus by editor Dima Grossman. Cover: a deep German forest clearing at golden dawn breaking through dark storm clouds; a great oak at left and a thatched cottage with a warmly lit window beneath it; a castle on a green hill at upper right in golden light; in the foreground a girl in a red cloak carrying a basket on a flower-lined path, a boy and girl in old German peasant dress holding hands, a goose-girl with four white geese at a pond's edge, a frog wearing a tiny golden crown on a lily pad, a spinning wheel and a glass coffin with a sleeping girl among the trees at right. Blacksmith & Witches Classics, Volume 214. Delivered as an EPUB file (2,599,893 bytes, sha256 ea4c3871869ad212516f7785a7eac5dfb8cb6404e82ee0e014b805eae2d2f25d) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq6oHg7Bf7T4Qq19n3VD2Q"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
