@@ -8576,6 +8576,31 @@
   ]
  },
  {
+  "id": 323,
+  "slug": "robinson-crusoe-annotated",
+  "title": "Robinson Crusoe (Annotated)",
+  "creator": "Daniel Defoe",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 213",
+  "cover": "https://keplers-catalogue.vercel.app/covers/defoe-robinson-crusoe.jpg",
+  "description": "Daniel Defoe's Robinson Crusoe complete and unabridged — the twenty chapters entire (120,725 words), as carried by Project Gutenberg eBook #521 (The Life and Adventures of Robinson Crusoe), verified in-file including the printed title page. A York merchant's son disobeys his father, goes to sea, and is wrecked alone on an uninhabited island, where he remains twenty-eight years — salvaging the wreck, building his fortress, sowing barley, taming goats, and keeping his journal — until a single footprint in the sand, and the rescue of the prisoner he names Friday, change everything. With an original introduction (903 words), a note on the texts, editor's notes on the chapter groups, a life of Defoe with a chronology, and a reading guide — 3,447 words of new apparatus by editor Dima Grossman. Cover: a bearded shipwrecked mariner in a goatskin coat and cap standing in profile on a tropical island shore looking out at a wrecked sailing ship on rocks in a stormy sea; behind him his thatched hut, wooden palisade with a ladder, palm trees, green hills and a waterfall; a red-and-green parrot on a tree branch at top left; his musket, chest and salvaged goods at his feet; golden light breaking through dark storm clouds. Blacksmith & Witches Classics, Volume 213. Delivered as an EPUB file (1,619,586 bytes, sha256 487a16c7473d57e45f0f9a0b168269309e4d64d229f895533755eec6d7a2b3b6) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28E3cv4oTgbXfv4aJX3VD2P"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
