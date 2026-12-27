@@ -8651,6 +8651,31 @@
   ]
  },
  {
+  "id": 326,
+  "slug": "ethan-frome-annotated",
+  "title": "Ethan Frome (Annotated)",
+  "creator": "Edith Wharton",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 216",
+  "cover": "https://keplers-catalogue.vercel.app/covers/wharton-ethan-frome.jpg",
+  "description": "Edith Wharton's Ethan Frome complete and unabridged — the frame introduction and the nine chapters entire (34,712 words), as carried by Project Gutenberg eBook #4517 (Ethan Frome), verified in-file including the printed title page and every chapter heading in order. Starkfield, Massachusetts, in the depth of winter: Ethan Frome, bound to a dying farm and a marriage of silences, watches his wife's young cousin Mattie Silver come into his kitchen like a colour in a grey world — and when she is ordered away, the two take the one sled ride they have promised each other all winter. With an original introduction (960 words), a note on the texts, editor's notes on the chapter groups, a life of Wharton with a chronology, and a reading guide — 3,473 words of new apparatus by editor Dima Grossman. Cover: a man and a young woman riding together on a horse-drawn sleigh through deep snow at dusk, a stark white New England farmhouse with a single lamp-lit window beneath tall bare elms behind them, a village church spire in the far distance, cold blue-grey winter light breaking into pale gold along the horizon. Blacksmith & Witches Classics, Volume 216. Delivered as an EPUB file (1,040,244 bytes, sha256 b67642b624111dbe84eb10d04848d62505f9eae0f6b5d334eb30bc499ab72e68) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZuaEXf3xbVH0Aa4lz3VD2S"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
