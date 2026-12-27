@@ -8701,6 +8701,31 @@
   ]
  },
  {
+  "id": 328,
+  "slug": "treasure-island-audiobook",
+  "title": "Treasure Island — Audiobook",
+  "creator": "Robert Louis Stevenson",
+  "category": "books",
+  "section": "Classics",
+  "price": 9.95,
+  "formats": [
+   "MP3"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 71 (Audiobook)",
+  "cover": "https://keplers-catalogue.vercel.app/covers/stevenson-treasure-island.jpg",
+  "description": "Robert Louis Stevenson, Treasure Island — complete audiobook. Blacksmith & Witches Classics, Volume 71. The 1883 novel complete and unabridged in its thirty-four chapters — Jim Hawkins, the Hispaniola, Ben Gunn, and Long John Silver with his parrot Captain Flint: the map, the black spot, and the hunt for Flint's buried treasure — in the text of the house annotated edition (Project Gutenberg #120). Narration: 6 hours 28 minutes, MP3, delivered as a ZIP of chapter MP3s (128 kbps), yours to keep and play anywhere.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/9B64gzbRl3pbbeOg4h3VD2U"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
