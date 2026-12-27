@@ -8751,6 +8751,31 @@
   ]
  },
  {
+  "id": 330,
+  "slug": "the-canterville-ghost-annotated",
+  "title": "The Canterville Ghost (Annotated)",
+  "creator": "Oscar Wilde",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 219",
+  "cover": "https://keplers-catalogue.vercel.app/covers/wilde-canterville-ghost.jpg",
+  "description": "Oscar Wilde's The Canterville Ghost complete and unabridged — the story in its seven chapters (11,288 words), as carried by Project Gutenberg eBook #14522 (The Canterville Ghost), verified in-file including the printed title page of the 1906 Luce edition, the chapter headings I–VII, Chapter I's opening and Chapter VII's closing lines. An American minister buys a haunted English house, and his family refuses to be haunted: Sir Simon de Canterville, three hundred years a ghost, is defeated by stain remover, oil for his chains, and twins with pea-shooters — until Virginia, the one member of the household who never laughs at him, walks with him through the wall. Wilde's first story and his most charming, a comedy that turns into a parable of pity. The source edition's illustrations by Wallace Goldsmith are not reproduced, declared in the edition. With an original introduction, a note on the texts, seven chapter notes, a life of Wilde with a chronology, and a reading guide — 2,046 words of new apparatus by editor Dima Grossman. Cover: a stately stone English manor house at dusk, its tall windows glowing with golden lamplight and its great hall door standing open, a translucent Elizabethan ghost in a white ruff and dark doublet with chains hanging from his wrists standing on the wet stone terrace, a modern bicycle leaning against the stone balustrade and a bright lamp beside the steps, great cedar trees at the left, golden light breaking through heavy storm clouds. Blacksmith & Witches Classics, Volume 219. Delivered as an EPUB file (838,439 bytes, sha256 dfc075424ec11bf3f316189aab33997a4d170c3ab77924601aa4c315fb0bbbf5) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVqaEX3kP0cZbeOaJX3VD2W"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
