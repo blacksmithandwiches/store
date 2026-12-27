@@ -8626,6 +8626,31 @@
   ]
  },
  {
+  "id": 325,
+  "slug": "vanity-fair-annotated",
+  "title": "Vanity Fair (Annotated)",
+  "creator": "William Makepeace Thackeray",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 215",
+  "cover": "https://keplers-catalogue.vercel.app/covers/thackeray-vanity-fair.jpg",
+  "description": "William Makepeace Thackeray's Vanity Fair complete and unabridged — the author's preface “Before the Curtain” and the sixty-seven chapters entire (301,386 words), as carried by Project Gutenberg eBook #599 (Vanity Fair), verified in-file including the printed title page, the preface with its 1848 dateline, and the Contents. Two girls leave Miss Pinkerton's school on Chiswick Mall on the same June morning: Amelia Sedley with everything the world approves, and Rebecca Sharp with nothing but her wits — and Thackeray follows them through marriage, money, Waterloo, bankruptcy and widowhood in the novel he subtitled “A Novel without a Hero”. With an original introduction (964 words), a note on the texts, editor's notes on the chapter groups, a life of Thackeray with a chronology, and a reading guide — 3,490 words of new apparatus by editor Dima Grossman. Cover: a dark-haired woman in an emerald-green silk dress holding the strings of a small clown marionette, a blonde woman in a white dress resting her chin on her hand beside her, officers in red coats and guests in evening dress in a chandeliered ballroom behind them, a fairground carousel and market stalls to the left, the London skyline with a domed cathedral and a river bridge in the distance, golden light breaking through dark storm clouds. Blacksmith & Witches Classics, Volume 215. Delivered as an EPUB file (2,572,548 bytes, sha256 91542b932fcc6568342ecf05ec0a288e6e72bc375272b37727481f3cda23e0c5) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/8x2eVd4oTf7Tfv43hv3VD2R"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
