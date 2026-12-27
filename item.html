@@ -126,6 +126,10 @@ function bwThumb(u) {
     if (!p && wantSlug) p = items.find(function (x) { return x.slug === wantSlug; });
     if (!p) { box.textContent = 'This item was not found. Browse the store from the front page.'; return; }
     document.title = p.title + ' — Blacksmith & Witches';
+    var canon = document.querySelector('link[rel="canonical"]') || document.createElement('link');
+    canon.rel = 'canonical';
+    canon.href = 'https://blacksmithandwitches.com/item/' + encodeURIComponent(p.slug);
+    if (!canon.parentNode) document.head.appendChild(canon);
     var doors = (p.doors || []).slice();
     // The house Stripe door leads; the basket covers it too.
     doors.sort(function (a, b) { return (a.kind === 'stripe' ? 0 : 1) - (b.kind === 'stripe' ? 0 : 1); });
