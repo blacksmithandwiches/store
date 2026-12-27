@@ -8726,6 +8726,31 @@
   ]
  },
  {
+  "id": 329,
+  "slug": "ivanhoe-annotated",
+  "title": "Ivanhoe (Annotated)",
+  "creator": "Walter Scott",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 218",
+  "cover": "https://keplers-catalogue.vercel.app/covers/scott-ivanhoe.jpg",
+  "description": "Walter Scott's Ivanhoe complete and unabridged — Scott's own Introduction to Ivanhoe and Dedicatory Epistle and the novel in its forty-four chapters (182,971 words), as carried by Project Gutenberg eBook #82 (Ivanhoe), verified in-file including the printed title page, the Contents, Chapter I's opening and Chapter XLIV's closing lines. England in the reign of Richard the Lionheart: Wilfred of Ivanhoe, disinherited for serving the Norman king, returns in disguise to the tournament at Ashby; Rebecca of York, the Jewish healer whose courage outshines every knight in the book, faces a sorcery trial decided by combat; Robin Hood holds court in the greenwood and a disguised king learns his own kingdom. Scott's end Notes to Chapters and the source file's FOOTNOTES list are not reproduced, declared in the edition. With an original introduction, a note on the texts, eight chapter notes, a life of Scott with a chronology, and a reading guide — 2,240 words of new apparatus by editor Dima Grossman. Cover: a young knight in chainmail and a white surcoat with a red cross, lance couched, on a white charger at the tournament lists, a lady in a blue medieval gown watching from the wooden gallery, a great stone castle with banners on the hill behind, greenwood trees and a distant abbey, golden light breaking through heavy storm clouds. Blacksmith & Witches Classics, Volume 218. Delivered as an EPUB file (1,968,679 bytes, sha256 950aa36393445fa6a8f492c49560e970473487cf438471a55916892852efcf8e) immediately after purchase.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNi3cv4oT3pb6Yy2dr3VD2V"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
