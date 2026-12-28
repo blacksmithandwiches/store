@@ -24,7 +24,7 @@
 </script>
 <meta name="description" content="Blacksmith & Witches is an independent publishing house, online catalogue and shop: buy the Paul of Teraura sci-fi saga and the annotated Classics, watch the films, and sell your own books, music and art — your work, your price, your link, no listing fee.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Playfair+Display:ital,wght@0,500;0,700;0,800;0,900;1,500;1,600&display=swap" rel="stylesheet">
     <!-- Dec 18, 2026 (Dmitri's order): main-page heading colours unified to the
      basket/category page treatment — every heading (page/section/rail titles,
      card titles, band and footer headings) now renders in the one dark navy
@@ -124,6 +124,55 @@ if(s.ground&&s.ground!=="default")d.setAttribute("data-bws-ground",s.ground);
 if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("zoom"==="rem")d.style.fontSize=s.scale+"%";}
 }catch(e){}})();
 </script>
+<style id="bw-redesign-dec27">
+/* MAIN-PAGE REDESIGN — Dec 27, 2026, on Dmitri's storefront mockup:
+   warm cream ground, navy Playfair serif display type, cover-forward
+   cards, a white circular cart button riding on each cover (HTML/CSS,
+   never baked into a cover image), and book prices shown with a
+   struck-through was-price at double (Dmitri's ruling: page display
+   only — checkout prices and Stripe doors unchanged). Presentation
+   only: no data, price, door or handler is changed by this block. */
+body.bg-brandBg { background: #FAF6ED; }
+.bw-serif { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; }
+section h2, main h2 { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; }
+.bw-was { color: #9AA3AF; text-decoration: line-through; font-weight: 500; font-size: .86em; margin-left: .3rem; white-space: nowrap; }
+.bw-coverwrap { position: relative; }
+.bw-cover { border-radius: 10px; box-shadow: 0 6px 18px rgba(60,45,10,.18), 0 1.5px 4px rgba(60,45,10,.14); }
+.bw-cartbtn { position: absolute; right: 8px; bottom: 8px; width: 38px; height: 38px; border-radius: 999px; background: #fff; color: #0A2458; display: flex; align-items: center; justify-content: center; box-shadow: 0 3px 10px rgba(30,25,5,.30); border: 1px solid rgba(10,36,88,.10); cursor: pointer; z-index: 2; transition: background .12s ease, transform .12s ease; }
+.bw-cartbtn:hover { background: #FFD500; transform: translateY(-1px); }
+.bw-cartbtn svg { width: 19px; height: 19px; }
+.bw-statusbadge { position: absolute; left: 8px; top: 8px; z-index: 2; }
+#productGrid { row-gap: 1.6rem; }
+.bw-card h3 { font-family: 'Playfair Display', Georgia, serif; }
+.bw-lang-gear-btn { color: #0A2458; }
+.bw-lang-gear-btn:hover { color: #005BBB; background: rgba(10,36,88,.07); }
+@media (min-width: 768px) {
+  #bwTopNav a { color: #0A2458; }
+  #bwTopNav a:hover { color: #005BBB; }
+}
+.bw-leadpills { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 14px; scrollbar-width: none; }
+.bw-leadpills::-webkit-scrollbar { display: none; }
+.bw-leadpills a { flex: none; color: #0A2458; font-weight: 600; font-size: 13.5px; text-decoration: none; padding: 8px 16px; border-radius: 999px; border: 1px solid #E0D7BE; background: #fff; box-shadow: 0 1px 2px rgba(60,45,10,.05); }
+.bw-leadpills a:hover { background: #FFD500; border-color: #E6BF00; }
+.bw-leadgrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+@media (min-width: 640px) { .bw-leadgrid { gap: 22px; } }
+.bw-leadcard { margin: 0; }
+.bw-leadcard figcaption { padding-top: 10px; display: flex; flex-direction: column; gap: 1px; }
+.bw-leadtitle { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; color: #0A2458; font-size: 14px; line-height: 1.25; text-decoration: none; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (min-width: 640px) { .bw-leadtitle { font-size: 16.5px; } }
+.bw-leadtitle:hover { text-decoration: underline; }
+.bw-leadauthor { color: #6B7280; font-size: 12.5px; }
+@media (min-width: 640px) { .bw-leadauthor { font-size: 13.5px; } }
+.bw-leadfmt { color: #1F2937; font-size: 12.5px; font-weight: 600; padding-top: 3px; }
+.bw-leadprice { color: #0A2458; font-size: 14.5px; font-weight: 800; }
+@media (min-width: 640px) { .bw-leadprice { font-size: 16px; } }
+.bw-stars { color: #E9A13B; font-size: 12.5px; letter-spacing: 2px; padding-top: 2px; }
+.bw-leadhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 30px 0 16px; }
+.bw-leadhead h2 { font-size: 25px; font-weight: 700; color: #111827; line-height: 1.15; max-width: 34rem; }
+@media (min-width: 640px) { .bw-leadhead h2 { font-size: 33px; } }
+.bw-leadhead a { color: #005BBB; font-weight: 600; font-size: 14px; text-decoration: none; flex: none; padding-bottom: 4px; }
+.bw-leadhead a:hover { text-decoration: underline; }
+</style>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
 <!-- CHRISTMAS DECORATION REMOVED — Dec 25, 2026 (Dmitri's order: the December specials become the Season's Greetings / New Year event — see the #bwNewYear section below). -->
@@ -146,20 +195,20 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          headings. The mobile departments drawer (.bw-topnav, above) follows.
          White wordmark and navigation text unchanged; no other #005BBB
          use on the page is touched. -->
-    <header class="bg-brandNavy text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+    <header class="bg-[#FAF6ED] text-brandNavy border-b border-[#E7DFC9] sticky top-0 z-50 shadow-sm">
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
                 <div>
-                    <a href="https://blacksmithandwitches.com/" class="bw-wordmark hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:clamp(1.05rem,6.4vw,1.7rem);font-weight:400;letter-spacing:.03em;text-transform:uppercase;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & <span style="font-size:0.7em">Witches</span></a>
-                    <span class="text-xs hidden sm:block text-blue-200 uppercase tracking-widest" data-i18n="marketplace">The Marketplace</span>
+                    <a href="https://blacksmithandwitches.com/" class="bw-wordmark hover:text-brandBlue transition" style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.02rem,5.4vw,1.5rem);font-weight:800;letter-spacing:.04em;text-transform:uppercase;line-height:1.08;color:#0A2458"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> Blacksmith & <span style="font-size:0.7em">Witches</span></a>
+                    <span class="hidden sm:block" style="font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:12.5px;color:#5B6472;letter-spacing:.01em;padding-top:2px">Ottawa, Canada &bull; Independent Publishing &amp; Creator Ecosystem</span>
                 </div>
             </div>
             <!-- Dec 8, 2026 header fix: Menu sits on the wordmark row on phones (was last in the doors cluster, where it wrapped onto a row of its own below 500px). -->
             <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0 ml-auto" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             <div class="flex items-center gap-2 flex-1 min-w-[300px] max-[900px]:order-3 max-[900px]:basis-full">
                 <label for="searchInput" class="sr-only" data-i18n="searchLabel">Search</label>
-                <div class="flex items-stretch flex-1 bg-white rounded-xl shadow overflow-hidden">
+                <div class="flex items-stretch flex-1 bg-white rounded-full shadow-sm border border-[#E0D7BE] overflow-hidden">
                     <div class="relative flex-1">
                         <i data-lucide="search" class="absolute left-3.5 top-3 w-4 h-4 text-slate-400"></i>
                         <input type="text" id="searchInput" oninput="handleSearch()" placeholder="Search title, creator — or try 'scary Victorian novel', 'book about Mars'…" data-i18n-ph="searchPh" class="w-full pl-10 pr-3 py-2 sm:py-2.5 text-sm text-slate-800 focus:outline-none">
@@ -177,21 +226,21 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         <option value="gifts" data-i18n="cat_gifts">Gifts</option>
                     </select>
                 </div>
-                <button type="button" onclick="runStoreSearch()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-4 sm:px-5 py-2 sm:py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <button type="button" onclick="runStoreSearch()" class="bg-brandNavy hover:bg-brandBlue text-white font-black px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
             </div>
             <div class="flex items-center gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] ml-auto text-xs">
                     <div id="authLoggedOut" class="flex items-center gap-3 max-[767px]:hidden">
                         <a href="account.html" class="leading-tight group">
-                            <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition" data-i18n="helloSignIn">Hello, sign in</span>
-                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                            <span class="block text-[11px] leading-tight text-slate-500 group-hover:text-brandNavy transition" data-i18n="helloSignIn">Hello, sign in</span>
+                            <span class="block text-[13px] leading-tight font-bold text-brandNavy group-hover:text-brandBlue transition" data-i18n="accountDoor">Account</span>
                         </a>
                     </div>
                     <div id="authLoggedIn" class="hidden flex items-center gap-3 max-[767px]:hidden">
                         <a href="account.html" class="leading-tight group">
-                            <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition max-w-[190px] truncate"><span data-i18n="helloWord">Hello,</span> <span id="headerUserEmail"></span></span>
-                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                            <span class="block text-[11px] leading-tight text-slate-500 group-hover:text-brandNavy transition max-w-[190px] truncate"><span data-i18n="helloWord">Hello,</span> <span id="headerUserEmail"></span></span>
+                            <span class="block text-[13px] leading-tight font-bold text-brandNavy group-hover:text-brandBlue transition" data-i18n="accountDoor">Account</span>
                         </a>
-                        <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
+                        <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-brandBlue transition font-semibold inline-flex items-center gap-1">
                             <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-brandYellow"></i>
                             <span data-i18n="myWorks">My Works</span>
                         </button>
@@ -199,26 +248,26 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                             <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
                             <span data-i18n="publishWork">Publish Work</span>
                         </button>
-                        <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-blue-200 hover:text-white transition inline-flex items-center">
+                        <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-slate-500 hover:text-brandNavy transition inline-flex items-center">
                             <i data-lucide="log-out" class="w-4 h-4"></i>
                         </button>
                     </div>
-                    <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1" aria-pressed="false">
-                        <span id="wishlistBtnHeart" class="text-base leading-none text-blue-200">&#9825;</span>
+                    <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="text-brandNavy hover:text-brandBlue transition font-semibold inline-flex items-center gap-1" aria-pressed="false">
+                        <span id="wishlistBtnHeart" class="text-base leading-none text-slate-400">&#9825;</span>
                         <span data-i18n="wishlist">Wishlist</span>
-                        <span id="wishlistCount" class="text-[11px] font-black text-brandYellow"></span>
+                        <span id="wishlistCount" class="text-[11px] font-black text-amber-600"></span>
                     </button>
                     <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
                          dormant on purpose: display:none until the One Store
                          build (Sun Dec 6, 2026) lands the basket itself and
                          switches this door on by removing the inline style and
                          setting the real basket href. No header rework then. -->
-                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5">
-                        <i data-lucide="shopping-cart" class="w-5 h-5 text-brandYellow"></i>
-                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
+                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandBlue transition font-semibold inline-flex items-center gap-1.5">
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-brandNavy"></i>
+                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-amber-600 font-black"></span>
                     </a>
                     <div id="bwAppsWrap" class="relative shrink-0">
-                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-blue-100 hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-brandNavy hover:text-brandBlue hover:bg-black/5 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
                             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
                         </button>
                         <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#004794] border border-white/20 rounded-2xl shadow-2xl p-3">
@@ -244,12 +293,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             </div>
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
-        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[#E7DFC9]" aria-label="Departments">
             <button type="button" id="bwNavClose" class="hidden max-[767px]:flex items-center justify-center w-9 h-9 self-end rounded-lg text-brandYellow text-2xl font-black shrink-0" aria-label="Close menu">&times;</button>
             <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
             <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
             <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
-            <a href="basket.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Cart<span data-bw-basket-count class="text-brandYellow font-black"></span></a>
+            <a href="basket.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Cart<span data-bw-basket-count class="text-amber-600 font-black"></span></a>
             <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
             <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
             <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
@@ -299,9 +348,9 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         </script>
     </header>
 <style>
-.catmenu{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:10px 14px}
-.catmenu a{color:#0A2458;font-weight:700;font-size:13px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
-.catmenu a:hover{background:#FFD500;border-color:#FFD500}
+.catmenu{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;background:transparent;border-bottom:1px solid #E7DFC9;padding:12px 14px}
+.catmenu a{color:#0A2458;font-weight:600;font-size:13.5px;text-decoration:none;padding:8px 16px;border-radius:999px;border:1px solid #E0D7BE;background:#fff;box-shadow:0 1px 2px rgba(60,45,10,.05)}
+.catmenu a:hover{background:#FFD500;border-color:#E6BF00}
 </style>
 <nav class="catmenu" aria-label="Book categories">
 <a href="/category.html?cat=adventure">Adventure</a>
@@ -320,7 +369,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- WHAT THIS PLACE IS — one calm line under the header band (Dmitri, Dec 2, 2026:
          clears the Store vs Catalogue confusion at the door). Hand-built section;
          the data regen splices only the products fallback, so this carries through. -->
-    <div class="bg-white border-b border-slate-200">
+    <div class="border-b border-[#E7DFC9]">
         <p class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 text-center text-xs sm:text-sm text-slate-500">The shop of Blacksmith &amp; Witches — ebooks, services and art, bought here.</p>
     </div>
 
@@ -350,17 +399,17 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- SEARCH — high on the page, directly under the blue hero (owner’s order, Nov 20, 2026) -->
     <section class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <!-- Category Filter Bar (the search itself lives in the header since Nov 28, 2026) -->
-        <div class="flex flex-col md:flex-row gap-4 items-center justify-start bg-white p-4 rounded-2xl shadow-sm border border-slate-200">
+        <div class="flex flex-col md:flex-row gap-4 items-center justify-start px-1 py-1">
             <div class="flex flex-wrap gap-2 w-full md:w-auto" id="categoryFilters">
-                <a href="category.html?cat=all" class="cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm" data-i18n="catAll">All Releases</a>
-                <a href="category.html?cat=art" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_art">Art & Prints</a>
-                <a href="category.html?cat=books" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_books">Books & Zines</a>
-                <a href="category.html?cat=colouring-riddle" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_colouring-riddle">Colouring &amp; Riddle Books</a>
-                <a href="category.html?cat=gifts" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_gifts">Gifts</a>
-                <a href="category.html?cat=kids" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_kids">Kids' Books</a>
-                <a href="category.html?cat=music" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_music">Music &amp; Audio</a>
-                <a href="category.html?cat=services" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_services">Services</a>
-                <a href="category.html?cat=video" class="cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition" data-i18n="cat_video">Video</a>
+                <a href="category.html?cat=all" class="cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandNavy text-white transition shadow-sm" data-i18n="catAll">All Releases</a>
+                <a href="category.html?cat=art" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_art">Art & Prints</a>
+                <a href="category.html?cat=books" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_books">Books & Zines</a>
+                <a href="category.html?cat=colouring-riddle" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_colouring-riddle">Colouring &amp; Riddle Books</a>
+                <a href="category.html?cat=gifts" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_gifts">Gifts</a>
+                <a href="category.html?cat=kids" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_kids">Kids' Books</a>
+                <a href="category.html?cat=music" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_music">Music &amp; Audio</a>
+                <a href="category.html?cat=services" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_services">Services</a>
+                <a href="category.html?cat=video" class="cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition" data-i18n="cat_video">Video</a>
             </div>
         </div>
         <div id="searchFeedback" style="display:none" class="mt-3 items-center justify-between gap-3 flex-wrap rounded-xl border border-brandBlue bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 shadow-sm">
@@ -375,6 +424,137 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- NEW ON THE SHELF — static, picture-led house reviews of the latest uploads (always shown;
          compact strip since Nov 25, 2026 — Dmitri: the big cards looked nice but confusing);
          approved HOUSE NEWS posts from the news table render below them when published. -->
+    <!-- LEAD GRID — Dec 27, 2026 redesign (Dmitri's storefront mockup): the
+         eight lead books, cover assets in covers-lead/ under the names Dmitri
+         specified, each from the cover art he supplied. Prices on these cards
+         are the page's display figures (Dmitri's ruling, Dec 27, 2026: "Page
+         display only — checkout prices stay"); checkout runs on each book's
+         own item page / basket door, unchanged. The cart circle is HTML over
+         the cover — never baked into a cover image. Titans & Dragons of
+         Zenmly (Book Two) stands "in preparation" in the store data with no
+         checkout of its own, so its card leads to the Teraura Saga shelf. -->
+    <section id="leadGrid" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
+        <nav class="bw-leadpills" aria-label="Lead shelves">
+            <a href="#productGrid">All Books</a>
+            <a href="#productGrid" onclick="setSeriesFilter('teraura');return false;">Teraura Saga</a>
+            <a href="#productGrid" onclick="setSeriesFilter('classics');return false;">Annotated Classics</a>
+            <a href="category.html?cat=music">Music</a>
+            <a href="/">Store</a>
+        </nav>
+        <div class="bw-leadgrid">
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=1"><img src="https://bw-files.vercel.app/covers-lead/paul-of-teraura.jpg" alt="Paul of Teraura (Book One) by Dima Grossman — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('1', this)" aria-label="Add Paul of Teraura (Book One) to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=1" class="bw-leadtitle">Paul of Teraura (Book One)</a>
+                    <span class="bw-leadauthor">Dima Grossman</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$16.50 <span class="bw-was">$33.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=7"><img src="https://bw-files.vercel.app/covers-lead/meditations.jpg" alt="Meditations (Annotated) by Marcus Aurelius — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('7', this)" aria-label="Add Meditations (Annotated) to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=7" class="bw-leadtitle">Meditations (Annotated)</a>
+                    <span class="bw-leadauthor">Marcus Aurelius</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$14.50 <span class="bw-was">$29.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="#productGrid" onclick="setSeriesFilter('teraura');return false;"><img src="https://bw-files.vercel.app/covers-lead/titans-and-dragons.jpg" alt="Titans & Dragons of Zenmly by Dima Grossman — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <a href="#productGrid" onclick="setSeriesFilter('teraura');return false;" class="bw-cartbtn" aria-label="See the Teraura Saga shelf"><i data-lucide="shopping-cart"></i></a>
+                </div>
+                <figcaption>
+                    <a href="#productGrid" onclick="setSeriesFilter('teraura');return false;" class="bw-leadtitle">Titans &amp; Dragons of Zenmly</a>
+                    <span class="bw-leadauthor">Dima Grossman</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$17.50 <span class="bw-was">$35.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=32"><img src="https://bw-files.vercel.app/covers-lead/the-republic.jpg" alt="The Republic by Plato — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('32', this)" aria-label="Add The Republic to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=32" class="bw-leadtitle">The Republic</a>
+                    <span class="bw-leadauthor">Plato</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$16.00 <span class="bw-was">$32.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+        </div>
+        <div class="bw-leadhead">
+            <h2>50% Off Hundreds of Classics &amp; Sci-Fi</h2>
+            <a href="#productGrid">See All</a>
+        </div>
+        <div class="bw-leadgrid">
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=67"><img src="https://bw-files.vercel.app/covers-lead/frankenstein.jpg" alt="Frankenstein (Annotated) by Mary Shelley — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('67', this)" aria-label="Add Frankenstein (Annotated) to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=67" class="bw-leadtitle">Frankenstein (Annotated)</a>
+                    <span class="bw-leadauthor">Mary Shelley</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$14.00 <span class="bw-was">$28.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=242"><img src="https://bw-files.vercel.app/covers-lead/devils-dictionary.jpg" alt="The Devil's Dictionary by Ambrose Bierce — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('242', this)" aria-label="Add The Devil's Dictionary to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=242" class="bw-leadtitle">The Devil's Dictionary</a>
+                    <span class="bw-leadauthor">Ambrose Bierce</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$12.50 <span class="bw-was">$25.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=243"><img src="https://bw-files.vercel.app/covers-lead/tales-of-terror.jpg" alt="Tales of Terror and Mystery by Arthur Conan Doyle — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('243', this)" aria-label="Add Tales of Terror and Mystery to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=243" class="bw-leadtitle">Tales of Terror and Mystery</a>
+                    <span class="bw-leadauthor">Arthur Conan Doyle</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$13.00 <span class="bw-was">$26.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=57"><img src="https://bw-files.vercel.app/covers-lead/hugo-the-hedgehog.jpg" alt="Hugo the Hedgehog and the Forest Path by Dima Grossman — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('57', this)" aria-label="Add Hugo the Hedgehog and the Forest Path to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=57" class="bw-leadtitle">Hugo the Hedgehog and the Forest Path</a>
+                    <span class="bw-leadauthor">Dima Grossman</span>
+                    <span class="bw-leadfmt">Hardcover</span>
+                    <span class="bw-leadprice">$11.50 <span class="bw-was">$23.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
     <section id="houseNewsSection" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-8">
         <div class="text-center space-y-1 mb-4">
             <h2 class="text-lg sm:text-xl font-black tracking-tight text-brandNavy" data-i18n="newsTitle">New on the shelf</h2>
@@ -389,7 +569,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The Canterville Ghost (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('330', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -401,7 +581,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Ivanhoe (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('329', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -413,7 +593,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Treasure Island — Audiobook</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$9.95</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$9.95</span> <span class="bw-was">$19.90</span>
                         <button type="button" onclick="bwBasketAdd('328', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -425,7 +605,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Father Goriot (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('327', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -437,7 +617,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Ethan Frome (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('326', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -449,7 +629,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <div class="p-2 sm:p-2.5 flex flex-col gap-1 flex-grow">
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Vanity Fair (Annotated)</h3>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('325', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -469,45 +649,50 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <div class="flex gap-5 sm:gap-6 overflow-x-auto lg:overflow-visible pb-2 lg:pb-0">
             <figure class="w-[150px] sm:w-[170px] lg:w-auto lg:flex-1 shrink-0">
                 <a href="item.html?id=330" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/canterville-bn.jpg" alt="The Canterville Ghost by Oscar Wilde — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md">
+                    <img src="https://keplers-catalogue.vercel.app/covers/canterville-bn.jpg" alt="The Canterville Ghost by Oscar Wilde — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md rounded-[10px]">
                 </a>
                 <figcaption class="pt-2.5">
                     <span class="block text-sm font-bold text-brandNavy leading-snug">The Canterville Ghost</span>
                     <span class="block text-xs sm:text-sm text-slate-500 pt-0.5">Oscar Wilde</span>
+                    <span class="block pt-1 text-sm"><span class="font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span></span>
                 </figcaption>
             </figure>
             <figure class="w-[150px] sm:w-[170px] lg:w-auto lg:flex-1 shrink-0">
                 <a href="item.html?id=329" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/ivanhoe-bn.jpg" alt="Ivanhoe by Walter Scott — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md">
+                    <img src="https://keplers-catalogue.vercel.app/covers/ivanhoe-bn.jpg" alt="Ivanhoe by Walter Scott — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md rounded-[10px]">
                 </a>
                 <figcaption class="pt-2.5">
                     <span class="block text-sm font-bold text-brandNavy leading-snug">Ivanhoe</span>
                     <span class="block text-xs sm:text-sm text-slate-500 pt-0.5">Walter Scott</span>
+                    <span class="block pt-1 text-sm"><span class="font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span></span>
                 </figcaption>
             </figure>
             <figure class="w-[150px] sm:w-[170px] lg:w-auto lg:flex-1 shrink-0">
-                <img src="https://keplers-catalogue.vercel.app/covers/blackbeauty-bn.jpg" alt="Black Beauty by Anna Sewell — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md">
+                <img src="https://keplers-catalogue.vercel.app/covers/blackbeauty-bn.jpg" alt="Black Beauty by Anna Sewell — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md rounded-[10px]">
                 <figcaption class="pt-2.5">
                     <span class="block text-sm font-bold text-brandNavy leading-snug">Black Beauty</span>
                     <span class="block text-xs sm:text-sm text-slate-500 pt-0.5">Anna Sewell</span>
+                    <span class="block pt-1 text-sm"><span class="font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span></span>
                 </figcaption>
             </figure>
             <figure class="w-[150px] sm:w-[170px] lg:w-auto lg:flex-1 shrink-0">
                 <a href="item.html?id=116" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/treasureisland-bn.jpg" alt="Treasure Island by Robert Louis Stevenson — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md">
+                    <img src="https://keplers-catalogue.vercel.app/covers/treasureisland-bn.jpg" alt="Treasure Island by Robert Louis Stevenson — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md rounded-[10px]">
                 </a>
                 <figcaption class="pt-2.5">
                     <span class="block text-sm font-bold text-brandNavy leading-snug">Treasure Island</span>
                     <span class="block text-xs sm:text-sm text-slate-500 pt-0.5">Robert Louis Stevenson</span>
+                    <span class="block pt-1 text-sm"><span class="font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span></span>
                 </figcaption>
             </figure>
             <figure class="w-[150px] sm:w-[170px] lg:w-auto lg:flex-1 shrink-0">
                 <a href="item.html?id=134" class="block">
-                    <img src="https://keplers-catalogue.vercel.app/covers/wuthering-bn.jpg" alt="Wuthering Heights by Emily Bront&#235; — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md">
+                    <img src="https://keplers-catalogue.vercel.app/covers/wuthering-bn.jpg" alt="Wuthering Heights by Emily Bront&#235; — new cover" loading="lazy" style="aspect-ratio:2/3" class="w-full object-cover shadow-md rounded-[10px]">
                 </a>
                 <figcaption class="pt-2.5">
                     <span class="block text-sm font-bold text-brandNavy leading-snug">Wuthering Heights</span>
                     <span class="block text-xs sm:text-sm text-slate-500 pt-0.5">Emily Bront&#235;</span>
+                    <span class="block pt-1 text-sm"><span class="font-black text-brandDarkBlue">$7.45</span> <span class="bw-was">$14.90</span></span>
                 </figcaption>
             </figure>
         </div>
@@ -518,6 +703,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 
     <!-- CONTROLS & FILTERS -->
     <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+        <div class="flex items-end justify-between gap-4">
+            <h2 class="bw-serif text-[26px] sm:text-[32px] font-bold text-brandNavy leading-tight">Our Best New Releases</h2>
+            <a href="category.html?cat=all" class="text-sm font-semibold text-brandBlue hover:underline shrink-0 pb-1">See All</a>
+        </div>
         
         <!-- Creator Mode Banner (Visible when viewing My Works) -->
         <div id="myWorksBanner" class="hidden bg-brandDarkBlue text-white px-5 py-4 rounded-2xl flex items-center justify-between shadow-md">
@@ -767,7 +956,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">War and Peace (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Leo Tolstoy</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('307', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -780,7 +969,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Les Misérables (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Victor Hugo</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('306', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -793,7 +982,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">The War of the Worlds (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">H. G. Wells</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$7.45</span> <span class="bw-was">$14.90</span>
                         <button type="button" onclick="bwBasketAdd('78', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -806,7 +995,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">A Journey to the Centre of the Earth (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Jules Verne</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$5.45</span> <span class="bw-was">$10.90</span>
                         <button type="button" onclick="bwBasketAdd('73', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -819,7 +1008,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     <h3 class="text-xs sm:text-sm font-bold text-brandNavy leading-snug">Frankenstein (Annotated)</h3>
                     <p class="text-[11px] text-slate-500 leading-snug">Mary Shelley</p>
                     <div class="mt-auto pt-1.5 flex flex-col gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-2">
-                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$9.45</span>
+                        <span class="text-sm sm:text-base font-black text-brandDarkBlue">$9.45</span> <span class="bw-was">$18.90</span>
                         <button type="button" onclick="bwBasketAdd('67', this)" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-xs shadow transition">Add to Cart</button>
                     </div>
                 </div>
@@ -6639,10 +6828,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             wishlistOnly = false;
             currentPage = 1;
             document.querySelectorAll('.cat-btn').forEach(btn => {
-                btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                btn.className = "cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition";
             });
             const allBtn = document.querySelector('.cat-btn');
-            if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
+            if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandNavy text-white transition shadow-sm";
             closeProduct();
             updateWishlistBtn();
             renderProducts();
@@ -6711,9 +6900,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         function miniCardHtml(p) {
             const coverUrl = (p.cover_url || '').trim();
             const cover = coverUrl
-                ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')" alt="" loading="lazy" class="w-full h-28 object-cover rounded-lg border border-slate-200">`
-                : `<span class="w-full h-28 rounded-lg bg-blue-50 border border-slate-200 flex items-center justify-center text-brandBlue text-2xl font-black">${escHtml((p.title || '?').charAt(0))}</span>`;
-            const price = svcPriceLine(p);
+                ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')" alt="" loading="lazy" class="w-full h-28 object-cover rounded-[10px] shadow-sm">`
+                : `<span class="w-full h-28 rounded-[10px] bg-blue-50 border border-[#E0D7BE] flex items-center justify-center text-brandBlue text-2xl font-black">${escHtml((p.title || '?').charAt(0))}</span>`;
+            const priceNumR = Number(p.price);
+            const price = (p.category !== 'services' && priceNumR > 0)
+                ? `$${priceNumR.toFixed(2)} <span class="bw-was">$${(priceNumR * 2).toFixed(2)}</span>`
+                : svcPriceLine(p);
             return `<button type="button" onclick="openProduct('${p.id}')" class="shrink-0 w-28 text-left group">
                 ${cover}
                 <span class="block mt-1.5 text-xs font-bold text-brandDarkBlue leading-snug line-clamp-2 group-hover:underline">${escHtml(p.title)}</span>
@@ -6723,9 +6915,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         function railCardHtml(p) {
             const coverUrl = (p.cover_url || '').trim();
             const cover = coverUrl
-                ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')" alt="" loading="lazy" class="w-full aspect-[2/3] object-cover rounded-lg border border-slate-200 shadow-sm">`
-                : `<span class="w-full aspect-[2/3] rounded-lg bg-blue-50 border border-slate-200 flex items-center justify-center text-brandBlue text-4xl font-black">${escHtml((p.title || '?').charAt(0))}</span>`;
-            const price = svcPriceLine(p);
+                ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')" alt="" loading="lazy" class="bw-cover w-full aspect-[2/3] object-cover">`
+                : `<span class="w-full aspect-[2/3] rounded-[10px] bg-blue-50 border border-[#E0D7BE] flex items-center justify-center text-brandBlue text-4xl font-black">${escHtml((p.title || '?').charAt(0))}</span>`;
+            const priceNumR = Number(p.price);
+            const price = (p.category !== 'services' && priceNumR > 0)
+                ? `$${priceNumR.toFixed(2)} <span class="bw-was">$${(priceNumR * 2).toFixed(2)}</span>`
+                : svcPriceLine(p);
             return `<button type="button" onclick="openProduct('${p.id}')" class="shrink-0 w-36 sm:w-40 text-left group">
                 ${cover}
                 <span class="block mt-2 text-sm font-bold text-brandDarkBlue leading-snug line-clamp-2 group-hover:underline">${escHtml(p.title)}</span>
@@ -6751,7 +6946,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             defs.forEach(d => {
                 const members = products.filter(p => isPublicVisible(p) && (seriesOf(p) || {}).key === d.key).sort(d.sort).slice(0, 12);
                 if (!members.length) return;
-                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="text-lg sm:text-xl font-black tracking-tight text-brandNavy group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
+                html += `<div><button type="button" onclick="setSeriesFilter('${d.key}')" class="group text-left"><span class="bw-serif text-xl sm:text-2xl font-bold tracking-tight text-brandNavy group-hover:underline">${escHtml(seriesName(d.key))}</span><span class="block w-14 h-1 bg-brandYellow rounded-full mt-1.5"></span></button><div class="flex gap-3 overflow-x-auto pb-2 pt-4">${members.map(railCardHtml).join('')}</div></div>`;
             });
             wrap.innerHTML = html;
         }
@@ -7863,7 +8058,7 @@ ${basketBarHtml}
                 const card = document.createElement('div');
                 card.id = 'product-' + p.id;
                 card.style.scrollMarginTop = '120px';
-                card.className = "bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition flex flex-col overflow-hidden";
+                card.className = "bw-card flex flex-col";
                 
                 const isPending = p.status === 'pending';
                 const isRejected = p.status === 'rejected';
@@ -7880,35 +8075,51 @@ ${basketBarHtml}
                 const isOwner = currentUser && p.user_id === currentUser.id;
                 // Cover thumbnail at the B&N grid measure (152x228, 2:3; size alignment Dec 4, 2026) — only when the listing actually carries one; no placeholder otherwise.
                 const coverUrl = (p.cover_url || '').trim();
-                const coverHtml = p.category === 'services'
-                    ? `<div onclick="openProduct('${p.id}')" class="w-full aspect-[2/3] bg-brandDarkBlue flex flex-col items-center justify-center gap-2 cursor-pointer"><i data-lucide="wrench" class="w-8 h-8 text-brandYellow"></i><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span></div>`
-                    : (coverUrl
-                    ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="w-full max-w-[180px] mx-auto block aspect-[2/3] object-cover cursor-pointer">`
-                    : '');
-
                 const svcPlan = svcPlanFor(p.id);
-                const oneBtnHtml = svcPlan
+                // Redesign (Dec 27, 2026, Dmitri's storefront mockup): the cover
+                // carries a white circular cart button at its lower right — the
+                // same three behaviours the old full-width button had (service
+                // page / basket add / the product's own door). The circle is
+                // HTML over the cover, never part of the cover image. Services
+                // use their real cover when the listing carries one.
+                const circleBtn = svcPlan
+                    ? `<a href="${SVC_PAGES[Number(p.id)] ? 'services-' + SVC_PAGES[Number(p.id)] + '.html' : 'services.html#svc' + svcPlan.slot}" class="bw-cartbtn" aria-label="${t('svcPageBtn')}"><i data-lucide="arrow-up-right"></i></a>`
+                    : (!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0
+                        ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="bw-cartbtn" aria-label="Add to Cart"><i data-lucide="shopping-cart"></i></button>`
+                        : `<a href="${p.download_url || '#'}" target="_blank" rel="noopener noreferrer" class="bw-cartbtn" aria-label="${actionLabel}"><i data-lucide="${isFree ? 'download' : 'shopping-cart'}"></i></a>`);
+                const doorBtn = svcPlan
                     ? `<a href="${SVC_PAGES[Number(p.id)] ? 'services-' + SVC_PAGES[Number(p.id)] + '.html' : 'services.html#svc' + svcPlan.slot}" class="block w-full text-center bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">${t('svcPageBtn')}</a>`
                     : (!isFree && String(p.download_url || '').indexOf('https://buy.stripe.com/') === 0
                         ? `<button type="button" onclick="bwBasketAdd('${p.id}', this)" class="w-full bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">Add to Cart</button>`
                         : `<a href="${p.download_url || '#'}" target="_blank" rel="noopener noreferrer" class="block w-full text-center bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-4 py-2.5 rounded-full text-sm transition shadow">${actionLabel}</a>`);
+                const coverInner = coverUrl
+                    ? `<img src="${bwThumb(coverUrl).replace(/"/g, '%22')}" data-full="${coverUrl.replace(/"/g, '%22')}" onerror="this.onerror=null;this.src=this.getAttribute('data-full')}" alt="Cover of ${String(p.title).replace(/"/g, '&quot;')}" loading="lazy" onclick="openProduct('${p.id}')" class="bw-cover w-full block aspect-[2/3] object-cover cursor-pointer">`
+                    : (p.category === 'services'
+                        ? `<div onclick="openProduct('${p.id}')" class="bw-cover w-full aspect-[2/3] bg-brandDarkBlue flex flex-col items-center justify-center gap-2 cursor-pointer"><i data-lucide="wrench" class="w-8 h-8 text-brandYellow"></i><span class="text-[10px] font-bold tracking-widest text-brandYellow">SERVICES</span></div>`
+                        : '');
+                const coverHtml = coverInner
+                    ? `<div class="bw-coverwrap">${coverInner}${statusBadge ? `<span class="bw-statusbadge">${statusBadge}</span>` : ''}${circleBtn}</div>`
+                    : '';
+                // Dmitri's extension (Dec 27, 2026): every book card shows its
+                // selling price with a struck-through was-price at exactly
+                // double (page display only; checkout prices unchanged).
+                // Services keep their established price lines.
+                const priceNum = Number(p.price);
+                const priceHtml = (p.category !== 'services' && !svcPlan && priceNum > 0)
+                    ? `$${priceNum.toFixed(2)} <span class="bw-was">$${(priceNum * 2).toFixed(2)}</span>`
+                    : priceDisplay;
                 card.innerHTML = `
                     ${coverHtml}
-                    <div class="p-4 flex flex-col gap-1.5 flex-grow">
-                        <div class="flex justify-between items-start gap-2">
-                            <span class="text-[11px] font-bold uppercase tracking-wider text-brandBlue bg-blue-50 px-2 py-0.5 rounded-lg">${catLabel(p.category)}</span>
-                            ${statusBadge}
+                    <div class="pt-3 flex flex-col gap-[3px] flex-grow">
+                        <h3 class="text-[15px] font-bold text-brandNavy leading-snug cursor-pointer hover:underline line-clamp-2" onclick="openProduct('${p.id}')">${p.title}</h3>
+                        <p class="text-[13px] text-slate-500 truncate">${t('byWord')} ${p.creator}</p>
+                        <p class="text-[12.5px] font-medium text-slate-600">${formatsStr}</p>
+                        <div class="mt-auto pt-1.5 flex items-center justify-between gap-2">
+                            <span class="text-[15px] font-black text-brandDarkBlue">${priceHtml}</span>
+                            <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-base leading-none px-1 py-0.5 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
                         </div>
-                        <h3 class="text-base font-bold text-brandNavy leading-snug cursor-pointer hover:underline line-clamp-2" onclick="openProduct('${p.id}')">${p.title}</h3>
-                        <p class="text-xs text-slate-500">${t('byWord')} ${p.creator}</p>
-                        <div class="mt-auto pt-2 flex items-center justify-between gap-2">
-                            <span class="text-lg font-black text-brandDarkBlue">${priceDisplay}</span>
-                            <button type="button" data-wish-btn="${p.id}" onclick="toggleWishlist('${p.id}')" class="text-lg leading-none px-1.5 py-1 text-slate-400 transition" title="${t('addWishlist')}">&#9825;</button>
-                        </div>
-                    </div>
-                    <div class="px-4 pb-4">
-                        ${oneBtnHtml}
-                        ${isOwner ? `<button onclick="deleteProduct('${p.id}')" class="block mx-auto mt-1.5 text-xs text-red-500 hover:text-red-700 font-semibold px-2 py-1">${t('deleteBtn')}</button>` : ''}
+                        ${coverInner ? '' : `<div class="pt-2">${doorBtn}</div>`}
+                        ${isOwner ? `<button onclick="deleteProduct('${p.id}')" class="block mx-auto mt-1 text-xs text-red-500 hover:text-red-700 font-semibold px-2 py-1">${t('deleteBtn')}</button>` : ''}
                     </div>
                 `;
                 grid.appendChild(card);
@@ -7930,9 +8141,9 @@ ${basketBarHtml}
             currentSeries = null;
             currentPage = 1;
             document.querySelectorAll('.cat-btn').forEach(btn => {
-                btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                btn.className = "cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition";
             });
-            btnEl.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
+            btnEl.className = "cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandNavy text-white transition shadow-sm";
             renderProducts();
         }
 
@@ -7960,10 +8171,10 @@ ${basketBarHtml}
             if (searchQuery.trim() && currentCategory !== 'all') {
                 currentCategory = 'all';
                 document.querySelectorAll('.cat-btn').forEach(btn => {
-                    btn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+                    btn.className = "cat-btn px-4 py-2 rounded-full text-xs font-semibold bg-white text-brandNavy border border-[#E0D7BE] hover:bg-[#FFF3C4] transition";
                 });
                 const allBtn = Array.from(document.querySelectorAll('.cat-btn')).find(b => (b.getAttribute('onclick') || '').indexOf("'all'") > -1);
-                if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-xl text-xs font-bold bg-brandDarkBlue text-white transition shadow-sm";
+                if (allBtn) allBtn.className = "cat-btn px-4 py-2 rounded-full text-xs font-bold bg-brandNavy text-white transition shadow-sm";
             }
             renderProducts();
         }
