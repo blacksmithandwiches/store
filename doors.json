@@ -8901,6 +8901,31 @@
   ]
  },
  {
+  "id": 336,
+  "slug": "kidnapped-annotated",
+  "title": "Kidnapped (Annotated)",
+  "creator": "Robert Louis Stevenson",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 225",
+  "cover": "https://keplers-catalogue.vercel.app/covers/stevenson-kidnapped.jpg",
+  "description": "Robert Louis Stevenson's Kidnapped complete and unabridged in its thirty chapters, with Stevenson's dedication to Charles Baxter and the Preface to the Biographical Edition by Mrs. Stevenson, as carried by Project Gutenberg eBook #421 — with an original introduction, a note on the texts, section notes, a short life of Stevenson with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 225.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZufZhaNh0cZ6Yy5pD3VD33"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
