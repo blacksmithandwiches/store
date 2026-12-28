@@ -8826,6 +8826,31 @@
   ]
  },
  {
+  "id": 333,
+  "slug": "oliver-twist-annotated",
+  "title": "Oliver Twist (Annotated)",
+  "creator": "Charles Dickens",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 222",
+  "cover": "https://keplers-catalogue.vercel.app/covers/dickens-oliver-twist.jpg",
+  "description": "Charles Dickens's Oliver Twist complete and unabridged in its fifty-three chapters, as carried by Project Gutenberg eBook #730 — with an original introduction, a note on the texts, section notes, a short life of Dickens with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 222.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNifZh1cH6BnaaK4lz3VD30"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
