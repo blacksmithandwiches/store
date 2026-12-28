@@ -8926,6 +8926,31 @@
   ]
  },
  {
+  "id": 337,
+  "slug": "a-little-princess-annotated",
+  "title": "A Little Princess (Annotated)",
+  "creator": "Frances Hodgson Burnett",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 226",
+  "cover": "https://keplers-catalogue.vercel.app/covers/burnett-a-little-princess.jpg",
+  "description": "Frances Hodgson Burnett's A Little Princess complete and unabridged in its nineteen chapters, as carried by Project Gutenberg eBook #146 — with an original introduction, a note on the texts, section notes, a short life of Burnett with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 226.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq14nbRlcZL4QqdW93VD34"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
