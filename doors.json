@@ -8876,6 +8876,31 @@
   ]
  },
  {
+  "id": 335,
+  "slug": "the-amphibian-man-annotated",
+  "title": "The Amphibian Man (Annotated)",
+  "creator": "Alexander Belyaev",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 224",
+  "cover": "https://keplers-catalogue.vercel.app/covers/belyaev-the-amphibian.jpg",
+  "description": "Alexander Belyaev's The Amphibian Man complete and unabridged in its three parts and thirty-one chapters, in the Foreign Languages Publishing House (Moscow) translation by L. Kolesnikov — with an original introduction, a note on the texts, section notes, a short life of Belyaev with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 224.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/dRm6oH3kP8Jv3Mm2dr3VD32"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
