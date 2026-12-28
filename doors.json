@@ -8851,6 +8851,31 @@
   ]
  },
  {
+  "id": 334,
+  "slug": "the-monk-annotated",
+  "title": "The Monk (Annotated)",
+  "creator": "M. G. Lewis",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 223",
+  "cover": "https://keplers-catalogue.vercel.app/covers/lewis-the-monk.jpg",
+  "description": "M. G. Lewis's The Monk complete and unabridged in its twelve chapters, with the author's Preface and Advertisement, as carried by Project Gutenberg eBook #601 — with an original introduction, a note on the texts, section notes, a short life of Lewis with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 223.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/cNi5kD5sX3pb5Uu2dr3VD31"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
