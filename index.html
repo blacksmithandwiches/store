@@ -126,13 +126,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 </script>
 <style id="bw-redesign-dec27">
 /* MAIN-PAGE REDESIGN — Dec 27, 2026, on Dmitri's storefront mockup:
-   warm cream ground, navy Playfair serif display type, cover-forward
+   white ground (ground switched from warm cream to white Dec 28, 2026,
+   on Dmitri's ruling — "Switch the main page to white"; everything else
+   in the redesign stands), navy Playfair serif display type, cover-forward
    cards, a white circular cart button riding on each cover (HTML/CSS,
    never baked into a cover image), and book prices shown with a
    struck-through was-price at double (Dmitri's ruling: page display
    only — checkout prices and Stripe doors unchanged). Presentation
    only: no data, price, door or handler is changed by this block. */
-body.bg-brandBg { background: #FAF6ED; }
+body.bg-brandBg { background: #FFFFFF; }
 .bw-serif { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; }
 section h2, main h2 { font-family: 'Playfair Display', Georgia, 'Times New Roman', serif; }
 .bw-was { color: #9AA3AF; text-decoration: line-through; font-weight: 500; font-size: .86em; margin-left: .3rem; white-space: nowrap; }
@@ -195,7 +197,7 @@ section h2, main h2 { font-family: 'Playfair Display', Georgia, 'Times New Roman
          headings. The mobile departments drawer (.bw-topnav, above) follows.
          White wordmark and navigation text unchanged; no other #005BBB
          use on the page is touched. -->
-    <header class="bg-[#FAF6ED] text-brandNavy border-b border-[#E7DFC9] sticky top-0 z-50 shadow-sm">
+    <header class="bg-[#FFFFFF] text-brandNavy border-b border-[#E7DFC9] sticky top-0 z-50 shadow-sm">
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
@@ -549,6 +551,34 @@ section h2, main h2 { font-family: 'Playfair Display', Georgia, 'Times New Roman
                     <span class="bw-leadauthor">Dima Grossman</span>
                     <span class="bw-leadfmt">Hardcover</span>
                     <span class="bw-leadprice">$11.50 <span class="bw-was">$23.00</span></span>
+                    <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <!-- BELYAEV SPOTLIGHT — Dec 28, 2026, Dmitri's order ("put him on front page"):
+         Alexander Belyaev, pioneer of Soviet science fiction. The card carries the
+         book's real cover — the same cover_url as its item page (Dmitri's
+         cover-consistency rule) — and links to that item page. -->
+    <section id="belyaevSpotlight" class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pt-10">
+        <div class="bw-leadhead" style="padding-top:0">
+            <div>
+                <h2 class="bw-serif text-[26px] sm:text-[32px] font-bold text-brandNavy leading-tight">Alexander Belyaev</h2>
+                <p class="text-[15px] text-neutral-600 mt-1">A pioneer of Soviet science fiction — the author of <em>Professor Dowell's Head</em> and <em>The Amphibian Man</em>, the story of Ichthyander, the boy who lived in the sea.</p>
+            </div>
+        </div>
+        <div class="bw-leadgrid">
+            <figure class="bw-leadcard">
+                <div class="bw-coverwrap">
+                    <a href="item.html?id=335"><img src="https://keplers-catalogue.vercel.app/covers/belyaev-the-amphibian.jpg" alt="The Amphibian Man (Annotated) by Alexander Belyaev — cover" loading="lazy" class="bw-cover w-full block aspect-[2/3] object-cover"></a>
+                    <button type="button" class="bw-cartbtn" onclick="bwBasketAdd('335', this)" aria-label="Add The Amphibian Man (Annotated) to cart"><i data-lucide="shopping-cart"></i></button>
+                </div>
+                <figcaption>
+                    <a href="item.html?id=335" class="bw-leadtitle">The Amphibian Man (Annotated)</a>
+                    <span class="bw-leadauthor">Alexander Belyaev</span>
+                    <span class="bw-leadfmt">eBook</span>
+                    <span class="bw-leadprice">$5.45 <span class="bw-was">$10.90</span></span>
                     <span class="bw-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
                 </figcaption>
             </figure>
@@ -6780,6 +6810,22 @@ section h2, main h2 { font-family: 'Playfair Display', Georgia, 'Times New Roman
                                 "description": "M. G. Lewis's The Monk complete and unabridged in its twelve chapters, with the author's Preface and Advertisement, as carried by Project Gutenberg eBook #601 — with an original introduction, a note on the texts, section notes, a short life of Lewis with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 223.",
                                 "download_url": "https://buy.stripe.com/cNi5kD5sX3pb5Uu2dr3VD31",
                                 "cover_url": "https://keplers-catalogue.vercel.app/covers/lewis-the-monk.jpg"
+                    },
+                    {
+                                "id": 335,
+                                "title": "The Amphibian Man (Annotated)",
+                                "creator": "Alexander Belyaev",
+                                "category": "books",
+                                "price": 5.45,
+                                "formats": [
+                                            "EPUB"
+                                ],
+                                "status": "approved",
+                                "badge": "Blacksmith & Witches Classics - Volume 224",
+                                "excerpt": null,
+                                "description": "Alexander Belyaev's The Amphibian Man complete and unabridged in its three parts and thirty-one chapters, in the Foreign Languages Publishing House (Moscow) translation by L. Kolesnikov — with an original introduction, a note on the texts, section notes, a short life of Belyaev with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 224.",
+                                "download_url": "https://buy.stripe.com/dRm6oH3kP8Jv3Mm2dr3VD32",
+                                "cover_url": "https://keplers-catalogue.vercel.app/covers/belyaev-the-amphibian.jpg"
                     }
         ];
 
