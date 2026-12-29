@@ -8951,6 +8951,31 @@
   ]
  },
  {
+  "id": 338,
+  "slug": "the-pilgrim-s-progress-annotated",
+  "title": "The Pilgrim's Progress (Annotated)",
+  "creator": "John Bunyan",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 227",
+  "cover": "https://keplers-catalogue.vercel.app/covers/bunyan-pilgrims-progress.jpg",
+  "description": "John Bunyan's The Pilgrim's Progress, Part One, complete and unabridged, as carried by Project Gutenberg eBook #131 — with an original introduction, a note on the texts, section notes, a short life of Bunyan with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 227.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQaEX6x1aRDciSdW93VD35"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
