@@ -9051,6 +9051,31 @@
   ]
  },
  {
+  "id": 342,
+  "slug": "on-the-origin-of-species-annotated",
+  "title": "On the Origin of Species (Annotated)",
+  "creator": "Charles Darwin",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 231",
+  "cover": "https://keplers-catalogue.vercel.app/covers/darwin-origin-of-species.jpg",
+  "description": "Charles Darwin's On the Origin of Species, complete and unabridged in the first edition of 1859 — the Introduction, all fourteen chapters each headed by Darwin's own printed summary, and the book's own Index, as carried by Project Gutenberg eBook #1228 — with an original introduction, a note on the texts, section notes, a short life of Charles Darwin with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 231.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/28EcN5aNh5xj2Ii5pD3VD39"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
