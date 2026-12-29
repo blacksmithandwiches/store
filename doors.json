@@ -9001,6 +9001,56 @@
   ]
  },
  {
+  "id": 340,
+  "slug": "david-copperfield-annotated",
+  "title": "David Copperfield (Annotated)",
+  "creator": "Charles Dickens",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 229",
+  "cover": "https://keplers-catalogue.vercel.app/covers/dickens-david-copperfield.jpg",
+  "description": "Charles Dickens's David Copperfield, complete and unabridged, with the author's own Dedication and two Prefaces, as carried by Project Gutenberg eBook #766 — with an original introduction, a note on the texts, section notes, a short life of Charles Dickens with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 229.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cIaEXg7BaRDciS8BP3VD37"
+   }
+  ]
+ },
+ {
+  "id": 341,
+  "slug": "the-mysteries-of-udolpho-annotated",
+  "title": "The Mysteries of Udolpho (Annotated)",
+  "creator": "Ann Radcliffe",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 230",
+  "cover": "https://keplers-catalogue.vercel.app/covers/radcliffe-mysteries-of-udolpho.jpg",
+  "description": "Ann Radcliffe's The Mysteries of Udolpho, complete and unabridged in its four volumes and fifty-seven chapters, with the book epigraph, every chapter's verse epigraph, and all the inset poems, as carried by Project Gutenberg eBook #3268 — with an original introduction, a note on the texts, section notes, a short life of Ann Radcliffe with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 230.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/fZucN53kP8Jv2IiaJX3VD38"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
