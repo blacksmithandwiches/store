@@ -8,8 +8,9 @@
 <meta name="description" content="Search Blacksmith &amp; Witches books, classics, music, video and creator releases. Partial spelling works — try chekh, terau, tao." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--blue:#005BBB;--blue-dark:#004794;--yellow:#FFD500;--yellow-dark:#E6BF00;--ink:#111827;--muted:#4B5563;--border:#E5E7EB;--radius:14px}
+:root{--bg:#f8f7f2;--blue:#073B2B;--blue-dark:#062D22;--yellow:#d8b66f;--yellow-dark:#C6A15B;--ink:#20251f;--muted:#737a70;--border:#e8e7df;--radius:14px}
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;padding:0;max-width:100%;overflow-x:hidden;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Inter,Helvetica,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
@@ -33,7 +34,7 @@ a{color:inherit;text-decoration:none}
 .bw-chips-label{font-size:12px;font-weight:700;color:var(--muted)}
 .bw-chip{border:1px solid var(--border);background:var(--bg);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:12px;font-weight:700;cursor:pointer}
 .bw-chip:hover{border-color:var(--blue);color:var(--blue)}
-.bw-chip[aria-pressed="true"]{background:#005BBB;border-color:#005BBB;color:#fff}
+.bw-chip[aria-pressed="true"]{background:#073B2B;border-color:#073B2B;color:#fff}
 .bw-results-section{padding:24px 0 56px}
 .bw-status-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border:1px solid var(--border);border-left:4px solid var(--blue);border-radius:10px;margin-bottom:22px;font-size:14px}
 .bw-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
@@ -57,13 +58,13 @@ a{color:inherit;text-decoration:none}
   .bw-head{background:#FFFFFF;color:#10271E;position:sticky;top:0;z-index:60;box-shadow:0 5px 22px rgba(11,43,23,.08)}
   .bw-head a{color:#10271E;text-decoration:none}
   .bw-head .container{max-width:1600px;margin:0 auto;padding-left:16px;padding-right:16px}
-  .bw-util{border-bottom:1px solid rgba(242,239,232,.14);background:#004794;font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .bw-util{border-bottom:1px solid rgba(242,239,232,.14);background:#062D22;font-family:"IBM Plex Mono",ui-monospace,monospace}
   .bw-util-inner{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding-top:6px;padding-bottom:6px;font-size:12px}
   .bw-util-left,.bw-util-right{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px}
   .bw-util-right{margin-left:auto}
   .bw-util a{font-weight:600}
-  .bw-util a:hover{color:#FFD500}
-  .bw-util-signin{color:#FFD500 !important;font-weight:700;text-decoration:underline !important;text-underline-offset:2px}
+  .bw-util a:hover{color:#d8b66f}
+  .bw-util-signin{color:#d8b66f !important;font-weight:700;text-decoration:underline !important;text-underline-offset:2px}
   .bw-account-door{display:inline-block;line-height:1.3;text-decoration:none}
   .bw-account-door .bw-door-hello{display:block;font-size:11px;font-weight:400;color:#637168}
   .bw-account-door .bw-door-acct{display:block;font-size:13px;font-weight:700;color:#10271E}
@@ -80,30 +81,30 @@ a{color:inherit;text-decoration:none}
   .bw-brand-tag{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:.18em;color:#405449}
   .bw-catdrop{position:relative;flex:none}
   .bw-catdrop-btn{display:inline-flex;align-items:center;gap:6px;background:transparent;border:none;cursor:pointer;color:#FFFFFF;font-size:13px;font-weight:600;padding:8px 2px;font-family:inherit}
-  .bw-catdrop-btn:hover{color:#FFD500}
-  .bw-catdrop-panel{position:absolute;top:calc(100% + 6px);left:0;z-index:80;min-width:196px;padding:6px;background:#005BBB;border:1px solid rgba(242,239,232,.2);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none}
+  .bw-catdrop-btn:hover{color:#d8b66f}
+  .bw-catdrop-panel{position:absolute;top:calc(100% + 6px);left:0;z-index:80;min-width:196px;padding:6px;background:#073B2B;border:1px solid rgba(242,239,232,.2);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.35);display:none}
   .bw-catdrop-panel.bw-open{display:block}
   .bw-catdrop-item{display:block;padding:7px 10px;border-radius:7px;font-size:13.5px;font-weight:600;color:#FFFFFF !important}
-  .bw-catdrop-item:hover{background:rgba(242,239,232,.1);color:#FFD500 !important}
+  .bw-catdrop-item:hover{background:rgba(242,239,232,.1);color:#d8b66f !important}
   .bw-search{display:flex;align-items:center;gap:8px;flex:1 1 260px;min-width:300px}
   .bw-search-box{flex:1;display:flex;background:#FFFFFF;border:1px solid #DCE3DC;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(6,45,34,.10)}
   .bw-search-box input{flex:1;min-width:0;border:none;outline:none;padding:10px 14px;font-size:14px;color:#111827;background:#FFFFFF;font-family:inherit}
   .bw-search-btn{background:#073B2B;color:#FFFFFF;border:none;cursor:pointer;font-weight:800;font-size:13px;padding:10px 18px;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.25);flex:none;font-family:inherit}
   .bw-search-btn:hover{background:#062D22}
   .bw-search-adv{font-size:11px;font-weight:600;color:#EEF4FB !important;flex:none}
-  .bw-search-adv:hover{color:#FFD500 !important}
+  .bw-search-adv:hover{color:#d8b66f !important}
   .bw-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
   .bw-catrow{border-top:1px solid rgba(242,239,232,.12)}
   .bw-catrow-inner{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:8px;padding-bottom:8px}
   .bw-catrow-item{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:13px;font-weight:600;color:#FFFFFF !important;border:1px solid rgba(242,239,232,.28);background:rgba(242,239,232,.06);padding:6px 10px;border-radius:9px;transition:background .15s,color .15s}
-  .bw-catrow-item svg{color:#FFD500;flex:none}
-  .bw-catrow-item:hover{background:rgba(242,239,232,.14);color:#FFD500 !important}
+  .bw-catrow-item svg{color:#d8b66f;flex:none}
+  .bw-catrow-item:hover{background:rgba(242,239,232,.14);color:#d8b66f !important}
   /* --- Slim header (Dec 4, 2026 — Amazon/B&N pattern): band right cluster,
          written departments row, apps grid --- */
   .bw-band-right{display:flex;align-items:center;flex-wrap:wrap;gap:4px 16px;margin-left:auto;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px}
   @media (min-width:1280px){ .bw-band-right{max-width:250px} }
   .bw-band-right a{font-weight:600}
-  .bw-band-right a:hover{color:#FFD500}
+  .bw-band-right a:hover{color:#d8b66f}
   .bw-basket-door{display:inline-flex;align-items:center;gap:6px}
   .bw-basket-count{font-weight:900;color:#78B82A}
   .bw-navrow{border-top:1px solid #F0F2EF}
@@ -116,18 +117,18 @@ a{color:inherit;text-decoration:none}
   .bw-apps-wrap{position:relative;flex:none}
   .bw-apps-btn{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:8px;background:transparent;border:none;cursor:pointer;color:#073B2B;padding:0}
   .bw-apps-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
-  .bw-apps-panel{background:#004794;border:1px solid rgba(255,255,255,.22);border-radius:14px;box-shadow:0 14px 30px rgba(2,10,40,.45);padding:10px}
+  .bw-apps-panel{background:#062D22;border:1px solid rgba(255,255,255,.22);border-radius:14px;box-shadow:0 14px 30px rgba(2,10,40,.45);padding:10px}
   .bw-apps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
   .bw-apps-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:12px 4px;border-radius:10px;color:#FFFFFF !important;font-size:12px;font-weight:600;text-align:center;text-decoration:none;line-height:1.25}
-  .bw-apps-tile:hover{background:rgba(255,255,255,.09);color:#FFD500 !important}
-  .bw-apps-tile svg{color:#FFD500;flex:none}
+  .bw-apps-tile:hover{background:rgba(255,255,255,.09);color:#d8b66f !important}
+  .bw-apps-tile svg{color:#d8b66f;flex:none}
   @media (max-width:640px){ .bw-brand-name{font-size:24px} .bw-brand-emblem{height:42px} .bw-search-adv{display:none} }
   @media (max-width:900px){ .bw-search{flex-basis:100%;order:3} }
 
   .bw-pager{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:28px 0 8px}
-  .bw-pager button{min-width:40px;height:40px;padding:0 12px;border:1.5px solid #005BBB;background:#fff;color:#005BBB;font-weight:600;font-size:15px;border-radius:8px;cursor:pointer}
+  .bw-pager button{min-width:40px;height:40px;padding:0 12px;border:1.5px solid #073B2B;background:#fff;color:#073B2B;font-weight:600;font-size:15px;border-radius:8px;cursor:pointer}
   .bw-pager button:hover:not(:disabled){background:#eaf2fb}
-  .bw-pager button[aria-current="page"]{background:#005BBB;color:#fff;cursor:default}
+  .bw-pager button[aria-current="page"]{background:#073B2B;color:#fff;cursor:default}
   .bw-pager button:disabled{opacity:.35;cursor:default}
   .bw-pager .bw-pager-gap{padding:0 2px;color:#555}
   .bw-pager .bw-pager-info{flex-basis:100%;text-align:center;color:#555;font-size:13.5px;margin-top:2px}
@@ -140,6 +141,34 @@ a{color:inherit;text-decoration:none}
   .bw-brand-name .ks-shelf{color:#78B82A}
   .bw-head .bw-lang-gear-btn{color:#073B2B}
   .bw-head .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
+
+  /* KiwiShelf rollout — Jan 1, 2027: the front page's design language
+     (forest header, deep-green footer, Playfair/DM Sans) laid over the
+     standing search machinery. Overrides only; nothing above is removed. */
+  html,body{font-family:'DM Sans',Arial,sans-serif}
+  h1,h2{font-family:'Playfair Display',Georgia,serif}
+  .bw-card{background:#fff}
+  .bw-search-input{background:#fff}
+  .bw-chip{background:#fff}
+  .bw-head{background:#073B2B;color:#f8f7f2;box-shadow:0 5px 22px rgba(6,45,34,.28)}
+  .bw-head a{color:#f8f7f2}
+  .bw-brand-name{color:#f8f5e9;font-family:'Playfair Display',Georgia,serif}
+  .bw-brand:hover .bw-brand-name{color:#ffffff}
+  .bw-brand-tag{color:#b5c3b5}
+  .bw-account-door .bw-door-hello{color:#B5D96B}
+  .bw-account-door .bw-door-acct{color:#f8f7f2}
+  .bw-account-door:hover .bw-door-acct{color:#78B82A}
+  .bw-wish-heart{color:#78B82A}
+  .bw-navrow{border-top:1px solid rgba(255,255,255,.14)}
+  .bw-navlink{color:#f8f7f2 !important}
+  .bw-navlink:hover{color:#78B82A !important}
+  .bw-navrow-right a{color:#f8f7f2}
+  .bw-apps-btn{color:#f8f7f2}
+  .bw-apps-btn:hover{color:#78B82A;background:rgba(255,255,255,.08)}
+  .bw-head .bw-lang-gear-btn{color:#f8f7f2}
+  .bw-head .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(255,255,255,.08)}
+  .bw-footer{background:#062D22;color:#b7c4b8;border-top:none}
+  .bw-footer a{color:#d8b66f !important}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPZT7J2M41"></script>
@@ -198,7 +227,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
              door on by removing the inline style and setting the real
              basket href. No header rework then. -->
         <a href="basket.html" data-bw-basket-slot="band" class="bw-basket-door">
-          <svg class="lucide-shopping-cart" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#073B2B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg>
+          <svg class="lucide-shopping-cart" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="#f8f7f2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg>
           <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="bw-basket-count"></span>
         </a>
         <div id="bwAppsWrap" class="bw-apps-wrap">
@@ -282,7 +311,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 <style>
 .catmenu{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:10px 14px}
 .catmenu a{color:#0A2458;font-weight:700;font-size:13px;text-decoration:none;padding:6px 12px;border-radius:999px;border:1px solid #dbe4ee;background:#fff}
-.catmenu a:hover{background:#FFD500;border-color:#FFD500}
+.catmenu a:hover{background:#d8b66f;border-color:#d8b66f}
 </style>
 <nav class="catmenu" aria-label="Book categories">
 <a href="/category.html?cat=adventure">Adventure</a>
@@ -343,7 +372,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 </main>
 <footer class="bw-footer">
   <div class="bw-container bw-footer-inner">
-    <div><a href="https://blacksmithandwitches.com" style="font-weight:700;color:var(--blue);"><strong>Blacksmith &amp; Witches</strong></a> &middot; Ottawa, Canada</div>
+    <div><img src="assets/kiwishelf-mark.svg" alt="" style="width:30px;height:30px;vertical-align:-9px;margin-right:9px"><a href="https://blacksmithandwitches.com" style="font-weight:700;color:var(--blue);"><strong>Blacksmith &amp; Witches</strong></a> &middot; Ottawa, Canada</div>
     <div><a href="https://home.blacksmithandwitches.com" style="font-weight:700;color:var(--blue);" data-i18n="srchHome">Home</a> &nbsp;&middot;&nbsp; <a href="/" style="font-weight:700;color:var(--blue);" data-i18n="srchStore">Store</a></div>
   </div>
 </footer>
