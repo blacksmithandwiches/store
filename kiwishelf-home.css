@@ -133,3 +133,22 @@ footer>small{width:100%;border-top:1px solid #ffffff1a;padding-top:15px;font-siz
 .news-card .news-meta{font-size:10px;color:var(--muted);margin:0 0 8px;letter-spacing:.04em;text-transform:uppercase}
 .news-card .news-body{font-size:12px;line-height:1.55;color:#43503f;margin:0;white-space:pre-line}
 @media(max-width:760px){.product-grid.six{grid-template-columns:repeat(2,minmax(0,1fr))}.news-grid{grid-template-columns:1fr}}
+
+/* ——— House doors restoration (Jan 1, 2027): the old front page's house
+   navigation row and whole-house footer doors, restated in the design's
+   language (Dmitri's report: "links are missing"). ——— */
+.house-nav{background:#fff;border-bottom:1px solid var(--line)}
+.house-nav-row{max-width:1240px;margin:0 auto;padding:0 5.2%;display:flex;align-items:center;gap:20px;overflow-x:auto;scrollbar-width:none}
+.house-nav-row::-webkit-scrollbar{display:none}
+.house-nav a{font:600 10px var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--ink);text-decoration:none;white-space:nowrap;padding:11px 0}
+.house-nav a:hover{color:var(--kiwi-dark)}
+.house-nav-side{margin-left:auto;display:flex;gap:18px}
+.house-nav-side a{color:var(--muted)}
+.footer-house{width:100%;border-top:1px solid #ffffff1a;padding-top:18px}
+.footer-house-title{font:600 13px var(--serif);color:#e8efe7;margin:0 0 12px}
+.footer-house-links{display:flex;flex-wrap:wrap;gap:12px 26px}
+.footer-house-links a{font-size:9px;color:#dce4dc;text-decoration:none;line-height:1.55}
+.footer-house-links a small{display:block;font-size:8px;color:#8f9e91}
+.footer-house-links a:hover{color:var(--kiwi)}
+.footer-house-links a:hover small{color:#b7c4b8}
+@media(max-width:760px){.house-nav-row{padding:0 5%}}
