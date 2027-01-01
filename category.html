@@ -144,7 +144,7 @@
   if (!(page >= 1)) page = 1;
   var canon = document.querySelector('link[rel="canonical"]') || document.createElement('link');
   canon.rel = 'canonical';
-  canon.href = 'https://blacksmithandwitches.com/category.html?cat=' + encodeURIComponent(cat);
+  canon.href = 'https://kiwishelf.com/category.html?cat=' + encodeURIComponent(cat);
   if (!canon.parentNode) document.head.appendChild(canon);
   document.documentElement.lang = curLang;
   var name = isGenre ? GENRE_LABELS[cat] : (cat === 'all' ? t('catAll') : catLabel(cat));

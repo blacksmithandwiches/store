@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin — Blacksmith &amp; Witches Marketplace</title>
+    <title>Back Office — Blacksmith &amp; Witches</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="author" content="Dima Grossman">
 <meta name="description" content="House admin backoffice for the Blacksmith & Witches Marketplace: product catalogue, moderation queue, creator directory, and house news publishing.">
@@ -50,11 +50,11 @@
     <header class="bg-brandDarkBlue text-white border-b border-blue-900 sticky top-0 z-50 shadow-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
             <div class="flex items-center space-x-3">
-                <a href="https://store.blacksmithandwitches.com/" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">
+                <a href="index.html" class="w-10 h-10 rounded-lg bg-brandYellow flex items-center justify-center font-black text-brandDarkBlue text-xl shadow">
                     b&amp;w
                 </a>
                 <div>
-                    <a href="https://store.blacksmithandwitches.com/" class="font-bold text-lg tracking-tight hover:text-brandYellow transition">Blacksmith &amp; Witches</a>
+                    <a href="index.html" class="font-bold text-lg tracking-tight hover:text-brandYellow transition">Blacksmith &amp; Witches</a>
                     <span class="text-xs block text-blue-200 uppercase tracking-widest">Admin backoffice</span>
                 </div>
             </div>
@@ -70,10 +70,10 @@
                 <span>House admins only</span>
             </div>
             <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white">
-                Admin &amp; Moderation
+                House Back Office
             </h1>
             <p class="text-blue-100 text-sm sm:text-base max-w-2xl mx-auto font-light">
-                Review new submissions before they reach the public shelf, oversee creator accounts, and publish house news.
+                Your one admin page for the whole house: the control room, the product catalogue, the moderation queue, creator accounts, and house news.
             </p>
         </div>
     </section>
@@ -117,6 +117,10 @@
                     <button type="submit" id="pwSubmitBtn" class="w-full py-2.5 bg-brandBlue hover:bg-brandDarkBlue text-white font-bold rounded-xl text-sm shadow transition">Sign in with password</button>
                 </form>
                 <div id="pwFeedback" class="hidden text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium max-w-md"></div>
+                <div class="max-w-md pt-1 space-y-1.5">
+                    <button type="button" onclick="handleForgotPassword()" class="text-xs font-bold text-brandBlue hover:text-brandDarkBlue underline underline-offset-4 decoration-brandYellow decoration-2 transition">Forgot password — email me a set-password link</button>
+                    <p class="text-[11px] text-slate-500 leading-relaxed">No password yet, or forgot it? Type your email in the Email box above, tap this link, and we email you a set-password link. It brings you back to this page signed in — then set the password in the &ldquo;My password&rdquo; section.</p>
+                </div>
             </div>
         </section>
 
@@ -147,6 +151,127 @@
                         <span>Sign out</span>
                     </button>
                 </div>
+            </section>
+
+            <!-- CONTROL ROOM -->
+            <section class="bg-white border-2 border-[#005BBB] rounded-2xl shadow-sm p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="flex items-center space-x-3">
+                        <span class="w-10 h-10 rounded-xl bg-[#005BBB] text-white flex items-center justify-center">
+                            <i data-lucide="gauge" class="w-5 h-5"></i>
+                        </span>
+                        <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue">Control room</h2>
+                    </div>
+                    <button type="button" onclick="loadControlRoom()" class="shrink-0 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold px-4 py-2.5 rounded-xl text-sm transition">Refresh counts</button>
+                </div>
+                <p class="text-sm text-slate-600 max-w-2xl">The whole house at a glance — live counts from the house database, and every door you need in one place.</p>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4">
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crProductsTotal" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">Products in store</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crProductsOnSale" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">On sale</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crProductsHidden" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">Hidden (pending)</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crNewsCount" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">News posts</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crArtistsCount" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">Music artists</p>
+                    </div>
+                    <div class="bg-slate-50 border border-slate-200 rounded-2xl p-4">
+                        <p id="crTracksCount" class="text-3xl font-black text-[#005BBB]">&hellip;</p>
+                        <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mt-1">Music tracks</p>
+                    </div>
+                </div>
+
+                <div class="space-y-5">
+                    <div>
+                        <h3 class="text-sm font-black uppercase tracking-wider text-slate-500 mb-3">Shops &amp; stages</h3>
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <a href="https://blacksmithandwitches.com" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Store</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">The public shop</span>
+                            </a>
+                            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Musicband</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">The music platform</span>
+                            </a>
+                            <a href="https://musicband.blacksmithandwitches.com/admin" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Musicband admin</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Artists &amp; tracks approvals</span>
+                            </a>
+                            <a href="https://keplers-catalogue.vercel.app" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Kepler&rsquo;s Catalogue</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">The Classics catalogue</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-black uppercase tracking-wider text-slate-500 mb-3">Money &amp; data</h3>
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <a href="https://dashboard.stripe.com/" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Stripe dashboard</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Orders &amp; money live here</span>
+                            </a>
+                            <a href="https://supabase.com/dashboard/project/qmamsagrouzkldylxrqk" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Supabase</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">The house database</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-black uppercase tracking-wider text-slate-500 mb-3">House &amp; tools</h3>
+                        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+                            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">News</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">B&amp;W News</span>
+                            </a>
+                            <a href="https://home.blacksmithandwitches.com" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Hub</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">The house hub</span>
+                            </a>
+                            <a href="https://github.com/blacksmithandwitches/store" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">GitHub store repo</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Storefront code</span>
+                            </a>
+                            <a href="https://vercel.com/dashboard" target="_blank" rel="noopener" class="block bg-white border-2 border-slate-200 hover:border-[#005BBB] rounded-2xl p-4 transition">
+                                <span class="block font-black text-brandDarkBlue">Vercel</span>
+                                <span class="block text-xs text-slate-500 mt-0.5">Deploys &amp; hosting</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- MY PASSWORD -->
+            <section class="bg-white border-2 border-brandBlue rounded-2xl shadow-sm p-6 sm:p-8 space-y-4">
+                <div class="flex items-center space-x-3">
+                    <span class="w-10 h-10 rounded-xl bg-brandBlue text-white flex items-center justify-center">
+                        <i data-lucide="lock-keyhole" class="w-5 h-5"></i>
+                    </span>
+                    <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue">My password</h2>
+                </div>
+                <p class="text-sm text-slate-600 max-w-2xl">Set a password for your house account — the same account opens this back office and Musicband. Once it is set, you can sign in with email + password anywhere in the house, no email link needed. The password is typed by you into this page only; it is never shown back, stored in the page, or sent anywhere else.</p>
+                <form onsubmit="handleSetPassword(event)" class="space-y-3 max-w-md">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="myNewPassword">New password</label>
+                        <input type="password" id="myNewPassword" required autocomplete="new-password" placeholder="At least 6 characters" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="myConfirmPassword">Type it again</label>
+                        <input type="password" id="myConfirmPassword" required autocomplete="new-password" placeholder="Same password again" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                    </div>
+                    <button type="submit" id="myPasswordBtn" class="w-full py-2.5 bg-brandBlue hover:bg-brandDarkBlue text-white font-bold rounded-xl text-sm shadow transition">Set password</button>
+                </form>
+                <div id="myPasswordFeedback" class="hidden text-xs p-3 rounded-xl font-medium max-w-md"></div>
             </section>
 
             <!-- PRODUCT CATALOGUE (BACK OFFICE) -->
@@ -180,6 +305,8 @@
                             <option value="video">Video</option>
                             <option value="kids">Kids</option>
                             <option value="art">Art &amp; Prints</option>
+                            <option value="services">Services</option>
+                            <option value="gifts">Gifts</option>
                         </select>
                     </div>
                     <div>
@@ -218,6 +345,8 @@
                                     <option value="video">Video</option>
                                     <option value="kids">Kids</option>
                                     <option value="art">Art &amp; Prints</option>
+                                    <option value="services">Services</option>
+                                    <option value="gifts">Gifts</option>
                                 </select>
                             </div>
                             <div>
@@ -228,6 +357,10 @@
                         <div>
                             <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="addLink">Buy link (Stripe payment link or store page)</label>
                             <input type="url" id="addLink" placeholder="https://buy.stripe.com/…" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="addCover">Cover image URL</label>
+                            <input type="url" id="addCover" placeholder="https://…/cover.jpg" class="w-full px-3.5 py-2 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
                         </div>
                         <div>
                             <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="addExcerpt">Short description (excerpt)</label>
@@ -306,7 +439,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
             <p>&copy; Blacksmith &amp; Witches — the house admin backoffice.</p>
             <div class="flex items-center space-x-5">
-                <a href="https://store.blacksmithandwitches.com/" class="hover:text-brandYellow transition">Marketplace</a>
+                <a href="index.html" class="hover:text-brandYellow transition">Marketplace</a>
                 <a href="account.html" class="hover:text-brandYellow transition">Your account</a>
                 <a href="https://home.blacksmithandwitches.com" class="hover:text-brandYellow transition">House Site</a>
             </div>
@@ -474,6 +607,7 @@
                     if (authorInput && !authorInput.value) authorInput.value = (currentProfile && currentProfile.display_name) || '';
                     if (adminLoadedForId !== user.id) {
                         adminLoadedForId = user.id;
+                        loadControlRoom();
                         loadCatalogue();
                         loadQueue();
                         loadDirectory();
@@ -496,6 +630,109 @@
             refreshAdminView();
         }
 
+        // --- Control room counts ---
+        // Read-only head counts, one per stat card. Any failure (table
+        // missing, policy, network) shows a dash on that card only —
+        // never an error wall over the whole landing.
+        async function crCount(elId, buildQuery) {
+            const el = document.getElementById(elId);
+            if (!el) return;
+            try {
+                const { count, error } = await buildQuery();
+                if (error) throw error;
+                el.textContent = (count == null ? '—' : String(count));
+            } catch (e) {
+                el.textContent = '—';
+            }
+        }
+
+        async function loadControlRoom() {
+            if (!supabaseClient || !currentUser) return;
+            crCount('crProductsTotal', () => supabaseClient.from('products').select('*', { count: 'exact', head: true }));
+            crCount('crProductsOnSale', () => supabaseClient.from('products').select('*', { count: 'exact', head: true }).eq('status', 'approved'));
+            crCount('crProductsHidden', () => supabaseClient.from('products').select('*', { count: 'exact', head: true }).eq('status', 'pending'));
+            crCount('crNewsCount', () => supabaseClient.from('news').select('*', { count: 'exact', head: true }));
+            crCount('crArtistsCount', () => supabaseClient.from('music_artists').select('*', { count: 'exact', head: true }));
+            crCount('crTracksCount', () => supabaseClient.from('music_tracks').select('*', { count: 'exact', head: true }));
+        }
+
+        // --- Password self-service ---
+        // Forgot password: emails a set-password link that returns to
+        // this page. The recovery link lands here with a session (the
+        // implicit-flow client + recoverSession pick it up), so the
+        // admin view opens and the password is set in "My password".
+        async function handleForgotPassword() {
+            if (!supabaseClient) {
+                alert("Sign-in is unavailable right now — please try again in a moment.");
+                return;
+            }
+            const feedback = document.getElementById('pwFeedback');
+            const showMsg = (msg, isError) => {
+                feedback.className = "text-xs p-3 rounded-xl font-medium max-w-md " + (isError
+                    ? "bg-red-50 text-red-700 border border-red-200"
+                    : "bg-blue-50 text-brandDarkBlue border border-blue-200");
+                feedback.innerText = msg;
+                feedback.classList.remove('hidden');
+            };
+            const pwEmail = document.getElementById('pwEmail').value.trim();
+            const magicEmail = document.getElementById('authEmail').value.trim();
+            const email = pwEmail || magicEmail;
+            if (!email) {
+                showMsg('Type your email in the Email box above first, then tap Forgot password.', true);
+                return;
+            }
+            try {
+                const { error } = await supabaseClient.auth.resetPasswordForEmail(email, {
+                    redirectTo: window.location.origin + window.location.pathname
+                });
+                if (error) throw error;
+                showMsg('Password email sent to ' + email + '. Open the link in that email — you will land back on this page signed in — then set your new password in the "My password" section.', false);
+            } catch (err) {
+                showMsg('Could not send the password email: ' + err.message, true);
+            }
+        }
+
+        // Set/change the signed-in admin's own password. The value is
+        // read from the form, handed straight to Supabase Auth, and the
+        // fields are cleared — it is never logged or stored anywhere.
+        async function handleSetPassword(e) {
+            e.preventDefault();
+            if (!supabaseClient) return;
+            const btn = document.getElementById('myPasswordBtn');
+            const feedback = document.getElementById('myPasswordFeedback');
+            const showMsg = (msg, isError) => {
+                feedback.className = "text-xs p-3 rounded-xl font-medium max-w-md " + (isError
+                    ? "bg-red-50 text-red-700 border border-red-200"
+                    : "bg-green-50 text-green-800 border border-green-200");
+                feedback.innerText = msg;
+                feedback.classList.remove('hidden');
+            };
+            const pw1 = document.getElementById('myNewPassword').value;
+            const pw2 = document.getElementById('myConfirmPassword').value;
+            if (pw1.length < 6) {
+                showMsg('Password is too short — use at least 6 characters.', true);
+                return;
+            }
+            if (pw1 !== pw2) {
+                showMsg('The two passwords do not match — type the same password twice.', true);
+                return;
+            }
+            btn.disabled = true;
+            btn.innerText = 'Setting…';
+            try {
+                const { error } = await supabaseClient.auth.updateUser({ password: pw1 });
+                if (error) throw error;
+                document.getElementById('myNewPassword').value = '';
+                document.getElementById('myConfirmPassword').value = '';
+                showMsg('Password set. From now on you can sign in with your email + this password — here and on Musicband.', false);
+            } catch (err) {
+                showMsg('Could not set the password: ' + err.message, true);
+            } finally {
+                btn.disabled = false;
+                btn.innerText = 'Set password';
+            }
+        }
+
         // --- Helpers ---
         const CATEGORY_NAMES = {
             books: 'Books & Zines',
@@ -504,7 +741,9 @@
             apps: 'Apps & Tools',
             video: 'Video',
             kids: 'Kids',
-            art: 'Art & Prints'
+            art: 'Art & Prints',
+            services: 'Services',
+            gifts: 'Gifts'
         };
         function escapeHtml(s) {
             return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -711,6 +950,14 @@
                             <input type="text" id="catLink-${p.id}" value="${escapeHtml(p.download_url || '')}" class="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
                         </div>
                         <div class="mt-4 max-w-3xl">
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="catCover-${p.id}">Cover image URL</label>
+                            <input type="text" id="catCover-${p.id}" value="${escapeHtml(p.cover_url || '')}" class="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                        </div>
+                        <div class="mt-4 max-w-3xl">
+                            <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="catFormats-${p.id}">Formats (comma-separated)</label>
+                            <input type="text" id="catFormats-${p.id}" value="${escapeHtml((p.formats || []).join(', '))}" class="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">
+                        </div>
+                        <div class="mt-4 max-w-3xl">
                             <label class="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1" for="catExcerpt-${p.id}">Excerpt (short text on the card)</label>
                             <textarea id="catExcerpt-${p.id}" rows="2" class="w-full px-3.5 py-2 bg-white border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none">${escapeHtml(p.excerpt || '')}</textarea>
                         </div>
@@ -732,6 +979,7 @@
                         <div class="mt-4 flex items-center gap-3">
                             <button type="button" id="catSave-${p.id}" onclick="saveCatalogueProduct(${p.id})" class="bg-brandBlue hover:bg-brandDarkBlue text-white font-bold px-5 py-2 rounded-xl text-xs shadow transition">Save changes</button>
                             <span id="catFeedback-${p.id}" class="text-xs font-semibold"></span>
+                            <button type="button" onclick="deleteCatalogueProduct(${p.id}, this)" class="ml-auto bg-white hover:bg-red-50 text-red-700 border border-red-300 font-bold px-4 py-2 rounded-xl text-xs transition">Delete product</button>
                         </div>
                     </div>
                 </div>`;
@@ -751,12 +999,16 @@
             const btn = document.getElementById('catSave-' + id);
             const onSale = document.getElementById('catOnSale-' + id).checked;
             const status = onSale ? 'approved' : (row && row.status === 'rejected' ? 'rejected' : 'pending');
+            const formatsInput = document.getElementById('catFormats-' + id).value
+                .split(',').map(s => s.trim()).filter(Boolean);
             const updates = {
                 title: document.getElementById('catTitle-' + id).value.trim(),
                 creator: document.getElementById('catCreator-' + id).value.trim(),
                 price: parseFloat(document.getElementById('catPrice-' + id).value) || 0,
                 category: document.getElementById('catCategory-' + id).value,
                 download_url: document.getElementById('catLink-' + id).value.trim() || '#',
+                cover_url: document.getElementById('catCover-' + id).value.trim() || null,
+                formats: formatsInput.length ? formatsInput : ((row && row.formats) || ['EPUB']),
                 excerpt: document.getElementById('catExcerpt-' + id).value,
                 description: document.getElementById('catDesc-' + id).value,
                 featured: document.getElementById('catFeatured-' + id).checked,
@@ -790,6 +1042,57 @@
             }
         }
 
+        // Delete a product row entirely (the admins' RLS DELETE policy
+        // is the lock). Same inline two-step confirm as the news delete:
+        // native confirm() dialogs are suppressed in embedded contexts,
+        // so the first click arms the button and the second deletes.
+        async function deleteCatalogueProduct(id, btn) {
+            const feedback = document.getElementById('catFeedback-' + id);
+            const showMsg = (msg, isError) => {
+                if (!feedback) return;
+                feedback.className = 'text-xs font-semibold ' + (isError ? 'text-red-700' : 'text-green-700');
+                feedback.textContent = msg;
+            };
+            if (!supabaseClient) {
+                showMsg('Delete unavailable: sign-in is unavailable right now.', true);
+                return;
+            }
+            if (!btn || btn.dataset.armed !== 'true') {
+                if (btn) {
+                    btn.dataset.armed = 'true';
+                    btn.dataset.label = btn.innerText;
+                    btn.innerText = 'Confirm delete?';
+                    btn.classList.add('bg-red-600', 'text-white', 'border-red-600');
+                    setTimeout(() => {
+                        if (btn.isConnected && btn.dataset.armed === 'true') {
+                            btn.dataset.armed = 'false';
+                            btn.innerText = btn.dataset.label || 'Delete product';
+                            btn.classList.remove('bg-red-600', 'text-white', 'border-red-600');
+                        }
+                    }, 3500);
+                }
+                return;
+            }
+            btn.disabled = true;
+            btn.innerText = 'Deleting…';
+            try {
+                const { data, error } = await supabaseClient.from('products').delete().eq('id', id).select();
+                if (error) throw error;
+                if (!data || !data.length) throw new Error('No row was deleted — it may already be gone, or this account lacks delete permission.');
+                catalogueRows = catalogueRows.filter(p => p.id !== id);
+                renderCatalogue();
+                document.getElementById('catalogueStatus').textContent = 'Product deleted.';
+                loadQueue();
+                loadControlRoom();
+            } catch (err) {
+                showMsg('Delete failed: ' + err.message, true);
+                btn.disabled = false;
+                btn.dataset.armed = 'false';
+                btn.innerText = btn.dataset.label || 'Delete product';
+                btn.classList.remove('bg-red-600', 'text-white', 'border-red-600');
+            }
+        }
+
         async function handleAddProduct(e) {
             e.preventDefault();
             if (!supabaseClient || !currentUser) return;
@@ -807,6 +1110,7 @@
                 excerpt: document.getElementById('addExcerpt').value,
                 description: document.getElementById('addExcerpt').value,
                 download_url: document.getElementById('addLink').value.trim() || '#',
+                cover_url: document.getElementById('addCover').value.trim() || null,
                 status: 'pending'
             };
             btn.disabled = true;

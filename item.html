@@ -159,7 +159,7 @@ function bwThumb(u) {
     document.title = p.title + ' — Blacksmith & Witches';
     var canon = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canon.rel = 'canonical';
-    canon.href = 'https://blacksmithandwitches.com/item/' + encodeURIComponent(p.slug);
+    canon.href = 'https://kiwishelf.com/item/' + encodeURIComponent(p.slug);
     if (!canon.parentNode) document.head.appendChild(canon);
     var doors = (p.doors || []).slice();
     // The house Stripe door leads; the basket covers it too.

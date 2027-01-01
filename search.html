@@ -228,7 +228,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           <span class="bw-brand-tag">Blacksmith &amp; Witches — Independent Publishing</span>
         </span>
       </a>
-      <form action="https://blacksmithandwitches.com/search.html" method="get" class="bw-search" role="search">
+      <form action="search.html" method="get" class="bw-search" role="search">
         <label for="bwSearchInput" class="bw-sr-only" data-i18n="searchGo">Search</label>
         <div class="bw-search-box">
           <input type="text" id="bwSearchInput" name="q" placeholder="Search title, creator..." data-i18n-ph="searchPh" />
@@ -236,8 +236,8 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
         <button type="submit" class="bw-search-btn" data-i18n="searchGo">Search</button>
       </form>
       <div class="bw-band-right">
-        <a href="https://blacksmithandwitches.com/account.html" class="bw-account-door"><span class="bw-door-hello" data-i18n="helloSignIn">Hello, sign in</span><span class="bw-door-acct" data-i18n="accountDoor">Account</span></a>
-        <a href="https://blacksmithandwitches.com/" class="bw-util-wish"><span class="bw-wish-heart" aria-hidden="true">&#9825;</span> <span data-i18n="wishlist">Wishlist</span></a>
+        <a href="account.html" class="bw-account-door"><span class="bw-door-hello" data-i18n="helloSignIn">Hello, sign in</span><span class="bw-door-acct" data-i18n="accountDoor">Account</span></a>
+        <a href="index.html" class="bw-util-wish"><span class="bw-wish-heart" aria-hidden="true">&#9825;</span> <span data-i18n="wishlist">Wishlist</span></a>
         <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
              dormant on purpose: display:none until the One Store build
              (Sun Dec 6, 2026) lands the basket itself and switches this
@@ -253,10 +253,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
           </button>
           <div id="bwAppsPanel" class="bw-apps-panel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none">
             <div class="bw-apps-grid">
-          <a class="bw-apps-tile" href="https://blacksmithandwitches.com/"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7 5.5 3h13L20 7"/><path d="M4 7h16v2.6a2.7 2.7 0 0 1-5.3.7A2.7 2.7 0 0 1 12 8.4a2.7 2.7 0 0 1-2.7 1.9A2.7 2.7 0 0 1 4 9.6Z"/><path d="M5.5 12.8V21h13v-8.2"/><path d="M9.5 21v-5h5v5"/></svg><span data-i18n="doorStore">Store</span></a>
-          <a class="bw-apps-tile" href="https://blacksmithandwitches.com/reading-room.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7.2C5.6 5.8 6.3 5 8 5"/><path d="M21.5 13 19 7.2C18.4 5.8 17.7 5 16 5"/></svg><span data-i18n="doorReading">Reading Room</span></a>
+          <a class="bw-apps-tile" href="index.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7 5.5 3h13L20 7"/><path d="M4 7h16v2.6a2.7 2.7 0 0 1-5.3.7A2.7 2.7 0 0 1 12 8.4a2.7 2.7 0 0 1-2.7 1.9A2.7 2.7 0 0 1 4 9.6Z"/><path d="M5.5 12.8V21h13v-8.2"/><path d="M9.5 21v-5h5v5"/></svg><span data-i18n="doorStore">Store</span></a>
+          <a class="bw-apps-tile" href="reading-room.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/><path d="M2.5 13 5 7.2C5.6 5.8 6.3 5 8 5"/><path d="M21.5 13 19 7.2C18.4 5.8 17.7 5 16 5"/></svg><span data-i18n="doorReading">Reading Room</span></a>
           <a class="bw-apps-tile" href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span data-i18n="navPublishing">Publishing</span></a>
-          <a class="bw-apps-tile" href="https://blacksmithandwitches.com/services.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4.2 4.2 0 0 0-5.6 5.6L3 18l3 3 6.1-6.1a4.2 4.2 0 0 0 5.6-5.6l-2.8 2.8-2-.7-.7-2z"/></svg><span data-i18n="navServices">Services</span></a>
+          <a class="bw-apps-tile" href="services.html"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4.2 4.2 0 0 0-5.6 5.6L3 18l3 3 6.1-6.1a4.2 4.2 0 0 0 5.6-5.6l-2.8 2.8-2-.7-.7-2z"/></svg><span data-i18n="navServices">Services</span></a>
           <a class="bw-apps-tile" href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="15" height="16" rx="2"/><path d="M18 8h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2"/><path d="M7 8h7M7 12h7M7 16h7"/></svg><span data-i18n="navNews">News</span></a>
           <a class="bw-apps-tile" href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg><span data-i18n="navWatch">Watch</span></a>
           <a class="bw-apps-tile" href="https://elchrent.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="8" cy="15.5" r="4.5"/><path d="M11.3 12.2 20.5 3"/><path d="M16 7.5l3 3"/></svg><span data-i18n="navRent">Rent</span></a>
@@ -265,7 +265,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                and sets the real basket href. -->
           <a class="bw-apps-tile" href="basket.html" data-bw-basket-slot="apps"><svg class="lucide-shopping-cart" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m15 11-1 9"/><path d="m19 11-4-7"/><path d="M2 11h20"/><path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"/><path d="M4.5 15.5h15"/><path d="m5 11 4-7"/><path d="m9 11 1 9"/></svg><span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="bw-basket-count"></span></a>
           <a class="bw-apps-tile" href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18V6l10-2v11"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="15" r="2.5"/></svg><span data-i18n="navMusic">Music</span></a>
-          <a class="bw-apps-tile" href="https://blacksmithandwitches.com/help.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4"/><path d="m5.2 5.2 3.9 3.9M14.9 14.9l3.9 3.9M18.8 5.2l-3.9 3.9M9.1 14.9l-3.9 3.9"/></svg><span data-i18n="navHelp">Help and Support</span></a>
+          <a class="bw-apps-tile" href="help.html" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="4"/><path d="m5.2 5.2 3.9 3.9M14.9 14.9l3.9 3.9M18.8 5.2l-3.9 3.9M9.1 14.9l-3.9 3.9"/></svg><span data-i18n="navHelp">Help and Support</span></a>
             </div>
           </div>
         </div>
@@ -276,19 +276,19 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     <!-- DEPARTMENTS ROW — written links -->
     <nav class="bw-navrow" aria-label="Departments">
       <div class="container bw-navrow-inner">
-        <a class="bw-navlink" href="https://blacksmithandwitches.com/" data-i18n="doorStore">Store</a>
-        <a class="bw-navlink" href="https://blacksmithandwitches.com/reading-room.html" data-i18n="doorReading">Reading Room</a>
+        <a class="bw-navlink" href="index.html" data-i18n="doorStore">Store</a>
+        <a class="bw-navlink" href="reading-room.html" data-i18n="doorReading">Reading Room</a>
         <a class="bw-navlink" href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" data-i18n="navPublishing">Publishing</a>
-        <a class="bw-navlink" href="https://blacksmithandwitches.com/services.html" data-i18n="navServices">Services</a>
+        <a class="bw-navlink" href="services.html" data-i18n="navServices">Services</a>
         <a class="bw-navlink" href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" data-i18n="navNews">News</a>
         <a class="bw-navlink" href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" data-i18n="navWatch">Watch</a>
         <a class="bw-navlink" href="https://elchrent.com/" target="_blank" rel="noopener" data-i18n="navRent">Rent</a>
         <a class="bw-navlink" href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" data-i18n="navFilms">Films</a>
         <a class="bw-navlink" href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" data-i18n="navMusic">Music</a>
         <div class="bw-navrow-right">
-          <a href="https://blacksmithandwitches.com/" data-i18n="homeCrumb">Home</a>
-          <a href="https://blacksmithandwitches.com/offers.html" data-i18n="navOffers">Offers</a>
-          <a href="https://blacksmithandwitches.com/help.html" target="_blank" rel="noopener" data-i18n="navHelp">Help and Support</a>
+          <a href="index.html" data-i18n="homeCrumb">Home</a>
+          <a href="offers.html" data-i18n="navOffers">Offers</a>
+          <a href="help.html" target="_blank" rel="noopener" data-i18n="navHelp">Help and Support</a>
         </div>
       </div>
     </nav>
