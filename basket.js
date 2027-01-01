@@ -62,7 +62,7 @@
       w.forEach(function (f) { f(catalogue); });
     }
     fetch('/doors.json').then(function (r) { return r.json(); }).then(done).catch(function () {
-      fetch('doors.json').then(function (r) { return r.json(); }).then(done).catch(function () { done([]); });
+      fetch('/doors.json').then(function (r) { return r.json(); }).then(done).catch(function () { done([]); });
     });
   }
   function money(n) { return '$' + Number(n).toFixed(2); }
