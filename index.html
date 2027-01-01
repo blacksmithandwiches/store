@@ -269,7 +269,7 @@ header {
 @media (max-width:650px){.ks-brand-mark{width:42px;height:42px}.ks-brand-copy strong{font-size:27px}.ks-brand-copy small{display:none}}
 #bwLangMount .bw-lang-gear-btn{color:#073B2B}
 #bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
-@media (max-width:767px){#bwTopNav.bw-topnav{background:#FFFFFF;border-right:1px solid #E4E9E2;box-shadow:2px 0 14px rgba(6,45,34,.18)}}
+@media (max-width:767px){#bwTopNav.bw-topnav{background:#FFFFFF;border-right:1px solid #E4E9E2;box-shadow:2px 0 14px rgba(6,45,34,.18)}#bwTopNav.bw-topnav a{color:#10271E}}
 #productGrid{scroll-margin-top:212px}
 .ks-departments{max-width:1600px;margin:14px auto 4px;padding:16px 28px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;border-radius:18px;background:#F4F7F0;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
 .ks-departments a{display:flex;align-items:center;gap:13px;padding:7px 16px;border-right:1px solid #DFE7DA;color:#10271E;text-decoration:none}
@@ -7076,11 +7076,11 @@ header {
             const countEl = document.getElementById('wishlistCount');
             if (countEl) countEl.textContent = n ? '(' + n + ')' : '';
             const heart = document.getElementById('wishlistBtnHeart');
-            if (heart) { heart.innerHTML = wishlistOnly || n ? '&#9829;' : '&#9825;'; heart.className = 'text-base leading-none ' + (wishlistOnly || n ? 'text-red-500' : 'text-blue-200'); }
+            if (heart) { heart.innerHTML = wishlistOnly || n ? '&#9829;' : '&#9825;'; heart.className = 'text-base leading-none ' + (wishlistOnly || n ? 'text-red-500' : 'text-[#637168]'); }
             const btn = document.getElementById('wishlistBtn');
             if (btn) {
                 btn.setAttribute('aria-pressed', wishlistOnly ? 'true' : 'false');
-                btn.className = 'font-semibold transition inline-flex items-center gap-1 ' + (wishlistOnly ? 'text-brandYellow' : 'text-blue-100 hover:text-brandYellow');
+                btn.className = 'font-semibold transition inline-flex items-center gap-1 ' + (wishlistOnly ? 'text-[#78B82A]' : 'text-[#10271E] hover:text-[#78B82A]');
             }
         }
         function toggleWishlistOnly() {
