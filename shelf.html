@@ -10,13 +10,17 @@
   :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
   *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.5}
   a{color:var(--blue)}
-  .band{background:var(--dark);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-  .band .mark{font-weight:900;font-size:22px;color:#fff;text-decoration:none}
-  .band .marksub{display:block;font-size:12.5px;font-weight:400;font-style:italic;color:#D7E1EA;padding-top:2px}
+  .band{background:#FFFFFF;color:#10271E;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid #E4E9E2;box-shadow:0 5px 22px rgba(11,43,23,.06)}
+  .band .mark{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
+  .band .mark img.ks-mark{width:50px;height:50px;display:block;flex:none}
+  .band .mark .ks-copy{display:flex;flex-direction:column;line-height:1.05}
+  .band .mark .ks-word{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:31px;letter-spacing:-1px;color:#073B2B;white-space:nowrap}
+  .band .mark .ks-word .ks-shelf{color:#78B82A}
+  .band .marksub{display:block;font-size:12.5px;font-weight:400;font-style:italic;color:#405449;padding-top:2px}
   .band .mark .sun{color:var(--yellow)}
   .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
-  .band nav a{color:#dbeafe;text-decoration:none;font-size:15px;font-weight:700}
-  .band nav a:hover{color:var(--yellow)}
+  .band nav a{color:#10271E;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a:hover{color:#78B82A}
   .util{background:var(--blue);color:#fff;text-align:center;padding:6px 12px;font-size:14px;font-weight:700}
   main{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
   h1{font-size:34px;color:var(--dark);margin:8px 0 4px}
@@ -31,12 +35,19 @@
   .bb{background:var(--yellow);color:var(--dark);border:none;font-weight:800;border-radius:999px;padding:9px 14px;cursor:pointer;font-size:15px}
   .wait{color:var(--mut);text-align:center;padding:40px 0}
   footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+
+  /* KiwiShelf header package — Jan 1, 2027: announcement strip. */
+  .ks-announcement{min-height:40px;padding:8px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;background:#062D22;font-size:13px;letter-spacing:.02em;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+  .ks-announcement .ks-ann-center{color:#C6E79C;font-weight:650;white-space:nowrap}
+  .ks-announcement .ks-ann-side{white-space:nowrap}
+  @media (max-width:650px){.ks-announcement{justify-content:center;text-align:center;font-size:11.5px;padding:8px 12px}.ks-announcement .ks-ann-side{display:none}}
 </style>
 </head>
 <body>
 <div class="util">20% off everything until December 25 — enter <strong>WINTER20</strong> at checkout.</div>
+<div class="ks-announcement" role="note"><span class="ks-ann-side">Free shipping on orders over $50</span><span class="ks-ann-center">Inspire. Create. Share.</span><span class="ks-ann-side">Publishing &amp; Web Design Services</span></div>
 <header class="band">
-  <div><a class="mark" href="index.html"><span class="sun">🌻</span> KiwiShelf.com</a><span class="marksub">Blacksmith &amp; Witches — Independent Publishing</span></div>
+  <div><a class="mark" href="index.html"><img class="ks-mark" src="assets/kiwishelf-mark.svg" alt=""><span class="ks-copy"><span class="ks-word">Kiwi<span class="ks-shelf">Shelf</span></span><span class="marksub">Blacksmith &amp; Witches — Independent Publishing</span></span></a></div>
   <nav>
     <a href="index.html">Store</a>
     <a href="https://publishing.blacksmithandwitches.com/">Publishing</a>

@@ -247,17 +247,53 @@ header {
          headings. The mobile departments drawer (.bw-topnav, above) follows.
          White wordmark and navigation text unchanged; no other #005BBB
          use on the page is touched. -->
-    <header class="bg-[#102B49] text-white border-b border-[rgba(255,255,255,.16)] sticky top-0 z-50 shadow-sm">
+    <header class="bg-white text-[#10271E] border-b border-[#E4E9E2] sticky top-0 z-50 shadow-sm">
+<style id="ks-header-style">
+/* KiwiShelf header package — Jan 1, 2027 (Dmitri: "use material"). Brand top
+   from the official KiwiShelf Muse Header Package: deep-forest announcement
+   strip, white band, kiwi/book mark + two-tone KiwiShelf wordmark, and the
+   standing line Blacksmith & Witches — Independent Publishing under the
+   lockup. Palette: Forest #073B2B, Deep forest #062D22, Kiwi #78B82A,
+   Soft #F4F7F0, Ink #10271E. Header behaviour (search, auth, wishlist,
+   basket, apps grid, language gear, mobile drawer) is unchanged. */
+.ks-announcement{min-height:40px;padding:8px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;background:#062D22;font-size:13px;letter-spacing:.02em;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.ks-announcement .ks-ann-center{color:#C6E79C;font-weight:650;white-space:nowrap}
+.ks-announcement .ks-ann-side{white-space:nowrap}
+@media (max-width:650px){.ks-announcement{justify-content:center;text-align:center;font-size:11.5px;padding:8px 12px}.ks-announcement .ks-ann-side{display:none}}
+.ks-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.ks-brand-mark{width:54px;height:54px;flex:none;display:block}
+.ks-brand-copy{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.ks-brand-copy strong{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(29px,3.2vw,38px);letter-spacing:-1.1px;color:#073B2B;white-space:nowrap}
+.ks-brand-copy strong span{color:#78B82A}
+.ks-brand-copy small{margin-top:3px;font-size:11px;letter-spacing:.06em;color:#405449;white-space:nowrap}
+@media (max-width:650px){.ks-brand-mark{width:42px;height:42px}.ks-brand-copy strong{font-size:27px}.ks-brand-copy small{display:none}}
+#bwLangMount .bw-lang-gear-btn{color:#073B2B}
+#bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
+@media (max-width:767px){#bwTopNav.bw-topnav{background:#FFFFFF;border-right:1px solid #E4E9E2;box-shadow:2px 0 14px rgba(6,45,34,.18)}}
+#productGrid{scroll-margin-top:212px}
+.ks-departments{max-width:1600px;margin:14px auto 4px;padding:16px 28px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;border-radius:18px;background:#F4F7F0;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.ks-departments a{display:flex;align-items:center;gap:13px;padding:7px 16px;border-right:1px solid #DFE7DA;color:#10271E;text-decoration:none}
+.ks-departments a:last-child{border-right:0}
+.ks-dept-icon{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:50%;color:#073B2B;background:#E6F0D7}
+.ks-dept-icon svg{width:24px;height:24px}
+.ks-departments b{display:block;margin-bottom:4px;font-size:14px}
+.ks-departments small{display:block;color:#637168;font-size:11.5px;line-height:1.45}
+@media (max-width:1050px){.ks-departments{grid-template-columns:repeat(3,1fr);margin-left:14px;margin-right:14px}.ks-departments a:nth-child(3){border-right:0}}
+@media (max-width:650px){.ks-departments{grid-template-columns:1fr;padding:8px 14px}.ks-departments a{border-right:0;border-bottom:1px solid #DFE7DA;padding:11px 4px}.ks-departments a:last-child{border-bottom:0}}
+</style>
+        <div class="ks-announcement" role="note"><span class="ks-ann-side">Free shipping on orders over $50</span><span class="ks-ann-center">Inspire. Create. Share.</span><span class="ks-ann-side">Publishing &amp; Web Design Services</span></div>
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-2 sm:py-3 flex flex-wrap items-center gap-x-4 gap-y-2 sm:gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
                 <div>
-                    <a href="https://blacksmithandwitches.com/" class="bw-wordmark hover:text-brandYellow transition" style="font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.02rem,5.4vw,1.5rem);font-weight:800;letter-spacing:.04em;line-height:1.08;color:#FFFFFF"><svg class="bw-sunflower" width="20.9" height="20.9" viewBox="0 0 24 24" aria-hidden="true"><g fill="#E3B341"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> KiwiShelf.com</a>
-                    <span class="hidden sm:block" style="font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:12.5px;color:#D7E1EA;letter-spacing:.01em;padding-top:2px">Blacksmith &amp; Witches — Independent Publishing</span>
+                    <a href="https://blacksmithandwitches.com/" class="ks-brand" aria-label="KiwiShelf — home">
+                        <img src="assets/kiwishelf-mark.svg" alt="" class="ks-brand-mark">
+                        <span class="ks-brand-copy"><strong>Kiwi<span>Shelf</span></strong><small>Blacksmith &amp; Witches — Independent Publishing</small></span>
+                    </a>
                 </div>
             </div>
             <!-- Dec 8, 2026 header fix: Menu sits on the wordmark row on phones (was last in the doors cluster, where it wrapped onto a row of its own below 500px). -->
-            <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0 ml-auto" aria-expanded="false" data-i18n="menuBtn">Menu</button>
+            <button type="button" id="bwMenuBtn" class="md:hidden bg-[#073B2B] text-white font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0 ml-auto" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             <div class="flex items-center gap-2 flex-1 min-w-[300px] max-[900px]:order-3 max-[900px]:basis-full">
                 <label for="searchInput" class="sr-only" data-i18n="searchLabel">Search</label>
                 <div class="flex items-stretch flex-1 bg-white rounded-full shadow-sm border border-[#DDE4EA] overflow-hidden">
@@ -278,48 +314,48 @@ header {
                         <option value="gifts" data-i18n="cat_gifts">Gifts</option>
                     </select>
                 </div>
-                <button type="button" onclick="runStoreSearch()" class="bg-brandYellow hover:bg-brandYellowHover text-[#231A00] font-black px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <button type="button" onclick="runStoreSearch()" class="bg-[#073B2B] hover:bg-[#062D22] text-white font-black px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
             </div>
             <div class="flex items-center gap-x-3 sm:gap-x-4 gap-y-1 sm:gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] ml-auto text-xs">
                     <div id="authLoggedOut" class="flex items-center gap-3 max-[767px]:hidden">
                         <a href="account.html" class="leading-tight group">
-                            <span class="block text-[11px] leading-tight text-[#D7E1EA] group-hover:text-brandYellow transition" data-i18n="helloSignIn">Hello, sign in</span>
-                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                            <span class="block text-[11px] leading-tight text-[#637168] group-hover:text-[#78B82A] transition" data-i18n="helloSignIn">Hello, sign in</span>
+                            <span class="block text-[13px] leading-tight font-bold text-[#10271E] group-hover:text-[#78B82A] transition" data-i18n="accountDoor">Account</span>
                         </a>
                     </div>
                     <div id="authLoggedIn" class="hidden flex items-center gap-3 max-[767px]:hidden">
                         <a href="account.html" class="leading-tight group">
-                            <span class="block text-[11px] leading-tight text-[#D7E1EA] group-hover:text-brandYellow transition max-w-[190px] truncate"><span data-i18n="helloWord">Hello,</span> <span id="headerUserEmail"></span></span>
-                            <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                            <span class="block text-[11px] leading-tight text-[#637168] group-hover:text-[#78B82A] transition max-w-[190px] truncate"><span data-i18n="helloWord">Hello,</span> <span id="headerUserEmail"></span></span>
+                            <span class="block text-[13px] leading-tight font-bold text-[#10271E] group-hover:text-[#78B82A] transition" data-i18n="accountDoor">Account</span>
                         </a>
-                        <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
-                            <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-brandYellow"></i>
+                        <button onclick="toggleMyWorksView()" id="myWorksBtn" class="hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1">
+                            <i data-lucide="folder-kanban" class="w-3.5 h-3.5 text-[#78B82A]"></i>
                             <span data-i18n="myWorks">My Works</span>
                         </button>
-                        <button onclick="openSubmitModal()" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-bold px-2.5 py-1 rounded-md transition inline-flex items-center gap-1">
+                        <button onclick="openSubmitModal()" class="bg-[#78B82A] hover:bg-[#073B2B] text-white font-bold px-2.5 py-1 rounded-md transition inline-flex items-center gap-1">
                             <i data-lucide="plus-circle" class="w-3.5 h-3.5"></i>
                             <span data-i18n="publishWork">Publish Work</span>
                         </button>
-                        <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-[#D7E1EA] hover:text-brandYellow transition inline-flex items-center">
+                        <button onclick="signOutCreator()" title="Sign Out" data-i18n-title="signOut" class="text-[#637168] hover:text-[#78B82A] transition inline-flex items-center">
                             <i data-lucide="log-out" class="w-4 h-4"></i>
                         </button>
                     </div>
-                    <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="text-white hover:text-brandYellow transition font-semibold inline-flex items-center gap-1" aria-pressed="false">
-                        <span id="wishlistBtnHeart" class="text-base leading-none text-[#D7E1EA]">&#9825;</span>
+                    <button type="button" id="wishlistBtn" onclick="toggleWishlistOnly()" class="text-[#10271E] hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1" aria-pressed="false">
+                        <span id="wishlistBtnHeart" class="text-base leading-none text-[#637168]">&#9825;</span>
                         <span data-i18n="wishlist">Wishlist</span>
-                        <span id="wishlistCount" class="text-[11px] font-black text-brandYellow"></span>
+                        <span id="wishlistCount" class="text-[11px] font-black text-[#78B82A]"></span>
                     </button>
                     <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
                          dormant on purpose: display:none until the One Store
                          build (Sun Dec 6, 2026) lands the basket itself and
                          switches this door on by removing the inline style and
                          setting the real basket href. No header rework then. -->
-                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5">
-                        <i data-lucide="shopping-cart" class="w-5 h-5 text-white"></i>
-                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
+                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1.5">
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-[#073B2B]"></i>
+                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[#78B82A] font-black"></span>
                     </a>
                     <div id="bwAppsWrap" class="relative shrink-0">
-                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-white hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-[#073B2B] hover:text-[#78B82A] hover:bg-[#F4F7F0] transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
                             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
                         </button>
                         <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#0A1F33] border border-white/20 rounded-2xl shadow-2xl p-3">
@@ -334,7 +370,7 @@ header {
                     <!-- BASKET SLOT (apps grid) — dormant like the band slot:
                          Sunday's One Store build removes style="display:none"
                          and sets the real basket href. -->
-                    <a href="basket.html" data-bw-basket-slot="apps" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-cart" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[11px] font-black text-brandYellow"></span></a>
+                    <a href="basket.html" data-bw-basket-slot="apps" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="shopping-cart" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[11px] font-black text-[#78B82A]"></span></a>
                     <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="music" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navMusic">Music</span></a>
                     <a href="help.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="life-buoy" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="navHelp">Help and Support</span></a>
                             </div>
@@ -345,25 +381,25 @@ header {
             </div>
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
-        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[rgba(255,255,255,.16)]" aria-label="Departments">
-            <button type="button" id="bwNavClose" class="hidden max-[767px]:flex items-center justify-center w-9 h-9 self-end rounded-lg text-brandYellow text-2xl font-black shrink-0" aria-label="Close menu">&times;</button>
-            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
-            <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
-            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
-            <a href="basket.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap">Cart<span data-bw-basket-count class="text-brandYellow font-black"></span></a>
-            <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
-            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
-            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
-            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navRent">Rent</a>
-            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navFilms">Films</a>
-            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navMusic">Music</a>
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[#F0F2EF]" aria-label="Departments">
+            <button type="button" id="bwNavClose" class="hidden max-[767px]:flex items-center justify-center w-9 h-9 self-end rounded-lg text-[#073B2B] text-2xl font-black shrink-0" aria-label="Close menu">&times;</button>
+            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorStore">Store</a>
+            <a href="reading-room.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
+            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
+            <a href="basket.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap">Cart<span data-bw-basket-count class="text-[#78B82A] font-black"></span></a>
+            <a href="services.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navServices">Services</a>
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navNews">News</a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navRent">Rent</a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navFilms">Films</a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navMusic">Music</a>
             <div class="flex items-center gap-x-4 ml-auto shrink-0">
-                <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
-                <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
+                <a href="offers.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
+                <a href="help.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
             </div>
             <a href="account.html" class="hidden max-[767px]:block whitespace-nowrap">
-                <span class="block text-[11px] font-normal text-blue-200" data-i18n="helloSignIn">Hello, sign in</span>
-                <span class="block text-[13px] font-semibold text-white" data-i18n="accountDoor">Account</span>
+                <span class="block text-[11px] font-normal text-[#637168]" data-i18n="helloSignIn">Hello, sign in</span>
+                <span class="block text-[13px] font-semibold text-[#10271E]" data-i18n="accountDoor">Account</span>
             </a>
         </nav>
         <script>
@@ -399,6 +435,15 @@ header {
         })();
         </script>
     </header>
+        <!-- DEPARTMENTS — KiwiShelf package strip (Jan 1, 2027), wired to the
+             front page's own category picker and the house doors. -->
+        <div class="ks-departments" aria-label="Explore KiwiShelf">
+          <a href="#productGrid" onclick="bwPickCategory('books');return false;"><span class="ks-dept-icon"><i data-lucide="book-open"></i></span><span><b>Books</b><small>Fiction, non-fiction, educational &amp; more</small></span></a>
+          <a href="#productGrid" onclick="bwPickCategory('music');return false;"><span class="ks-dept-icon"><i data-lucide="music"></i></span><span><b>Music</b><small>Albums, singles, sheet music &amp; more</small></span></a>
+          <a href="#productGrid" onclick="bwPickCategory('art');return false;"><span class="ks-dept-icon"><i data-lucide="paintbrush"></i></span><span><b>Art</b><small>Original art, prints, posters &amp; collectibles</small></span></a>
+          <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener"><span class="ks-dept-icon"><i data-lucide="feather"></i></span><span><b>Publishing</b><small>Bring your story to life with our expert support</small></span></a>
+          <a href="services.html"><span class="ks-dept-icon"><i data-lucide="code"></i></span><span><b>Web Design</b><small>Modern websites that grow your brand</small></span></a>
+        </div>
 <style>
 .catmenu{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;background:transparent;border-bottom:1px solid #DDE4EA;padding:12px 14px}
 .catmenu a{color:#102B49;font-weight:600;font-size:13.5px;text-decoration:none;padding:8px 16px;border-radius:999px;border:1px solid #DDE4EA;background:#fff;box-shadow:0 1px 2px rgba(16,43,73,.05)}

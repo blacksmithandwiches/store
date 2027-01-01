@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="KiwiShelf kiwi book mark">
+  <circle cx="50" cy="42" r="32" fill="#78b82a" stroke="#073b2b" stroke-width="5"/>
+  <circle cx="50" cy="42" r="17" fill="#dff0ad"/>
+  <circle cx="50" cy="42" r="7" fill="#073b2b"/>
+  <g fill="#073b2b">
+    <ellipse cx="50" cy="18" rx="2.2" ry="5"/><ellipse cx="50" cy="66" rx="2.2" ry="5"/>
+    <ellipse cx="26" cy="42" rx="5" ry="2.2"/><ellipse cx="74" cy="42" rx="5" ry="2.2"/>
+    <ellipse cx="33" cy="25" rx="2.2" ry="4" transform="rotate(-45 33 25)"/>
+    <ellipse cx="67" cy="25" rx="2.2" ry="4" transform="rotate(45 67 25)"/>
+    <ellipse cx="33" cy="59" rx="2.2" ry="4" transform="rotate(45 33 59)"/>
+    <ellipse cx="67" cy="59" rx="2.2" ry="4" transform="rotate(-45 67 59)"/>
+  </g>
+  <path d="M12 76 Q31 69 50 81 Q69 69 88 76 L88 88 Q69 81 50 93 Q31 81 12 88Z" fill="#073b2b"/>
+  <path d="M50 81V92" stroke="#fff" stroke-width="2"/>
+</svg>

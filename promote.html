@@ -86,13 +86,39 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          (its category select keeps bwSubPickCategory), the sign-in and
          account doors are plain links to account.html and Wishlist rides
          bwGoWishlist() — the same doors the old sub-page header carried. -->
-    <header class="bg-brandDarkBlue text-white border-b border-[#004794] sticky top-0 z-50 shadow-md">
+    <header class="bg-white text-[#10271E] border-b border-[#E4E9E2] sticky top-0 z-50 shadow-md">
+<style id="ks-header-style">
+/* KiwiShelf header package — Jan 1, 2027 (Dmitri: "use material"). Brand top
+   from the official KiwiShelf Muse Header Package: deep-forest announcement
+   strip, white band, kiwi/book mark + two-tone KiwiShelf wordmark, and the
+   standing line Blacksmith & Witches — Independent Publishing under the
+   lockup. Palette: Forest #073B2B, Deep forest #062D22, Kiwi #78B82A,
+   Soft #F4F7F0, Ink #10271E. Header behaviour (search, auth, wishlist,
+   basket, apps grid, language gear, mobile drawer) is unchanged. */
+.ks-announcement{min-height:40px;padding:8px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;background:#062D22;font-size:13px;letter-spacing:.02em;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+.ks-announcement .ks-ann-center{color:#C6E79C;font-weight:650;white-space:nowrap}
+.ks-announcement .ks-ann-side{white-space:nowrap}
+@media (max-width:650px){.ks-announcement{justify-content:center;text-align:center;font-size:11.5px;padding:8px 12px}.ks-announcement .ks-ann-side{display:none}}
+.ks-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.ks-brand-mark{width:54px;height:54px;flex:none;display:block}
+.ks-brand-copy{display:flex;flex-direction:column;line-height:1.05;min-width:0}
+.ks-brand-copy strong{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(29px,3.2vw,38px);letter-spacing:-1.1px;color:#073B2B;white-space:nowrap}
+.ks-brand-copy strong span{color:#78B82A}
+.ks-brand-copy small{margin-top:3px;font-size:11px;letter-spacing:.06em;color:#405449;white-space:nowrap}
+@media (max-width:650px){.ks-brand-mark{width:42px;height:42px}.ks-brand-copy strong{font-size:27px}.ks-brand-copy small{display:none}}
+#bwLangMount .bw-lang-gear-btn{color:#073B2B}
+#bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
+@media (max-width:767px){#bwTopNav.bw-topnav{background:#FFFFFF;border-right:1px solid #E4E9E2;box-shadow:2px 0 14px rgba(6,45,34,.18)}}
+</style>
+        <div class="ks-announcement" role="note"><span class="ks-ann-side">Free shipping on orders over $50</span><span class="ks-ann-center">Inspire. Create. Share.</span><span class="ks-ann-side">Publishing &amp; Web Design Services</span></div>
         <!-- BAND -->
         <div class="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-4 gap-y-3">
             <div class="flex items-center space-x-3 shrink-0">
                 <div>
-                    <a href="https://blacksmithandwitches.com/" class="hover:text-brandYellow transition" style="font-family:'Metal Mania',cursive;font-size:clamp(1.05rem,6.4vw,1.7rem);font-weight:400;letter-spacing:.03em;line-height:1.1"><svg class="bw-sunflower" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg> KiwiShelf.com</a>
-                    <span class="text-xs block text-blue-200 uppercase tracking-widest">Blacksmith &amp; Witches — Independent Publishing</span>
+                    <a href="https://blacksmithandwitches.com/" class="ks-brand" aria-label="KiwiShelf — home">
+                        <img src="assets/kiwishelf-mark.svg" alt="" class="ks-brand-mark">
+                        <span class="ks-brand-copy"><strong>Kiwi<span>Shelf</span></strong><small>Blacksmith &amp; Witches — Independent Publishing</small></span>
+                    </a>
                 </div>
             </div>
             <form action="search.html" method="get" role="search" class="flex items-center gap-2 flex-1 min-w-[300px] max-[900px]:order-3 max-[900px]:basis-full">
@@ -115,15 +141,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         <option value="gifts" data-i18n="cat_gifts">Gifts</option>
                     </select>
                 </div>
-                <button type="submit" class="bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <button type="submit" class="bg-[#073B2B] hover:bg-[#062D22] text-white font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
             </form>
             <div class="flex items-center gap-x-4 gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] max-[640px]:basis-full text-xs">
                     <a href="account.html" class="leading-tight group">
-                        <span class="block text-[11px] leading-tight text-blue-200 group-hover:text-white transition" data-i18n="helloSignIn">Hello, sign in</span>
-                        <span class="block text-[13px] leading-tight font-bold text-white group-hover:text-brandYellow transition" data-i18n="accountDoor">Account</span>
+                        <span class="block text-[11px] leading-tight text-[#637168] group-hover:text-[#78B82A] transition" data-i18n="helloSignIn">Hello, sign in</span>
+                        <span class="block text-[13px] leading-tight font-bold text-[#10271E] group-hover:text-[#78B82A] transition" data-i18n="accountDoor">Account</span>
                     </a>
-                    <button type="button" onclick="bwGoWishlist()" class="text-blue-100 hover:text-brandYellow transition font-semibold inline-flex items-center gap-1">
-                        <span class="text-base leading-none text-blue-200" aria-hidden="true">&#9825;</span>
+                    <button type="button" onclick="bwGoWishlist()" class="text-[#10271E] hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-[#073B2B]" aria-hidden="true">&#9825;</span>
                         <span data-i18n="wishlist">Wishlist</span>
                     </button>
                     <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
@@ -131,12 +157,12 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                          build (Sun Dec 6, 2026) lands the basket itself and
                          switches this door on by removing the inline style and
                          setting the real basket href. No header rework then. -->
-                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-brandYellow transition font-semibold inline-flex items-center gap-1.5">
-                        <i data-lucide="shopping-cart" class="w-5 h-5 text-brandYellow"></i>
-                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-brandYellow font-black"></span>
+                    <a href="basket.html" data-bw-basket-slot="band" class="hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1.5">
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-[#073B2B]"></i>
+                        <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[#78B82A] font-black"></span>
                     </a>
                     <div id="bwAppsWrap" class="relative shrink-0">
-                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-blue-100 hover:text-brandYellow hover:bg-white/10 transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-[#073B2B] hover:text-[#78B82A] hover:bg-[#F4F7F0] transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
                             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
                         </button>
                         <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#004794] border border-white/20 rounded-2xl shadow-2xl p-3">
@@ -159,23 +185,23 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                     <div id="bwLangMount" class="bw-lang-mount"></div>
                     <div id="bwStyleMount" class="shrink-0"></div>
-                    <button type="button" id="bwMenuBtn" class="md:hidden bg-brandYellow text-brandDarkBlue font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
+                    <button type="button" id="bwMenuBtn" class="md:hidden bg-[#073B2B] text-white font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             </div>
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
-        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-white/10" aria-label="Departments">
-            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorStore">Store</a>
-            <a href="reading-room.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
-            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
-            <a href="services.html" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navServices">Services</a>
-            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navNews">News</a>
-            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
-            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navRent">Rent</a>
-            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navFilms">Films</a>
-            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-white hover:text-brandYellow transition whitespace-nowrap" data-i18n="navMusic">Music</a>
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[#F0F2EF]" aria-label="Departments">
+            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorStore">Store</a>
+            <a href="reading-room.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
+            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
+            <a href="services.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navServices">Services</a>
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navNews">News</a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navRent">Rent</a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navFilms">Films</a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navMusic">Music</a>
             <div class="flex items-center gap-x-4 ml-auto shrink-0">
-                <a href="offers.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
-                <a href="help.html" class="text-xs font-semibold text-blue-100 hover:text-brandYellow transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
+                <a href="offers.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
+                <a href="help.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
             </div>
         </nav>
         <script>
