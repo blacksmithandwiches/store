@@ -1,6 +1,1414 @@
 {
  "redirects": [
   {
+   "destination": "https://blacksmithandwitches.com/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/index.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/account.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/account.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/admin.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/admin.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/basket.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/basket.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/category.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/category.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/delivery.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/delivery.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/help.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/help.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/item.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/item.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/offers.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/offers.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/promote.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/promote.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/publish.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/publish.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-bach.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-bach.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-beethoven.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-beethoven.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-chekhov.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-chekhov.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-dickinson.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-dickinson.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-gorky.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-gorky.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations-2.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations-2.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations-3.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations-3.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-mozart.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-mozart.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-nietzsche.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-nietzsche.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-paul.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-paul.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-plato.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-plato.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-prince.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-prince.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/search.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/search.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-audit.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-audit.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-author-website.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-author-website.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-authors-start.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-authors-start.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-back-cover-copy.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-back-cover-copy.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-book-direct-website.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-book-direct-website.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-book-launch.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-book-launch.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-catalogue-menu-build.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-catalogue-menu-build.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-copy-editing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-copy-editing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-cover-design.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-cover-design.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-custom-song.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-custom-song.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-diy-template.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-diy-template.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-ebook-distribution.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-ebook-distribution.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-gbp-management.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-gbp-management.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-gbp-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-gbp-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-kdp-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-kdp-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-marketing-strategy.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-marketing-strategy.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-name-check.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-name-check.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-name-domain-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-name-domain-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-paperback-printing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-paperback-printing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-promotion-plan.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-promotion-plan.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-proofreading.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-proofreading.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-publish-ready.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-publish-ready.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-registration-prep.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-registration-prep.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-rental-listing-launch.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-rental-listing-launch.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-social-content.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-social-content.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-social-starter.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-social-starter.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-storefront-build.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-storefront-build.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-substantive-editing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-substantive-editing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-translation.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-translation.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-website-updates.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-website-updates.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/shelf.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/shelf.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/web-search.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/web-search.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/item/:slug",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/item/:slug"
+  },
+  {
+   "destination": "https://kiwishelf.com/basket",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/basket"
+  },
+  {
+   "destination": "https://kiwishelf.com/delivery",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/delivery"
+  },
+  {
+   "destination": "https://kiwishelf.com/publish",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/publish"
+  },
+  {
+   "destination": "https://kiwishelf.com/shelf",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/shelf"
+  },
+  {
+   "destination": "https://kiwishelf.com/search",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/search"
+  },
+  {
+   "destination": "https://www.blacksmithandwitches.com/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/index.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/account.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/account.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/admin.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/admin.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/basket.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/basket.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/category.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/category.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/delivery.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/delivery.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/help.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/help.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/item.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/item.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/offers.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/offers.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/promote.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/promote.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/publish.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/publish.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-bach.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-bach.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-beethoven.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-beethoven.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-chekhov.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-chekhov.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-dickinson.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-dickinson.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-gorky.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-gorky.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations-2.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations-2.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations-3.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations-3.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-meditations.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-meditations.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-mozart.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-mozart.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-nietzsche.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-nietzsche.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-paul.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-paul.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-plato.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-plato.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/reading-room-prince.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/reading-room-prince.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/search.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/search.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-audit.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-audit.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-author-website.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-author-website.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-authors-start.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-authors-start.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-back-cover-copy.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-back-cover-copy.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-book-direct-website.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-book-direct-website.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-book-launch.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-book-launch.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-catalogue-menu-build.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-catalogue-menu-build.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-copy-editing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-copy-editing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-cover-design.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-cover-design.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-custom-song.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-custom-song.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-diy-template.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-diy-template.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-ebook-distribution.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-ebook-distribution.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-gbp-management.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-gbp-management.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-gbp-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-gbp-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-kdp-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-kdp-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-marketing-strategy.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-marketing-strategy.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-name-check.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-name-check.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-name-domain-setup.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-name-domain-setup.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-paperback-printing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-paperback-printing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-promotion-plan.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-promotion-plan.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-proofreading.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-proofreading.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-publish-ready.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-publish-ready.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-registration-prep.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-registration-prep.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-rental-listing-launch.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-rental-listing-launch.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-social-content.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-social-content.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-social-starter.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-social-starter.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-storefront-build.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-storefront-build.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-substantive-editing.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-substantive-editing.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-translation.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-translation.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services-website-updates.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services-website-updates.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/services.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/services.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/shelf.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/shelf.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/web-search.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/web-search.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/item/:slug",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/item/:slug"
+  },
+  {
+   "destination": "https://kiwishelf.com/basket",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/basket"
+  },
+  {
+   "destination": "https://kiwishelf.com/delivery",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/delivery"
+  },
+  {
+   "destination": "https://kiwishelf.com/publish",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/publish"
+  },
+  {
+   "destination": "https://kiwishelf.com/shelf",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/shelf"
+  },
+  {
+   "destination": "https://kiwishelf.com/search",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/search"
+  },
+  {
    "destination": "https://blacksmithandwitches.com/",
    "has": [
     {
@@ -45,7 +1453,7 @@
    "source": "/:path*"
   },
   {
-   "destination": "https://blacksmithandwitches.com/",
+   "destination": "https://kiwishelf.com/",
    "permanent": true,
    "source": "/bookstore.html"
   },
@@ -92,28 +1500,48 @@
  ],
  "rewrites": [
   {
-   "source": "/item/:slug",
-   "destination": "/item.html?slug=:slug"
+   "destination": "/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "source": "/"
   },
   {
-   "source": "/basket",
-   "destination": "/basket.html"
+   "destination": "/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "source": "/"
   },
   {
-   "source": "/delivery",
-   "destination": "/delivery.html"
+   "destination": "/item.html?slug=:slug",
+   "source": "/item/:slug"
   },
   {
-   "source": "/publish",
-   "destination": "/publish.html"
+   "destination": "/basket.html",
+   "source": "/basket"
   },
   {
-   "source": "/shelf",
-   "destination": "/shelf.html"
+   "destination": "/delivery.html",
+   "source": "/delivery"
   },
   {
-   "source": "/search",
-   "destination": "/web-search.html"
+   "destination": "/publish.html",
+   "source": "/publish"
+  },
+  {
+   "destination": "/shelf.html",
+   "source": "/shelf"
+  },
+  {
+   "destination": "/web-search.html",
+   "source": "/search"
   }
  ]
 }

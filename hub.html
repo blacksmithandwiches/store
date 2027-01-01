@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blacksmith &amp; Witches — Independent Publishing, Music, Film &amp; Rentals</title>
+  <meta name="description" content="Blacksmith &amp; Witches is an independent creative house in Ottawa, Canada: the KiwiShelf store, publishing, services, films, the Reading Room, news, music and ElchRent rentals — one company, clear doors." />
+  <link rel="canonical" href="https://blacksmithandwitches.com/" />
+  <meta name="robots" content="index,follow" />
+  <meta name="author" content="Blacksmith &amp; Witches" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Blacksmith &amp; Witches" />
+  <meta property="og:title" content="Blacksmith &amp; Witches — the company" />
+  <meta property="og:description" content="One house, clear doors: KiwiShelf the store, ElchRent rentals, publishing, services, films, the Reading Room, news and music." />
+  <meta property="og:url" content="https://blacksmithandwitches.com/" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root{
+      --bg:#ffffff; --blue:#005BBB; --blue-dark:#004794; --yellow:#FFD500;
+      --ink:#111827; --muted:#4B5563; --border:#E5E7EB; --panel:#EEF4FB; --radius:14px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0}
+    body{background:var(--bg);color:var(--ink);font-family:"Spectral",Georgia,"Times New Roman",serif;line-height:1.55}
+    a{color:var(--blue)}
+    .container{max-width:1120px;margin:0 auto;padding:0 20px}
+    /* Header band — plain solid blue, no imagery */
+    .band{background:var(--blue);color:#fff}
+    .band-in{display:flex;align-items:center;gap:14px;padding:16px 0}
+    .band a.wordmark{color:#fff;text-decoration:none;font-size:clamp(22px,3.4vw,30px);font-weight:700;letter-spacing:.2px;display:flex;align-items:center;gap:12px}
+    .band .tagline{margin-left:auto;color:#DCEBFA;font-size:14px;font-style:italic;text-align:right}
+    @media (max-width:640px){.band .tagline{display:none}}
+    /* Doors nav row */
+    .doors-nav{border-bottom:1px solid var(--border);background:#fff}
+    .doors-nav-in{display:flex;flex-wrap:wrap;gap:6px 22px;padding:11px 0}
+    .doors-nav a{color:var(--blue-dark);text-decoration:none;font-weight:600;font-size:15.5px}
+    .doors-nav a:hover{color:var(--blue);text-decoration:underline}
+    /* Hero */
+    .hero{padding:52px 0 8px}
+    .eyebrow{color:var(--blue);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;margin:0 0 12px}
+    .hero h1{font-size:clamp(34px,5.4vw,54px);line-height:1.08;margin:0 0 16px;color:var(--blue-dark)}
+    .hero .lead{font-size:clamp(17px,2.2vw,20px);color:var(--ink);max-width:62ch;margin:0 0 14px}
+    .hero .sub{color:var(--muted);max-width:62ch;margin:0 0 26px}
+    .btn{display:inline-block;padding:13px 24px;border-radius:10px;font-weight:700;text-decoration:none;font-size:16.5px}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-primary:hover{background:var(--blue-dark)}
+    .btn-outline{border:2px solid var(--blue);color:var(--blue-dark);background:#fff;margin-left:10px}
+    .btn-outline:hover{background:var(--panel)}
+    @media (max-width:520px){.btn-outline{margin-left:0;margin-top:10px}}
+    /* Sections */
+    .section{padding:38px 0 8px}
+    .section-head h2{font-size:clamp(24px,3.4vw,32px);margin:0 0 6px;color:var(--blue-dark)}
+    .section-head p{color:var(--muted);margin:0 0 22px;max-width:66ch}
+    /* Door cards */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}}
+    @media (max-width:580px){.grid{grid-template-columns:1fr}}
+    .card{border:1px solid var(--border);border-radius:var(--radius);padding:22px;background:#fff;display:flex;flex-direction:column}
+    .card h3{margin:8px 0 8px;font-size:21px;color:var(--ink)}
+    .card p{margin:0 0 16px;color:var(--muted);font-size:15.5px;flex:1}
+    .card .open{color:var(--blue);font-weight:700;text-decoration:none}
+    .card .open:hover{text-decoration:underline}
+    .card.lead-card{background:var(--panel);border-color:var(--blue)}
+    .pill{display:inline-block;align-self:flex-start;padding:3px 11px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .pill-blue{background:var(--panel);color:var(--blue-dark)}
+    .pill-yellow{background:var(--yellow);color:#231A00}
+    /* About */
+    .about{background:var(--panel);border-radius:var(--radius);padding:28px;margin:14px 0 6px}
+    .about h2{margin:0 0 10px;color:var(--blue-dark);font-size:clamp(22px,3vw,28px)}
+    .about p{margin:0 0 10px;max-width:70ch}
+    .about p:last-child{margin-bottom:0}
+    /* Footer */
+    footer{margin-top:44px;background:var(--blue-dark);color:#fff}
+    .footer-in{padding:30px 0 34px}
+    .footer-in strong{font-size:18px}
+    .footer-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin:14px 0 10px}
+    .footer-links a{color:#BFD9F5;text-decoration:none;font-size:15px}
+    .footer-links a:hover{color:#fff;text-decoration:underline}
+    .footer-note{color:#BFD9F5;font-size:14px;margin:0}
+  </style>
+</head>
+<body>
+  <header class="band">
+    <div class="container band-in">
+      <a class="wordmark" href="https://blacksmithandwitches.com/" aria-label="Blacksmith &amp; Witches — the company">
+        <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><g fill="#FFD500"><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(45 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(90 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(135 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(180 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(225 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(270 12 12)"/><ellipse cx="12" cy="4.6" rx="2.1" ry="3.4" transform="rotate(315 12 12)"/></g><circle cx="12" cy="12" r="3.4" fill="#111827"/></svg>
+        Blacksmith &amp; Witches
+      </a>
+      <span class="tagline">Independent Publishing &amp; Creative House</span>
+    </div>
+  </header>
+
+  <nav class="doors-nav" aria-label="The doors of the house">
+    <div class="container doors-nav-in">
+      <a href="https://kiwishelf.com/">Store</a>
+      <a href="https://publishing.blacksmithandwitches.com/">Publishing</a>
+      <a href="https://kiwishelf.com/services.html">Services</a>
+      <a href="https://watch.blacksmithandwitches.com/">Watch</a>
+      <a href="https://movies.blacksmithandwitches.com/international-movies.html">Films</a>
+      <a href="https://home.blacksmithandwitches.com/reading-room.html">Reading Room</a>
+      <a href="https://news.blacksmithandwitches.com/">News</a>
+      <a href="https://musicband.blacksmithandwitches.com/">Musicband</a>
+      <a href="https://elchrent.com/">ElchRent</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Ottawa, Canada &middot; The Company</p>
+        <h1>Blacksmith &amp; Witches</h1>
+        <p class="lead">An independent creative house: publishing, music, film and rentals under one roof. This page is the company — every part of the house has its own door below.</p>
+        <p class="sub">The store of the house is <strong>KiwiShelf</strong>: that is where the books, audiobooks and services are sold. Everything else — the publishing house, the films, the free Reading Room, the news, the music and the rentals — stands at its own door.</p>
+        <div>
+          <a class="btn btn-primary" href="https://kiwishelf.com/">Enter the Store — KiwiShelf &rarr;</a>
+          <a class="btn btn-outline" href="https://home.blacksmithandwitches.com/reading-room.html">The Reading Room &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="The doors of the house">
+      <div class="container">
+        <div class="section-head">
+          <h2>One house, clear doors</h2>
+          <p>Each door is a house of its own. Start at the one you came for.</p>
+        </div>
+        <div class="grid">
+          <article class="card lead-card">
+            <span class="pill pill-yellow">The Store</span>
+            <h3>KiwiShelf</h3>
+            <p>The store of Blacksmith &amp; Witches: classic books in annotated editions, audiobooks, colouring and riddle books, and author services — the whole shelf, rolling toward thousands of titles.</p>
+            <a class="open" href="https://kiwishelf.com/">Open KiwiShelf &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Publishing</span>
+            <h3>Publishing House</h3>
+            <p>The Classics line in clean annotated editions, the house&rsquo;s own books — the Paul of Teraura saga — and publishing for independent authors.</p>
+            <a class="open" href="https://publishing.blacksmithandwitches.com/">Visit Publishing &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Services</span>
+            <h3>Services</h3>
+            <p>Web design, publishing and creator services from the house — author websites, publish-ready packages, editing, covers and more, sold through the store.</p>
+            <a class="open" href="https://kiwishelf.com/services.html">See the Services &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Films &amp; Streaming</span>
+            <h3>Watch</h3>
+            <p>B&amp;W Stream: the house&rsquo;s own films and a shelf of classic cinema, free to watch.</p>
+            <a class="open" href="https://watch.blacksmithandwitches.com/">Open Watch &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Films</span>
+            <h3>Films</h3>
+            <p>The film shelf: international classics alongside Blacksmith &amp; Witches Animated Films Production.</p>
+            <a class="open" href="https://movies.blacksmithandwitches.com/international-movies.html">Open Films &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Free Library</span>
+            <h3>The Reading Room</h3>
+            <p>Whole books, free to read — the house library of classics, philosophy and science fiction.</p>
+            <a class="open" href="https://home.blacksmithandwitches.com/reading-room.html">Enter the Reading Room &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">News</span>
+            <h3>House News</h3>
+            <p>News from the house and the wider world of books, twice a day.</p>
+            <a class="open" href="https://news.blacksmithandwitches.com/">Read the News &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Music</span>
+            <h3>Musicband</h3>
+            <p>Original music from the house: stream the artists, hear the songs, download the tracks.</p>
+            <a class="open" href="https://musicband.blacksmithandwitches.com/">Open Musicband &rarr;</a>
+          </article>
+
+          <article class="card">
+            <span class="pill pill-blue">Rentals</span>
+            <h3>ElchRent</h3>
+            <p>Rooms, flats and stays across Europe — the house&rsquo;s rental board, with Vienna as its base city.</p>
+            <a class="open" href="https://elchrent.com/">Open ElchRent &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-label="About the company">
+      <div class="container">
+        <div class="about">
+          <h2>About the company</h2>
+          <p><strong>Blacksmith &amp; Witches</strong> is an independent publishing and creative house based in Ottawa, Ontario, Canada — a sole proprietorship built by a guitarist, songwriter and author. The name carries the family roots of the house: a grandfather&rsquo;s forge and a grandmother&rsquo;s craft.</p>
+          <p>On the internet the face of the house is <strong>KiwiShelf</strong>, its store. Blacksmith &amp; Witches is the company behind it — the publisher, the studio and the house that all the doors belong to.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-in">
+      <strong>Blacksmith &amp; Witches</strong> &middot; Ottawa, Ontario, Canada
+      <div class="footer-links">
+        <a href="https://kiwishelf.com/">KiwiShelf — the Store</a>
+        <a href="https://publishing.blacksmithandwitches.com/">Publishing</a>
+        <a href="https://kiwishelf.com/services.html">Services</a>
+        <a href="https://watch.blacksmithandwitches.com/">Watch</a>
+        <a href="https://movies.blacksmithandwitches.com/international-movies.html">Films</a>
+        <a href="https://home.blacksmithandwitches.com/reading-room.html">Reading Room</a>
+        <a href="https://news.blacksmithandwitches.com/">News</a>
+        <a href="https://musicband.blacksmithandwitches.com/">Musicband</a>
+        <a href="https://elchrent.com/">ElchRent</a>
+      </div>
+      <p class="footer-note">KiwiShelf is a brand of Blacksmith &amp; Witches. Books are published by Blacksmith &amp; Witches; films are credited to Blacksmith &amp; Witches Animated Films Production.</p>
+    </div>
+  </footer>
+</body>
+</html>
