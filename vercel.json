@@ -9,6 +9,28 @@
     }
    ],
    "permanent": true,
+   "source": "/"
+  },
+  {
+   "destination": "https://www.blacksmithandwitches.com/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/"
+  },
+  {
+   "destination": "https://blacksmithandwitches.com/hub.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
    "source": "/index.html"
   },
   {
@@ -1499,26 +1521,6 @@
   }
  ],
  "rewrites": [
-  {
-   "destination": "/hub.html",
-   "has": [
-    {
-     "type": "host",
-     "value": "blacksmithandwitches.com"
-    }
-   ],
-   "source": "/"
-  },
-  {
-   "destination": "/hub.html",
-   "has": [
-    {
-     "type": "host",
-     "value": "www.blacksmithandwitches.com"
-    }
-   ],
-   "source": "/"
-  },
   {
    "destination": "/item.html?slug=:slug",
    "source": "/item/:slug"
