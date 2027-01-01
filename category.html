@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Cinzel:wght@700;900&family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Noto+Serif:ital,wght@0,800;0,900&family=Noto+Serif+Display:wght@800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
 
 <title>Category — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store</title>
 <meta name="description" content="One category of Kiwi Shelf, the Blacksmith &amp; Witches brand store, on its own page — 20 releases per page, real page addresses.">
@@ -136,6 +136,11 @@
     'history-biography': 'History, Lives & Letters',
     'childrens': "Children's"
   };
+  /* Per-book title fonts (Dmitri's rule, Jan 1, 2027: every book keeps its OWN
+     title font, as on its cover). Map: product id -> [family, weight, style],
+     from the cover-lettering records (cover-audit spec, Jan 1, 2027). Books
+     with no recorded cover font stand in the page's standing title style. */
+  var BOOK_FONTS = {"188":["'Cinzel',serif","900","normal"],"216":["'Playfair Display',Georgia,serif","400","italic"],"196":["'Playfair Display',Georgia,serif","900","normal"],"206":["'Great Vibes',cursive","400","normal"],"217":["'Cinzel',serif","700","normal"],"193":["'Noto Serif Display',serif","800","normal"],"211":["'Noto Serif',serif","900","normal"],"218":["'Noto Serif Display',serif","900","normal"],"156":["'Playfair Display',Georgia,serif","700","normal"],"134":["'Playfair Display',Georgia,serif","900","normal"],"197":["'Noto Serif',serif","800","normal"],"158":["'Playfair Display',Georgia,serif","400","italic"],"223":["'Anton',sans-serif","400","normal"],"231":["'Playfair Display',Georgia,serif","900","normal"],"230":["'Playfair Display',Georgia,serif","700","normal"],"161":["'Anton',sans-serif","400","normal"],"183":["'Cinzel',serif","700","normal"],"249":["'Noto Serif Display',serif","800","normal"],"167":["'Noto Serif',serif","900","normal"],"176":["'Cinzel',serif","900","normal"],"151":["'Great Vibes',cursive","400","normal"],"199":["'Cinzel',serif","900","normal"],"204":["'Playfair Display',Georgia,serif","700","normal"],"200":["'Playfair Display',Georgia,serif","900","normal"],"169":["'Noto Serif Display',serif","900","normal"],"210":["'Noto Serif',serif","800","normal"],"152":["'Playfair Display',Georgia,serif","900","normal"],"224":["'Anton',sans-serif","400","normal"],"261":["'Noto Serif Display',serif","800","normal"],"250":["'Playfair Display',Georgia,serif","700","normal"],"237":["'Noto Serif Display',serif","900","normal"],"228":["'Anton',sans-serif","400","normal"],"195":["'Playfair Display',Georgia,serif","900","normal"],"168":["'Cinzel',serif","700","normal"],"235":["'Noto Serif',serif","900","normal"],"214":["'Playfair Display',Georgia,serif","700","normal"],"115":["'Cinzel',serif","900","normal"],"162":["'Noto Serif Display',serif","900","normal"],"191":["'Noto Serif Display',serif","800","normal"],"185":["'Cinzel',serif","900","normal"],"244":["'Playfair Display',Georgia,serif","900","normal"],"220":["'Anton',sans-serif","400","normal"],"258":["'Noto Serif Display',serif","900","normal"],"226":["'Anton',sans-serif","400","normal"],"260":["'Great Vibes',cursive","400","normal"],"247":["'Cinzel',serif","700","normal"],"257":["'Playfair Display',Georgia,serif","900","normal"],"222":["'Anton',sans-serif","400","normal"],"198":["'Playfair Display',Georgia,serif","400","italic"],"252":["'Anton',sans-serif","400","normal"],"207":["'Playfair Display',Georgia,serif","700","normal"],"174":["'Noto Serif',serif","900","normal"],"227":["'Noto Serif',serif","800","normal"],"166":["'Cinzel',serif","900","normal"],"172":["'Playfair Display',Georgia,serif","900","normal"],"171":["'Cinzel',serif","900","normal"],"255":["'Playfair Display',Georgia,serif","700","normal"],"233":["'Playfair Display',Georgia,serif","900","normal"],"175":["'Cinzel',serif","700","normal"],"253":["'Noto Serif Display',serif","800","normal"],"225":["'Anton',sans-serif","400","normal"],"159":["'Great Vibes',cursive","400","normal"],"182":["'Noto Serif Display',serif","800","normal"],"190":["'Playfair Display',Georgia,serif","900","normal"],"212":["'Great Vibes',cursive","400","normal"],"153":["'Playfair Display',Georgia,serif","900","normal"],"157":["'Playfair Display',Georgia,serif","400","italic"],"248":["'Anton',sans-serif","400","normal"],"165":["'Cinzel',serif","700","normal"],"221":["'Anton',sans-serif","400","normal"],"229":["'Anton',sans-serif","400","normal"],"116":["'Playfair Display',Georgia,serif","900","normal"],"205":["'Playfair Display',Georgia,serif","700","normal"],"202":["'Cinzel',serif","700","normal"],"215":["'Playfair Display',Georgia,serif","900","normal"],"238":["'Noto Serif Display',serif","900","normal"],"201":["'Cinzel',serif","900","normal"],"251":["'Playfair Display',Georgia,serif","700","normal"],"213":["'Noto Serif Display',serif","900","normal"],"245":["'Playfair Display',Georgia,serif","900","normal"],"203":["'Cinzel',serif","700","normal"],"150":["'Playfair Display',Georgia,serif","700","normal"],"173":["'Noto Serif',serif","800","normal"],"254":["'Anton',sans-serif","400","normal"],"219":["'Anton',sans-serif","400","normal"],"189":["'Cinzel',serif","900","normal"],"259":["'Playfair Display',Georgia,serif","400","italic"],"117":["'Playfair Display',Georgia,serif","900","normal"],"170":["'Noto Serif Display',serif","800","normal"],"209":["'Noto Serif Display',serif","900","normal"],"256":["'Anton',sans-serif","400","normal"]};
   var q = new URLSearchParams(window.location.search);
   var cat = q.get('cat') || 'all';
   var isGenre = Object.prototype.hasOwnProperty.call(GENRE_LABELS, cat);
@@ -181,11 +186,13 @@
     }
     slice.forEach(function (p) {
       var card = document.createElement('div'); card.className = 'card';
+            // Grid images: bw-files covers use their lettered f- thumbs; Kepler covers stand as themselves
+            // (the bw-files k- thumbs are the bare paintings with no titles - removed Jan 1, 2027).
             function bwThumb(u) {
         u = String(u || '').trim();
-        var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+        var m = u.match(/^https:\/\/bw-files\.vercel\.app\//);
         if (!m) return u;
-        return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+        return 'https://bw-files.vercel.app/thumbs/f-' + u.split('/').pop();
       }
 var href = 'item.html?' + (p.id ? 'id=' + p.id : 'slug=' + encodeURIComponent(p.slug));
       var visual = p.category === 'services'
@@ -198,7 +205,10 @@ var href = 'item.html?' + (p.id ? 'id=' + p.id : 'slug=' + encodeURIComponent(p.
         '<div class="p">$' + Number(p.price).toFixed(2) + ' CAD</div>' +
         '<a class="open" href="' + href + '">' + t('detailsBtn') + ' →</a>';
       card.querySelector('.sec').textContent = catLabel(p.category);
-      card.querySelector('.t').textContent = p.title;
+      var tEl = card.querySelector('.t');
+      tEl.textContent = p.title;
+      var bf = BOOK_FONTS[p.id];
+      if (bf) { tEl.style.fontFamily = bf[0]; tEl.style.fontWeight = bf[1]; tEl.style.fontStyle = bf[2]; }
       card.querySelector('.c').textContent = t('byWord') + ' ' + p.creator;
       if (p.basket_eligible && p.id) {
         var b = document.createElement('button'); b.className = 'bb'; b.textContent = 'Add to Cart';

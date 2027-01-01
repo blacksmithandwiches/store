@@ -134,11 +134,13 @@
 <footer><div class="ks-foot"><img src="/assets/kiwishelf-mark.svg" alt="Kiwi Shelf"><span class="ks-foot-word">Kiwi<span>Shelf</span></span><span class="ks-foot-sub">Blacksmith &amp; Witches — Independent Publishing</span></div><a href="https://blacksmithandwitches.com">Blacksmith &amp; Witches</a> — the one store. Prices in Canadian dollars.</footer>
 <script src="/basket.js"></script>
 <script>
+// Grid images: bw-files covers use their lettered f- thumbs; Kepler covers stand as themselves
+// (the bw-files k- thumbs are the bare paintings with no titles - removed Jan 1, 2027).
 function bwThumb(u) {
   u = String(u || '').trim();
-  var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+  var m = u.match(/^https:\/\/bw-files\.vercel\.app\//);
   if (!m) return u;
-  return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+  return 'https://bw-files.vercel.app/thumbs/f-' + u.split('/').pop();
 }
 </script>
 <script>

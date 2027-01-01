@@ -864,11 +864,13 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
       var isFree = Number(item.price) === 0;
       var price = isFree ? t('srchFree') : '$' + Number(item.price).toFixed(2);
       var action = item.category === 'video' ? t('srchWatch') : (isFree ? t('srchGet') : t('srchBuy'));
+      // Grid images: bw-files covers use their lettered f- thumbs; Kepler covers stand as themselves
+      // (the bw-files k- thumbs are the bare paintings with no titles - removed Jan 1, 2027).
       function bwThumb(u) {
         u = String(u || '').trim();
-        var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+        var m = u.match(/^https:\/\/bw-files\.vercel\.app\//);
         if (!m) return u;
-        return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+        return 'https://bw-files.vercel.app/thumbs/f-' + u.split('/').pop();
       }
       var cover = item.cover ? '<img class="bw-cover" src="' + escapeHtml(bwThumb(item.cover)) + '" data-full="' + escapeHtml(item.cover) + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-full\')" alt="" loading="lazy" />' : '';
       var formats = (item.formats && item.formats.length) ? '<p class="bw-formats">' + escapeHtml(item.formats.join(' • ')) + '</p>' : '';

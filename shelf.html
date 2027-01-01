@@ -91,11 +91,13 @@
     var grid = document.getElementById('grid'); grid.innerHTML = '';
     mine.forEach(function (p) {
       var card = document.createElement('div'); card.className = 'card';
+            // Grid images: bw-files covers use their lettered f- thumbs; Kepler covers stand as themselves
+            // (the bw-files k- thumbs are the bare paintings with no titles - removed Jan 1, 2027).
             function bwThumb(u) {
         u = String(u || '').trim();
-        var m = u.match(/^https:\/\/(keplers-catalogue|bw-files)\.vercel\.app\//);
+        var m = u.match(/^https:\/\/bw-files\.vercel\.app\//);
         if (!m) return u;
-        return 'https://bw-files.vercel.app/thumbs/' + (m[1] === 'keplers-catalogue' ? 'k-' : 'f-') + u.split('/').pop();
+        return 'https://bw-files.vercel.app/thumbs/f-' + u.split('/').pop();
       }
 var href = 'item.html?' + (p.id ? 'id=' + p.id : 'slug=' + encodeURIComponent(p.slug));
       card.innerHTML = (p.cover ? '<a href="' + href + '"><img src="' + bwThumb(p.cover) + '" data-full="' + p.cover + '" onerror="this.onerror=null;this.src=this.getAttribute(\'data-full\')" alt="" loading="lazy"></a>' : '') +
