@@ -4,22 +4,25 @@
 <meta charset="UTF-8">
 <link rel="canonical" href="https://store.blacksmithandwitches.com/delivery.html">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
 <title>Your Delivery — Blacksmith &amp; Witches</title>
 <meta name="description" content="Your Blacksmith & Witches delivery page — every purchased item's download or delivery note, shown at once after payment is verified.">
 <style>
-  :root{--blue:#005BBB;--dark:#0A2458;--yellow:#FFD500;--ink:#14202e;--mut:#5b6b7c;--line:#dbe4ee}
-  *{box-sizing:border-box} body{margin:0;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:#fff;font-size:18px;line-height:1.5}
+  :root{--blue:#315B43;--dark:#073B2B;--yellow:#d8b66f;--ink:#20251f;--mut:#737a70;--line:#e8e7df}
+  *{box-sizing:border-box} body{margin:0;font-family:'DM Sans',Arial,sans-serif;color:var(--ink);background:#f8f7f2;font-size:18px;line-height:1.5}
   a{color:var(--blue)}
-  .band{background:#FFFFFF;color:#10271E;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid #E4E9E2;box-shadow:0 5px 22px rgba(11,43,23,.06)}
+  .band{background:#073B2B;color:#f8f7f2;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:1px solid #062D22;box-shadow:0 5px 22px rgba(6,45,34,.28)}
   .band .mark{display:inline-flex;align-items:center;gap:11px;text-decoration:none}
   .band .mark img.ks-mark{width:50px;height:50px;display:block;flex:none}
   .band .mark .ks-copy{display:flex;flex-direction:column;line-height:1.05}
-  .band .mark .ks-word{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:31px;letter-spacing:-1px;color:#073B2B;white-space:nowrap}
+  .band .mark .ks-word{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:31px;letter-spacing:-1px;color:#f8f5e9;white-space:nowrap}
   .band .mark .ks-word .ks-shelf{color:#78B82A}
-  .band .marksub{display:block;font-size:12.5px;font-weight:400;font-style:italic;color:#405449;padding-top:2px}
+  .band .marksub{display:block;font-size:12.5px;font-weight:400;font-style:italic;color:#b5c3b5;padding-top:2px}
   .band .mark .sun{color:var(--yellow)}
   .band nav{display:flex;gap:16px;flex-wrap:wrap;margin-left:auto}
-  .band nav a{color:#10271E;text-decoration:none;font-size:15px;font-weight:700}
+  .band nav a{color:#f8f7f2;text-decoration:none;font-size:15px;font-weight:700}
   .band nav a:hover{color:#78B82A}
   main{max-width:900px;margin:0 auto;padding:28px 20px 60px}
   h1{font-size:34px;color:var(--dark);margin:8px 0 4px}
@@ -29,7 +32,7 @@
   .item .c{color:var(--mut);font-size:15px}
   .dl{display:inline-block;background:var(--yellow);color:var(--dark);font-weight:900;text-decoration:none;border-radius:12px;padding:12px 18px;margin-top:10px}
   .wait{border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
-  footer{border-top:1px solid var(--line);padding:20px;text-align:center;color:var(--mut);font-size:14px}
+  footer{background:#062D22;border-top:none;padding:28px 20px;text-align:center;color:#b7c4b8;font-size:14px}footer a{color:#f8f5e9}h1,h2{font-family:'Playfair Display',Georgia,serif}.ks-foot{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:9px}.ks-foot img{width:34px;height:34px;display:block}.ks-foot-word{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:21px;color:#f8f5e9}.ks-foot-word span{color:#78B82A}.ks-foot-sub{font-size:11px;letter-spacing:.08em;color:#b5c3b5;text-transform:uppercase}
 
   /* KiwiShelf header package — Jan 1, 2027: announcement strip. */
   .ks-announcement{min-height:40px;padding:8px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px;color:#fff;background:#062D22;font-size:13px;letter-spacing:.02em;font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
@@ -54,7 +57,7 @@
   <p class="sub">This page checks your payment with Stripe first. A paid cart shows every item's download or delivery note at once, right here.</p>
   <div id="box" class="wait">Checking your payment…</div>
 </main>
-<footer><a href="https://blacksmithandwitches.com">Blacksmith &amp; Witches</a> — the one store. Keep your files somewhere safe.</footer>
+<footer><div class="ks-foot"><img src="assets/kiwishelf-mark.svg" alt=""><span class="ks-foot-word">Kiwi<span>Shelf</span></span><span class="ks-foot-sub">Blacksmith &amp; Witches — Independent Publishing</span></div><a href="https://blacksmithandwitches.com">Blacksmith &amp; Witches</a> — the one store. Keep your files somewhere safe.</footer>
 <script src="basket.js"></script>
 <script>
 (function () {
