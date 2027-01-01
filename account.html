@@ -29,14 +29,14 @@
             theme: {
                 extend: {
                     colors: {
-                        brandBlue: '#004794',
-                        brandDarkBlue: '#005BBB',
-                        brandYellow: '#FFD500',
-                        brandYellowHover: '#E6BF00',
-                        brandBg: '#FFFFFF',
+                        brandBlue: '#0E4A37',
+                        brandDarkBlue: '#073B2B',
+                        brandYellow: '#d8b66f',
+                        brandYellowHover: '#C6A15B',
+                        brandBg: '#f8f7f2',
                         brandCard: '#FFFFFF',
-                        brandText: '#111827',
-                        brandMuted: '#4B5563'
+                        brandText: '#20251f',
+                        brandMuted: '#737a70'
                     }
                 }
             }
@@ -49,7 +49,7 @@
         .custom-scrollbar::-webkit-scrollbar-thumb { background: #E5E7EB; border-radius: 3px; }
     </style>
 <link rel="manifest" href="/manifest.webmanifest">
-<meta name="theme-color" content="#005BBB">
+<meta name="theme-color" content="#073B2B">
 <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZPZT7J2M41"></script>
@@ -68,6 +68,9 @@ if(s.ground&&s.ground!=="default")d.setAttribute("data-bws-ground",s.ground);
 if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("zoom"==="rem")d.style.fontSize=s.scale+"%";}
 }catch(e){}})();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style id="ks-rollout-fonts">body.font-sans{font-family:'DM Sans',Arial,sans-serif}body h1,body h2,body h3{font-family:'Playfair Display',Georgia,serif}</style>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
 
@@ -86,7 +89,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
          (its category select keeps bwSubPickCategory), the sign-in and
          account doors are plain links to account.html and Wishlist rides
          bwGoWishlist() — the same doors the old sub-page header carried. -->
-    <header class="bg-white text-[#10271E] border-b border-[#E4E9E2] sticky top-0 z-50 shadow-md">
+    <header class="bg-[#073B2B] text-[#f8f7f2] border-b border-[#062D22] sticky top-0 z-50 shadow-md">
 <style id="ks-header-style">
 /* KiwiShelf header package — Jan 1, 2027 (Dmitri: "use material"). Brand top
    from the official KiwiShelf Muse Header Package: deep-forest announcement
@@ -102,13 +105,13 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 .ks-brand{display:inline-flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
 .ks-brand-mark{width:54px;height:54px;flex:none;display:block}
 .ks-brand-copy{display:flex;flex-direction:column;line-height:1.05;min-width:0}
-.ks-brand-copy strong{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(29px,3.2vw,38px);letter-spacing:-1.1px;color:#073B2B;white-space:nowrap}
+.ks-brand-copy strong{font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:clamp(29px,3.2vw,38px);letter-spacing:-1.1px;color:#f8f5e9;white-space:nowrap}
 .ks-brand-copy strong span{color:#78B82A}
-.ks-brand-copy small{margin-top:3px;font-size:11px;letter-spacing:.06em;color:#405449;white-space:nowrap}
+.ks-brand-copy small{margin-top:3px;font-size:11px;letter-spacing:.06em;color:#b5c3b5;white-space:nowrap}
 @media (max-width:650px){.ks-brand-mark{width:42px;height:42px}.ks-brand-copy strong{font-size:27px}.ks-brand-copy small{display:none}}
-#bwLangMount .bw-lang-gear-btn{color:#073B2B}
-#bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(7,59,43,.07)}
-@media (max-width:767px){#bwTopNav.bw-topnav{background:#FFFFFF;border-right:1px solid #E4E9E2;box-shadow:2px 0 14px rgba(6,45,34,.18)}#bwTopNav.bw-topnav a{color:#10271E}}
+#bwLangMount .bw-lang-gear-btn{color:#f8f7f2}
+#bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(255,255,255,.10)}
+@media (max-width:767px){#bwTopNav.bw-topnav{background:#073B2B;border-right:1px solid #062D22;box-shadow:2px 0 14px rgba(6,45,34,.30)}#bwTopNav.bw-topnav a{color:#f8f7f2}}
 </style>
         <div class="ks-announcement" role="note"><span class="ks-ann-side">Free shipping on orders over $50</span><span class="ks-ann-center">Inspire. Create. Share.</span><span class="ks-ann-side">Publishing &amp; Web Design Services</span></div>
         <!-- BAND -->
@@ -141,15 +144,15 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         <option value="gifts" data-i18n="cat_gifts">Gifts</option>
                     </select>
                 </div>
-                <button type="submit" class="bg-[#073B2B] hover:bg-[#062D22] text-white font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
+                <button type="submit" class="bg-[#d8b66f] hover:bg-[#C6A15B] text-[#1c2a20] font-black px-5 py-2.5 rounded-xl text-[13px] shadow transition shrink-0" data-i18n="searchGo">Search</button>
             </form>
             <div class="flex items-center gap-x-4 gap-y-2 flex-wrap min-w-0 max-w-full xl:max-w-[250px] max-[640px]:basis-full text-xs">
                     <a href="account.html" class="leading-tight group">
-                        <span class="block text-[11px] leading-tight text-[#637168] group-hover:text-[#78B82A] transition" data-i18n="helloSignIn">Hello, sign in</span>
-                        <span class="block text-[13px] leading-tight font-bold text-[#10271E] group-hover:text-[#78B82A] transition" data-i18n="accountDoor">Account</span>
+                        <span class="block text-[11px] leading-tight text-[#B5D96B] group-hover:text-[#78B82A] transition" data-i18n="helloSignIn">Hello, sign in</span>
+                        <span class="block text-[13px] leading-tight font-bold text-[#f8f7f2] group-hover:text-[#78B82A] transition" data-i18n="accountDoor">Account</span>
                     </a>
-                    <button type="button" onclick="bwGoWishlist()" class="text-[#10271E] hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1">
-                        <span class="text-base leading-none text-[#073B2B]" aria-hidden="true">&#9825;</span>
+                    <button type="button" onclick="bwGoWishlist()" class="text-[#f8f7f2] hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1">
+                        <span class="text-base leading-none text-[#78B82A]" aria-hidden="true">&#9825;</span>
                         <span data-i18n="wishlist">Wishlist</span>
                     </button>
                     <!-- BASKET SLOT (built Dec 4, 2026; Dmitri: "And basket.") —
@@ -158,14 +161,14 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                          switches this door on by removing the inline style and
                          setting the real basket href. No header rework then. -->
                     <a href="basket.html" data-bw-basket-slot="band" class="hover:text-[#78B82A] transition font-semibold inline-flex items-center gap-1.5">
-                        <i data-lucide="shopping-cart" class="w-5 h-5 text-[#073B2B]"></i>
+                        <i data-lucide="shopping-cart" class="w-5 h-5 text-[#f8f7f2]"></i>
                         <span data-i18n="navBasket">Cart</span><span data-bw-basket-count class="text-[#78B82A] font-black"></span>
                     </a>
                     <div id="bwAppsWrap" class="relative shrink-0">
-                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-[#073B2B] hover:text-[#78B82A] hover:bg-[#F4F7F0] transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
+                        <button type="button" id="bwAppsBtn" class="p-2 rounded-lg text-[#f8f7f2] hover:text-[#78B82A] hover:bg-[rgba(255,255,255,0.10)] transition" aria-haspopup="true" aria-expanded="false" aria-label="All Blacksmith &amp; Witches doors" title="All doors">
                             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="5" cy="5" r="1.8"/><circle cx="12" cy="5" r="1.8"/><circle cx="19" cy="5" r="1.8"/><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/><circle cx="5" cy="19" r="1.8"/><circle cx="12" cy="19" r="1.8"/><circle cx="19" cy="19" r="1.8"/></svg>
                         </button>
-                        <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#004794] border border-white/20 rounded-2xl shadow-2xl p-3">
+                        <div id="bwAppsPanel" role="menu" aria-label="All doors" style="position:absolute;top:calc(100% + 10px);right:0;width:312px;max-width:92vw;max-height:min(70vh,480px);overflow-y:auto;z-index:95;display:none" class="bg-[#062D22] border border-white/20 rounded-2xl shadow-2xl p-3">
                             <div class="grid grid-cols-3 gap-1">
                     <a href="https://blacksmithandwitches.com/" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="store" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorStore">Store</span></a>
                     <a href="reading-room.html" class="flex flex-col items-center justify-center gap-1.5 rounded-xl px-1 py-3 text-white hover:bg-white/10 transition"><i data-lucide="glasses" class="w-6 h-6 text-brandYellow"></i><span class="text-[12px] font-semibold leading-tight text-center" data-i18n="doorReading">Reading Room</span></a>
@@ -185,23 +188,23 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                     <div id="bwLangMount" class="bw-lang-mount"></div>
                     <div id="bwStyleMount" class="shrink-0"></div>
-                    <button type="button" id="bwMenuBtn" class="md:hidden bg-[#073B2B] text-white font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
+                    <button type="button" id="bwMenuBtn" class="md:hidden bg-[#d8b66f] text-[#1c2a20] font-black px-3.5 py-2 rounded-lg text-[13px] shadow shrink-0" aria-expanded="false" data-i18n="menuBtn">Menu</button>
             </div>
         </div>
         <!-- DEPARTMENTS ROW — written links (on mobile this row is the drawer) -->
-        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[#F0F2EF]" aria-label="Departments">
-            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorStore">Store</a>
-            <a href="reading-room.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
-            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
-            <a href="services.html" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navServices">Services</a>
-            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navNews">News</a>
-            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
-            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navRent">Rent</a>
-            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navFilms">Films</a>
-            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#10271E] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navMusic">Music</a>
+        <nav id="bwTopNav" class="bw-topnav bw-catrow border-t border-[rgba(255,255,255,0.14)]" aria-label="Departments">
+            <a href="https://blacksmithandwitches.com/" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorStore">Store</a>
+            <a href="reading-room.html" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="doorReading">Reading Room</a>
+            <a href="https://publishing.blacksmithandwitches.com/" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navPublishing">Publishing</a>
+            <a href="services.html" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navServices">Services</a>
+            <a href="https://news.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navNews">News</a>
+            <a href="https://watch.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navWatch">Watch</a>
+            <a href="https://elchrent.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navRent">Rent</a>
+            <a href="https://movies.blacksmithandwitches.com/international-movies.html" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navFilms">Films</a>
+            <a href="https://musicband.blacksmithandwitches.com" target="_blank" rel="noopener" class="text-[13px] font-semibold text-[#f8f7f2] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navMusic">Music</a>
             <div class="flex items-center gap-x-4 ml-auto shrink-0">
-                <a href="offers.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
-                <a href="help.html" class="text-xs font-semibold text-[#637168] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
+                <a href="offers.html" class="text-xs font-semibold text-[#B5D96B] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navOffers">Offers</a>
+                <a href="help.html" class="text-xs font-semibold text-[#B5D96B] hover:text-[#78B82A] transition whitespace-nowrap" data-i18n="navHelp">Help and Support</a>
             </div>
         </nav>
         <script>
@@ -248,7 +251,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white" data-i18n="heroTitle__account">
                 Your account
             </h1>
-            <p class="text-blue-100 text-sm sm:text-base max-w-2xl mx-auto font-light" data-i18n="heroText__account">
+            <p class="text-[#dce6d9] text-sm sm:text-base max-w-2xl mx-auto font-light" data-i18n="heroText__account">
                 Add your work to the Marketplace, follow its review, and promote it once it is live — all from one page.
             </p>
         </div>
@@ -277,7 +280,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 </button>
             </form>
             <p class="text-[11px] text-slate-500 leading-relaxed max-w-md" data-i18n="authNote">One sign-in email per person at a time — if no email arrives within a few minutes, wait a little and try again.</p>
-            <div id="authFeedback" class="hidden text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium max-w-md"></div>
+            <div id="authFeedback" class="hidden text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium max-w-md"></div>
 
             <div class="border-t border-slate-100 pt-5 space-y-3">
                 <h3 class="text-base font-black tracking-tight text-brandDarkBlue" data-i18n="alreadyPassword">Already set a password?</h3>
@@ -293,7 +296,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                     </div>
                     <button type="submit" id="pwSubmitBtn" class="w-full py-2.5 bg-brandBlue hover:bg-brandDarkBlue text-white font-bold rounded-xl text-sm shadow transition" data-i18n="signInPassword">Sign in with password</button>
                 </form>
-                <div id="pwFeedback" class="hidden text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium max-w-md"></div>
+                <div id="pwFeedback" class="hidden text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium max-w-md"></div>
                 <div class="max-w-md pt-1">
                     <button type="button" onclick="handleForgotPassword()" class="text-xs font-bold text-brandBlue hover:text-brandDarkBlue underline underline-offset-4 decoration-brandYellow decoration-2 transition" data-i18n="forgotPassword">Forgot password?</button>
                 </div>
@@ -322,7 +325,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         <input type="password" id="recoveryPassword2" required minlength="8" placeholder="Minimum 8 characters" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none" data-i18n-ph="passwordMinPh">
                     </div>
                     <button type="submit" id="recoverySubmitBtn" class="w-full py-2.5 bg-brandDarkBlue hover:bg-brandBlue text-white font-bold rounded-xl text-sm shadow transition" data-i18n="setPasswordBtn">Set password</button>
-                    <div id="recoveryFeedback" class="hidden text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium"></div>
+                    <div id="recoveryFeedback" class="hidden text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium"></div>
                 </form>
             </section>
 
@@ -361,7 +364,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         <input type="password" id="setupPassword" required minlength="8" placeholder="Minimum 8 characters" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:ring-2 focus:ring-brandBlue focus:outline-none" data-i18n-ph="passwordMinPh">
                     </div>
                     <button type="submit" id="setupSubmitBtn" class="w-full py-2.5 bg-brandDarkBlue hover:bg-brandBlue text-white font-bold rounded-xl text-sm shadow transition" data-i18n="saveFinish">Save &amp; finish my account</button>
-                    <div id="setupFeedback" class="hidden text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium"></div>
+                    <div id="setupFeedback" class="hidden text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium"></div>
                 </form>
             </section>
 
@@ -399,7 +402,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 <button id="addWorkBtn" onclick="toggleAddWorkForm()" class="w-full sm:w-auto bg-brandYellow hover:bg-brandYellowHover text-brandDarkBlue font-black text-lg px-8 py-4 rounded-2xl shadow transition" data-i18n="addWorkBtn">
                     ＋ Add your work
                 </button>
-                <div id="submitSuccess" class="hidden text-sm p-4 rounded-xl bg-blue-50 text-[#004794] border border-blue-200 font-medium max-w-2xl">
+                <div id="submitSuccess" class="hidden text-sm p-4 rounded-xl bg-[#eef3ea] text-[#062D22] border border-[#dce6d9] font-medium max-w-2xl">
                     <span id="submitSuccessText"></span>
                 </div>
 
@@ -437,7 +440,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         </div>
 
                         <!-- Video link fields (shown only when Category = Video) -->
-                        <div id="videoFields" class="hidden bg-blue-50/70 border border-blue-200 rounded-xl p-3.5 space-y-2.5">
+                        <div id="videoFields" class="hidden bg-[#eef3ea]/70 border border-[#dce6d9] rounded-xl p-3.5 space-y-2.5">
                             <label class="block text-xs font-bold uppercase tracking-wider text-brandDarkBlue" data-i18n="videoUrlLabel">
                                 Video URL (YouTube, TikTok, Vimeo or direct video file link)
                             </label>
@@ -446,7 +449,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                         </div>
 
                         <!-- File Upload to Supabase Storage -->
-                        <div id="fileUploadBlock" class="bg-blue-50/70 border border-blue-200 rounded-xl p-3.5 space-y-2.5">
+                        <div id="fileUploadBlock" class="bg-[#eef3ea]/70 border border-[#dce6d9] rounded-xl p-3.5 space-y-2.5">
                             <label class="block text-xs font-bold uppercase tracking-wider text-brandDarkBlue" data-i18n="uploadLabel">
                                 Upload Release File (PDF, EPUB, Audio, Images, ZIP)
                             </label>
@@ -480,7 +483,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <!-- MY WORK -->
             <section class="profile-gated bg-white border border-slate-200 rounded-2xl shadow-sm p-6 sm:p-8 space-y-4">
                 <div class="flex items-center space-x-3">
-                    <span class="w-10 h-10 rounded-xl bg-blue-50 text-brandBlue flex items-center justify-center">
+                    <span class="w-10 h-10 rounded-xl bg-[#eef3ea] text-brandBlue flex items-center justify-center">
                         <i data-lucide="folder-kanban" class="w-5 h-5"></i>
                     </span>
                     <h2 class="text-xl sm:text-2xl font-black tracking-tight text-brandDarkBlue" data-i18n="myWork">My work</h2>
@@ -507,10 +510,10 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
     </main>
 
     <!-- FOOTER -->
-    <footer class="bg-brandDarkBlue text-blue-200 border-t border-[#004794] py-10 mt-16">
+    <footer class="bg-[#062D22] text-[#b7c4b8] border-t border-[#0E4A37] py-10 mt-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
             <div class="flex items-center space-x-3">
-                <img src="https://home.blacksmithandwitches.com/images/bw-monogram.png" alt="Blacksmith & Witches monogram" class="w-8 h-8 rounded">
+                <img src="assets/kiwishelf-mark.svg" alt="" class="w-9 h-9"><span style="font-family:'Playfair Display',Georgia,serif;font-weight:700;font-size:19px;color:#f8f5e9;white-space:nowrap">Kiwi<span style="color:#78B82A">Shelf</span></span>
                 <span class="text-sm font-medium">© 2026 Blacksmith &amp; Witches House Platform. Powered by Supabase.</span>
             </div>
             <div class="flex space-x-6 text-sm">
@@ -635,7 +638,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 
             btn.disabled = true;
             btn.innerText = t('sendingLink');
-            feedback.className = "text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium max-w-md";
+            feedback.className = "text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium max-w-md";
             feedback.innerText = t('connecting');
             feedback.classList.remove('hidden');
 
@@ -670,7 +673,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 
             btn.disabled = true;
             btn.innerText = t('signingIn');
-            feedback.className = "text-xs p-3 rounded-xl bg-blue-50 text-brandDarkBlue border border-blue-200 font-medium max-w-md";
+            feedback.className = "text-xs p-3 rounded-xl bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9] font-medium max-w-md";
             feedback.innerText = t('connecting');
             feedback.classList.remove('hidden');
 
@@ -703,7 +706,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             const showMsg = (msg, isError) => {
                 feedback.className = "text-xs p-3 rounded-xl font-medium max-w-md " + (isError
                     ? "bg-red-50 text-red-700 border border-red-200"
-                    : "bg-blue-50 text-brandDarkBlue border border-blue-200");
+                    : "bg-[#eef3ea] text-brandDarkBlue border border-[#dce6d9]");
                 feedback.innerText = msg;
                 feedback.classList.remove('hidden');
             };
@@ -732,7 +735,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             const showMsg = (msg, isError) => {
                 feedback.className = "text-xs p-3 rounded-xl font-medium " + (isError
                     ? "bg-red-50 text-red-700 border border-red-200"
-                    : "bg-blue-50 text-[#004794] border border-blue-200");
+                    : "bg-[#eef3ea] text-[#062D22] border border-[#dce6d9]");
                 feedback.innerText = msg;
                 feedback.classList.remove('hidden');
             };
@@ -1044,7 +1047,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
                 const chip = p.status === 'rejected'
                     ? '<span class="bg-red-100 text-red-800 border border-red-300 text-xs font-bold px-2.5 py-1 rounded-full">' + t('chipRejected') + '</span>'
                     : isLive(p)
-                    ? '<span class="bg-blue-100 text-[#004794] border border-blue-300 text-xs font-bold px-2.5 py-1 rounded-full">' + t('chipLive') + '</span>'
+                    ? '<span class="bg-[#dce6d9] text-[#062D22] border border-[#b5c3b5] text-xs font-bold px-2.5 py-1 rounded-full">' + t('chipLive') + '</span>'
                     : '<span class="bg-amber-100 text-amber-800 border border-amber-300 text-xs font-bold px-2.5 py-1 rounded-full">' + t('chipPending') + '</span>';
                 const storeLink = isLive(p)
                     ? '<a href="https://store.blacksmithandwitches.com/" class="text-xs font-bold text-brandBlue hover:text-brandDarkBlue underline underline-offset-4 decoration-brandYellow decoration-2 transition">' + t('viewInStore') + '</a>'
