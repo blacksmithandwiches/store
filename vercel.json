@@ -1,6 +1,28 @@
 {
  "redirects": [
   {
+   "destination": "https://blacksmithandwitches.com/",
+   "has": [
+    {
+     "type": "host",
+     "value": "store.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/"
+  },
+  {
+   "destination": "https://blacksmithandwitches.com/:path*",
+   "has": [
+    {
+     "type": "host",
+     "value": "store.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/:path*"
+  },
+  {
    "destination": "https://blacksmithandwitches.com/account.html",
    "has": [
     {
