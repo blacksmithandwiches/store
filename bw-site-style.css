@@ -92,10 +92,10 @@ html[data-bws-ground="night"] .bws-opt[aria-pressed="true"] { border-color: #8fc
    in Playfair Display, BOOKS • MUSIC • ART • PUBLISHING • WEB DESIGN under
    it — on a warm-paper #FBFCF7 plate inside the header bar. === */
 .brand-plate{display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)}
-.brand-mark-first{height:54px;width:auto;display:block;flex:none}
+.brand-mark-first{height:54px;width:39px;max-width:39px;max-height:54px;display:block;flex:none}
 .brand-words b{font:600 31px 'Playfair Display',Georgia,serif;display:block;letter-spacing:-.5px;line-height:1;color:#05291F}
 .brand-words b .shelf{color:#78B82A}
 .brand-words small{display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap}
 .brand-words small i{color:#78B82A;font-style:normal}
 .ks-plate-link{text-decoration:none;display:inline-block}
-@media(max-width:760px){.brand-mark-first{height:44px}.brand-words b{font-size:24px}}
+@media(max-width:760px){.brand-mark-first{height:44px;width:32px;max-width:32px;max-height:44px}.brand-words b{font-size:24px}}
