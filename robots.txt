@@ -3,4 +3,4 @@ Allow: /
 Disallow: /api/
 
 Sitemap: https://kiwishelf.com/sitemap.xml
-Sitemap: https://blacksmithandwitches.com/sitemap.xml
+Sitemap: https://blacksmithandwitches.com/sitemap-bnw.xml
