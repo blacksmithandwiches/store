@@ -152,3 +152,21 @@ footer>small{width:100%;border-top:1px solid #ffffff1a;padding-top:15px;font-siz
 .footer-house-links a:hover{color:var(--kiwi)}
 .footer-house-links a:hover small{color:#e8efe7}
 @media(max-width:760px){.house-nav-row{padding:0 5%}}
+
+/* ==== LIGHT HERO — approved by Dmitri Jan 1, 2027, live on the store front page ====
+   First-design scheme: warm-paper ground, deep-green serif headline, kiwi eyebrow,
+   dark-green pill buttons. Layout, words and the right-hand picture unchanged.
+   The headline takes the first design's LOGO shading — deep dark green first,
+   then kiwi light green ("Kiwi" dark / "Shelf" light):
+   "Your next chapter" in #05291F, "starts here." in #78B82A. */
+.hero{background-color:#FBFCF7;color:#05291F}
+.hero-shade{background:linear-gradient(90deg,rgba(251,252,247,.99) 0%,rgba(251,252,247,.96) 36%,rgba(251,252,247,.55) 66%,rgba(251,252,247,.22) 100%),linear-gradient(0deg,rgba(251,252,247,.30),transparent 45%)}
+.hero .eyebrow{color:#78B82A}
+.hero h1{color:#05291F}
+.hero h1 .h1-light{color:#78B82A}
+.hero-note span{color:#78B82A}
+.hero-intro{color:#3F4A3C}
+.hero .btn-gold{background:#05291F;color:#FBFCF7;border-radius:999px}
+.hero .btn-gold span{color:#B5D96B}
+.hero .btn-outline{border-color:#05291F;color:#05291F;background:transparent;border-radius:999px}
+.hero-note{color:#FFF7DF;text-shadow:0 1px 8px rgba(5,41,31,.55)}
