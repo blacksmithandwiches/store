@@ -62,7 +62,7 @@ html, body { overflow-x: clip; }
   gtag('config', 'G-ZPZT7J2M41');
 </script>
     <script src="bw-i18n.js"></script>
-<link rel="stylesheet" href="bw-site-style.css">
+<link rel="stylesheet" href="bw-site-style.css?v=20270102fit">
 <script>/* Site style — early apply; the panel itself is bw-site-style.js */
 window.BWS_CFG={key:"bw-style-store",mode:"zoom"};
 (function(){try{var s=JSON.parse(localStorage.getItem("bw-style-store")||"{}");var d=document.documentElement;
@@ -74,6 +74,24 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 <style id="ks-rollout-fonts">body.font-sans{font-family:'DM Sans',Arial,sans-serif}body h1,body h2,body h3{font-family:'Playfair Display',Georgia,serif}#bwStyleMount .bws-btn{border-color:#78B82A;background:transparent;color:#f8f7f2}#bwStyleMount .bws-btn:hover{background:#d8b66f;border-color:#d8b66f;color:#1c2a20}</style>
 <style id="ks-footer-links">footer a{color:#B5D96B!important;font-size:12px!important;letter-spacing:.01em;line-height:1.5}footer a:hover{color:#78B82A!important}</style>
+
+<style id="ks-lockup-lock">
+/* KiwiShelf lockup hard-lock — Jan 2, 2027: the critical header sizing lives
+   in the page itself, so a stale cached stylesheet can never inflate the
+   mark, the plate or the strip icons again (the Jan 2 defect: mark at its
+   natural 167x234, plate invisible, strip SVGs at 1331px under the old
+   cached sheet). Sizes are the approved ones: mark 39x54 (32x44 mobile),
+   strip icons 13px, plate padding 6px 18px 6px 9px, wordmark 31px/24px. */
+.brand-plate{display:flex!important;align-items:center!important;gap:11px!important;background:#FBFCF7!important;border-radius:14px!important;padding:6px 18px 6px 9px!important;box-shadow:0 1px 5px rgba(0,0,0,.25)!important}
+.brand-mark-first{display:block!important;flex:none!important;width:39px!important;height:54px!important;max-width:39px!important;max-height:54px!important}
+.brand-words{display:block!important}
+.brand-words b{font-family:'Playfair Display',Georgia,serif!important;font-weight:600!important;font-size:31px!important;display:block!important;letter-spacing:-.5px!important;line-height:1!important;color:#05291F!important;white-space:nowrap!important}
+.brand-words b .shelf{color:#78B82A!important}
+.brand-words small{display:block!important;font-size:6.6px!important;letter-spacing:.13em!important;color:#3c4a3e!important;margin-top:4px!important;white-space:nowrap!important}
+.brand-words small i{color:#78B82A!important;font-style:normal!important}
+.announcement-first svg{width:13px!important;height:13px!important;max-width:13px!important;max-height:13px!important;flex:none!important}
+@media(max-width:760px){.brand-mark-first{width:32px!important;height:44px!important;max-width:32px!important;max-height:44px!important}.brand-words b{font-size:24px!important}.announcement-first{grid-template-columns:1fr!important;text-align:center!important;gap:3px!important}.announcement-first span{justify-self:center!important}}
+</style>
 </head>
 <body class="bg-brandBg text-brandText min-h-screen flex flex-col font-sans selection:bg-brandYellow selection:text-brandDarkBlue">
     <!-- TOP BAR NAVIGATION — Amazon / Barnes & Noble pattern (Dmitri's ruling,
@@ -133,7 +151,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <div class="flex items-center space-x-3 shrink-0">
                 <div>
                     <a href="https://kiwishelf.com/" class="ks-brand" aria-label="Kiwi Shelf" title="Kiwi Shelf">
-                        <span class="brand-plate"><img class="brand-mark-first" src="/assets/kiwishelf-mark-first.svg" alt="Kiwi Shelf"><span class="brand-words"><b>Kiwi<span class="shelf">Shelf</span></b><small>BOOKS <i>•</i> MUSIC <i>•</i> ART <i>•</i> PUBLISHING <i>•</i> WEB DESIGN</small></span></span>
+                        <span class="brand-plate" style="display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)"><img class="brand-mark-first" src="/assets/kiwishelf-mark-first.svg" alt="Kiwi Shelf" width="39" height="54" style="display:block;flex:none;width:39px;height:54px;max-width:39px;max-height:54px"><span class="brand-words" style="display:block"><b style="font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:31px;display:block;letter-spacing:-.5px;line-height:1;color:#05291F;white-space:nowrap">Kiwi<span class="shelf" style="color:#78B82A">Shelf</span></b><small style="display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap">BOOKS <i style="color:#78B82A;font-style:normal">•</i> MUSIC <i style="color:#78B82A;font-style:normal">•</i> ART <i style="color:#78B82A;font-style:normal">•</i> PUBLISHING <i style="color:#78B82A;font-style:normal">•</i> WEB DESIGN</small></span></span>
                     </a>
                 </div>
             </div>
