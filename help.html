@@ -113,6 +113,19 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
 #bwLangMount .bw-lang-gear-btn{color:#f8f7f2}
 #bwLangMount .bw-lang-gear-btn:hover{color:#78B82A;background:rgba(255,255,255,.10)}
 @media (max-width:767px){#bwTopNav.bw-topnav{background:#073B2B;border-right:1px solid #062D22;box-shadow:2px 0 14px rgba(6,45,34,.30)}#bwTopNav.bw-topnav a{color:#f8f7f2}}
+
+/* === KiwiShelf header logo — LIVE Jan 2, 2027 (Dmitri approved the preview):
+   first-design logo & writing — the extracted mark, Kiwi #05291F / Shelf #78B82A
+   in Playfair Display, BOOKS • MUSIC • ART • PUBLISHING • WEB DESIGN under
+   it — on a warm-paper #FBFCF7 plate inside the header bar. === */
+.brand-plate{display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.brand-mark-first{height:54px;width:auto;display:block;flex:none}
+.brand-words b{font:600 31px 'Playfair Display',Georgia,serif;display:block;letter-spacing:-.5px;line-height:1;color:#05291F}
+.brand-words b .shelf{color:#78B82A}
+.brand-words small{display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap}
+.brand-words small i{color:#78B82A;font-style:normal}
+.ks-plate-link{text-decoration:none;display:inline-block}
+@media(max-width:760px){.brand-mark-first{height:44px}.brand-words b{font-size:24px}}
 </style>
         <div class="ks-announcement" role="note"><span class="ks-ann-side">Free shipping on orders over $50</span><span class="ks-ann-center">Inspire. Create. Share.</span><span class="ks-ann-side">Publishing &amp; Web Design Services</span></div>
         <!-- BAND -->
@@ -120,8 +133,7 @@ if(s.scale&&s.scale!==100){d.setAttribute("data-bws-scale",String(s.scale));if("
             <div class="flex items-center space-x-3 shrink-0">
                 <div>
                     <a href="https://kiwishelf.com/" class="ks-brand" aria-label="Kiwi Shelf" title="Kiwi Shelf">
-                        <img src="/assets/kiwishelf-mark.svg" alt="Kiwi Shelf" class="ks-brand-mark">
-                        <span class="ks-brand-copy"><strong>Kiwi<span>Shelf</span></strong><small>Blacksmith &amp; Witches — Independent Publishing</small></span>
+                        <span class="brand-plate"><img class="brand-mark-first" src="/assets/kiwishelf-mark-first.svg" alt="Kiwi Shelf"><span class="brand-words"><b>Kiwi<span class="shelf">Shelf</span></b><small>BOOKS <i>•</i> MUSIC <i>•</i> ART <i>•</i> PUBLISHING <i>•</i> WEB DESIGN</small></span></span>
                     </a>
                 </div>
             </div>

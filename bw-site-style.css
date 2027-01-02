@@ -86,3 +86,16 @@ html[data-bws-ground="night"] .bws-opt[aria-pressed="true"] { border-color: #8fc
   font: 600 13px/1.2 inherit; border: 1px solid #E5E7EB; background: transparent; color: inherit;
 }
 .bws-reset:hover { border-color: #005BBB; color: #005BBB; }
+
+/* === KiwiShelf header logo — LIVE Jan 2, 2027 (Dmitri approved the preview):
+   first-design logo & writing — the extracted mark, Kiwi #05291F / Shelf #78B82A
+   in Playfair Display, BOOKS • MUSIC • ART • PUBLISHING • WEB DESIGN under
+   it — on a warm-paper #FBFCF7 plate inside the header bar. === */
+.brand-plate{display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.brand-mark-first{height:54px;width:auto;display:block;flex:none}
+.brand-words b{font:600 31px 'Playfair Display',Georgia,serif;display:block;letter-spacing:-.5px;line-height:1;color:#05291F}
+.brand-words b .shelf{color:#78B82A}
+.brand-words small{display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap}
+.brand-words small i{color:#78B82A;font-style:normal}
+.ks-plate-link{text-decoration:none;display:inline-block}
+@media(max-width:760px){.brand-mark-first{height:44px}.brand-words b{font-size:24px}}

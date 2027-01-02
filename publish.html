@@ -31,10 +31,23 @@
   p{color:var(--mut);margin:0 0 28px}
   .door{display:inline-block;background:var(--blue);color:#fff;font-weight:700;text-decoration:none;padding:16px 30px;border-radius:14px;font-size:19px}
   .door:hover{background:var(--dark)}
+
+/* === KiwiShelf header logo — LIVE Jan 2, 2027 (Dmitri approved the preview):
+   first-design logo & writing — the extracted mark, Kiwi #05291F / Shelf #78B82A
+   in Playfair Display, BOOKS • MUSIC • ART • PUBLISHING • WEB DESIGN under
+   it — on a warm-paper #FBFCF7 plate inside the header bar. === */
+.brand-plate{display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)}
+.brand-mark-first{height:54px;width:auto;display:block;flex:none}
+.brand-words b{font:600 31px 'Playfair Display',Georgia,serif;display:block;letter-spacing:-.5px;line-height:1;color:#05291F}
+.brand-words b .shelf{color:#78B82A}
+.brand-words small{display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap}
+.brand-words small i{color:#78B82A;font-style:normal}
+.ks-plate-link{text-decoration:none;display:inline-block}
+@media(max-width:760px){.brand-mark-first{height:44px}.brand-words b{font-size:24px}}
 </style>
 </head>
 <body>
-  <div class="band"><a class="mark" href="index.html">Blacksmith <span class="sun">&amp;</span> Witches</a></div>
+  <div class="band"><a class="mark" href="index.html" aria-label="Kiwi Shelf" title="Kiwi Shelf"><span class="brand-plate"><img class="brand-mark-first" src="/assets/kiwishelf-mark-first.svg" alt="Kiwi Shelf"><span class="brand-words"><b>Kiwi<span class="shelf">Shelf</span></b><small>BOOKS <i>•</i> MUSIC <i>•</i> ART <i>•</i> PUBLISHING <i>•</i> WEB DESIGN</small></span></span></a></div>
   <main>
     <h1>Publishing has one home now</h1>
     <p>Everything about publishing with the house — the doors, the prices, the submission pages — lives on our publishing site. You are on your way there now.</p>
