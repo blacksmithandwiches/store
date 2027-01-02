@@ -9176,6 +9176,31 @@
   ]
  },
  {
+  "id": 347,
+  "slug": "the-story-of-doctor-dolittle-annotated",
+  "title": "The Story of Doctor Dolittle (Annotated)",
+  "creator": "Hugh Lofting",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 236",
+  "cover": "https://keplers-catalogue.vercel.app/covers/lofting-doctor-dolittle.jpg",
+  "description": "The Story of Doctor Dolittle, complete and unabridged — all twenty-one chapters, as carried by Project Gutenberg eBook #501, with Hugh Walpole's Introduction to the Tenth Printing reprinted entire — with an original introduction, a note on the texts, chapter notes, a short life of Hugh Lofting with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 236.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/5kQ4gzcVp8Jv1EeaJX3VD3e"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
