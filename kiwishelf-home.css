@@ -181,11 +181,21 @@ footer>small{width:100%;border-top:1px solid #ffffff1a;padding-top:15px;font-siz
 .announcement-first .ann-left{justify-self:start}
 .announcement-first .ann-center{justify-self:center}
 .announcement-first .ann-right{justify-self:end}
-.announcement-first svg{width:13px;height:13px;color:var(--kiwi);flex:none}
+.announcement-first svg{width:13px!important;height:13px!important;max-width:13px!important;max-height:13px!important;color:var(--kiwi);flex:none!important}
 .brand-plate{display:flex;align-items:center;gap:11px;background:#FBFCF7;border-radius:14px;padding:6px 18px 6px 9px;box-shadow:0 1px 5px rgba(0,0,0,.25)}
-.brand-mark-first{height:54px;width:auto;display:block;flex:none}
+.brand-mark-first{height:54px;width:39px;max-width:39px;max-height:54px;display:block;flex:none}
 .brand-words b{font:600 31px var(--serif);display:block;letter-spacing:-.5px;line-height:1;color:#05291F}
 .brand-words b .shelf{color:var(--kiwi)}
 .brand-words small{display:block;font-size:6.6px;letter-spacing:.13em;color:#3c4a3e;margin-top:4px;white-space:nowrap}
 .brand-words small i{color:var(--kiwi);font-style:normal}
 @media(max-width:760px){.brand-mark-first{height:44px}.brand-words b{font-size:24px}.announcement-first{grid-template-columns:1fr;text-align:center;gap:3px}.announcement-first span{justify-self:center}}
+
+/* === Header fit — Jan 2, 2027: narrower step so the plate lockup, nav,
+   search and actions fit at ~1364px wide and below without pushing the
+   cart off-screen. The search box flexes/shrinks; the lockup itself is
+   untouched. === */
+.header-actions{min-width:0}
+.main-nav{min-width:0}
+.header-actions .search{flex:0 1 205px;min-width:120px}
+@media(max-width:1400px) and (min-width:1051px){.site-header{gap:18px;padding-left:3.4%;padding-right:3.4%}.main-nav{gap:15px}.header-actions{gap:10px}.header-actions .search{flex-basis:175px}}
+@media(max-width:760px){.header-actions .search{flex:1 1 auto;max-width:none}}
