@@ -9151,6 +9151,31 @@
   ]
  },
  {
+  "id": 346,
+  "slug": "a-portrait-of-the-artist-as-a-young-man-annotated",
+  "title": "A Portrait of the Artist as a Young Man (Annotated)",
+  "creator": "James Joyce",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 235",
+  "cover": "https://keplers-catalogue.vercel.app/covers/joyce-portrait-of-the-artist.jpg",
+  "description": "A Portrait of the Artist as a Young Man, complete and unabridged — all five chapters, as carried by Project Gutenberg eBook #4217 — with an original introduction, a note on the texts, chapter notes, a short life of James Joyce with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 235.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/eVq3cv8F98Jv4Qq19n3VD3d"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
