@@ -9101,6 +9101,31 @@
   ]
  },
  {
+  "id": 344,
+  "slug": "leaves-of-grass-annotated",
+  "title": "Leaves of Grass (Annotated)",
+  "creator": "Walt Whitman",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 233",
+  "cover": "https://keplers-catalogue.vercel.app/covers/whitman-leaves-of-grass.jpg",
+  "description": "Walt Whitman's Leaves of Grass, complete and unabridged — the epigraph and all thirty-five Books, including the annexes Sands at Seventy and Good-Bye My Fancy (382 poems), as carried by Project Gutenberg eBook #1322 — with an original introduction, a note on the texts, book notes, a short life of Walt Whitman with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 233.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cI3cv2gL7Fr2Ii05j3VD3b"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
