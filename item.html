@@ -8,7 +8,7 @@
 
 <title>Item — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store</title>
 <meta name="description" content="An item at Kiwi Shelf, the Blacksmith &amp; Witches brand store — cover, full description, formats, and every buy door: buy the ebook here, paperback and other editions where they live.">
-<meta name="keywords" content="Kiwi Shelf, kiwishelf.com, Blacksmith &amp; Witches, ebook, annotated editions, classic books, audiobooks, buy ebooks online, Dima Grossman">
+<meta name="keywords" content="Kiwi Shelf, kiwishelf.com, Blacksmith &amp; Witches, ebook, annotated editions, classic books, audiobooks, colouring books, riddle books, buy ebooks online, Dima Grossman">
 <meta property="og:title" content="Item — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store">
 <meta property="og:description" content="An item at Kiwi Shelf, the Blacksmith &amp; Witches brand store — cover, full description, formats, and every buy door: buy the ebook here, paperback and other editions where they live.">
 <meta property="og:type" content="website">
@@ -158,7 +158,13 @@ function bwThumb(u) {
     if (wantId) p = items.find(function (x) { return String(x.id) === String(wantId); });
     if (!p && wantSlug) p = items.find(function (x) { return x.slug === wantSlug; });
     if (!p) { box.textContent = 'This item was not found. Browse the store from the front page.'; return; }
-    document.title = p.title + ' — Blacksmith & Witches';
+    document.title = p.title + (p.creator ? ' by ' + p.creator : '') + ' — Kiwi Shelf';
+    var setMeta = function (sel, val) { var m = document.querySelector(sel); if (m && val) m.setAttribute('content', val); };
+    var metaDesc = p.title + (p.creator ? ' by ' + p.creator : '') + ' — ' + (p.section || 'the store') + ' at Kiwi Shelf, the Blacksmith & Witches brand store. $' + Number(p.price).toFixed(2) + ' CAD' + (p.formats ? ' · ' + (Array.isArray(p.formats) ? p.formats.join(', ') : p.formats) : '') + '.';
+    setMeta('meta[name="description"]', metaDesc);
+    setMeta('meta[property="og:title"]', document.title);
+    setMeta('meta[property="og:description"]', metaDesc);
+    if (p.cover) setMeta('meta[property="og:image"]', p.cover);
     var canon = document.querySelector('link[rel="canonical"]') || document.createElement('link');
     canon.rel = 'canonical';
     canon.href = 'https://kiwishelf.com/item/' + encodeURIComponent(p.slug);

@@ -7,11 +7,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
-<title>Shelf — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store</title>
-<meta name="description" content="A shelf of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Services, Kids, Video and Gifts.">
-<meta name="keywords" content="Kiwi Shelf, kiwishelf.com, Blacksmith &amp; Witches, classics, horror, science fiction, poetry, gifts, online bookshop, Dima Grossman">
-<meta property="og:title" content="Shelf — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store">
-<meta property="og:description" content="A shelf of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Services, Kids, Video and Gifts.">
+<title>The Shelves — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store</title>
+<meta name="description" content="The shelves of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror &amp; Gothic, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Music, Video, Gifts and Services. Annotated editions from $5.45.">
+<meta name="keywords" content="Kiwi Shelf, kiwishelf.com, Blacksmith &amp; Witches, bookshelf, classics, horror, gothic, science fiction, classic fiction, poetry, annotated editions, colouring books, riddle books, audiobooks, gifts, online bookshop, Dima Grossman">
+<meta property="og:title" content="The Shelves — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store">
+<meta property="og:description" content="The shelves of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror &amp; Gothic, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Music, Video, Gifts and Services. Annotated editions from $5.45.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kiwishelf.com/shelf.html">
 <meta property="og:image" content="https://home.blacksmithandwitches.com/pwa-icons/icon-512.png">
@@ -19,10 +19,10 @@
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Shelf — Kiwi Shelf, the Blacksmith &amp; Witches Brand Store">
-<meta name="twitter:description" content="A shelf of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Services, Kids, Video and Gifts.">
+<meta name="twitter:description" content="The shelves of Kiwi Shelf, the Blacksmith &amp; Witches brand store — Classics, Horror &amp; Gothic, Science Fiction, Classic Fiction, Children's, Adventure, Poetry, Art, Music, Video, Gifts and Services. Annotated editions from $5.45.">
 <meta name="twitter:image" content="https://home.blacksmithandwitches.com/pwa-icons/icon-512.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","name":"Shelf — Kiwi Shelf, the Blacksmith & Witches Brand Store","url":"https://kiwishelf.com/shelf.html","isPartOf":{"@type":"WebSite","name":"Kiwi Shelf — the Blacksmith & Witches Brand Store","url":"https://kiwishelf.com/"},"publisher":{"@type":"Organization","name":"Blacksmith & Witches","url":"https://blacksmithandwitches.com/"}}
+{"@context":"https://schema.org","@type":"WebPage","name":"The Shelves — Kiwi Shelf, the Blacksmith & Witches Brand Store","url":"https://kiwishelf.com/shelf.html","isPartOf":{"@type":"WebSite","name":"Kiwi Shelf — the Blacksmith & Witches Brand Store","url":"https://kiwishelf.com/"},"publisher":{"@type":"Organization","name":"Blacksmith & Witches","url":"https://blacksmithandwitches.com/"}}
 </script>
 <style>
   :root{--blue:#315B43;--dark:#073B2B;--yellow:#d8b66f;--ink:#20251f;--mut:#737a70;--line:#e8e7df}
@@ -84,7 +84,7 @@
 (function () {
   var section = new URLSearchParams(window.location.search).get('section') || 'Classics';
   document.getElementById('h').textContent = section;
-  document.title = section + ' — Blacksmith & Witches';
+  document.title = section + ' — Kiwi Shelf';
   fetch('doors.json').then(function (r) { return r.json(); }).then(function (items) {
     var mine = items.filter(function (x) { return x.section === section; });
     document.getElementById('sub').textContent = mine.length + (mine.length === 1 ? ' item' : ' items') + ' on this shelf of the one store.';
