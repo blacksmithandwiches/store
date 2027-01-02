@@ -9126,6 +9126,31 @@
   ]
  },
  {
+  "id": 345,
+  "slug": "the-federalist-papers-annotated",
+  "title": "The Federalist Papers (Annotated)",
+  "creator": "Alexander Hamilton, James Madison & John Jay",
+  "category": "books",
+  "section": "Classics",
+  "price": 5.45,
+  "formats": [
+   "EPUB"
+  ],
+  "status": "approved",
+  "badge": "Blacksmith & Witches Classics - Volume 234",
+  "cover": "https://keplers-catalogue.vercel.app/covers/federalist-papers.jpg",
+  "description": "The Federalist Papers, complete and unabridged — all eighty-five numbers in eighty-six essay texts, both printed versions of No. LXX included, as carried by Project Gutenberg eBook #18 — with an original introduction, a note on the texts, section notes, short lives of Hamilton, Madison and Jay with a chronology, and a reading guide by Dima Grossman. Blacksmith & Witches Classics, Volume 234.",
+  "excerpt": null,
+  "basket_eligible": true,
+  "doors": [
+   {
+    "kind": "stripe",
+    "label": "Buy here",
+    "url": "https://buy.stripe.com/3cIfZh8F96BnaaK6tH3VD3c"
+   }
+  ]
+ },
+ {
   "id": null,
   "slug": "paul-of-teraura-book-two-en",
   "title": "Paul of Teraura: Titans and Dragons",
