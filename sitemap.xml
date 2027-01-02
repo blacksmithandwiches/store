@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kiwishelf.com/</loc></url>
+  <url><loc>https://kiwishelf.com/about.html</loc></url>
   <url><loc>https://kiwishelf.com/account.html</loc></url>
   <url><loc>https://kiwishelf.com/basket.html</loc></url>
   <url><loc>https://kiwishelf.com/category.html?cat=art</loc></url>
@@ -385,6 +386,7 @@
   <url><loc>https://kiwishelf.com/item.html?id=341</loc></url>
   <url><loc>https://kiwishelf.com/item.html?id=342</loc></url>
   <url><loc>https://blacksmithandwitches.com/</loc></url>
+  <url><loc>https://blacksmithandwitches.com/about.html</loc></url>
   <url><loc>https://blacksmithandwitches.com/account.html</loc></url>
   <url><loc>https://blacksmithandwitches.com/basket.html</loc></url>
   <url><loc>https://blacksmithandwitches.com/category.html?cat=art</loc></url>

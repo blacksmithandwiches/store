@@ -34,6 +34,17 @@
    "source": "/index.html"
   },
   {
+   "destination": "https://kiwishelf.com/about.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/about.html"
+  },
+  {
    "destination": "https://kiwishelf.com/account.html",
    "has": [
     {
@@ -736,6 +747,17 @@
    ],
    "permanent": true,
    "source": "/index.html"
+  },
+  {
+   "destination": "https://kiwishelf.com/about.html",
+   "has": [
+    {
+     "type": "host",
+     "value": "www.blacksmithandwitches.com"
+    }
+   ],
+   "permanent": true,
+   "source": "/about.html"
   },
   {
    "destination": "https://kiwishelf.com/account.html",
